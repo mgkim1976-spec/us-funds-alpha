@@ -1,0 +1,71 @@
+name: weekly
+# 매주 토요일: N-PORT 증분 · 13F 새 벌크 창 · 13D 피드 · 가격 → 카드 통계 · 대시보드.
+# 큰 패널(parquet)은 git 에 넣지 않고 Release 'data-state' 의 첨부 파일로 이어 쓴다(받아서 갱신 → 다시 올림).
+# 주 1회인 이유: 원자료가 분기 공시(N-PORT 60일 지연 · 13F 45일)이고, Actions 사용 시간 한도 안에 두기 위해.
+on:
+  schedule:
+    - cron: "30 0 * * 6"   # 매주 토요일 09:30 KST
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency: weekly
+jobs:
+  guard:   # 늦게 깨어난 예약 실행 거르기 —— 맥(gha_dispatch.py)이 제시각에 이미 띄웠으면 건너뜀
+    runs-on: ubuntu-latest
+    permissions: { actions: read }
+    outputs: { go: "${{ steps.c.outputs.go }}" }
+    steps:
+      - id: c
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          go=1
+          if [ "${{ github.event_name }}" = schedule ]; then
+            wf=$(basename "${GITHUB_WORKFLOW_REF%@*}"); since=$(date -u -d '-20 hours' +%Y-%m-%dT%H:%M:%SZ)
+            n=$(gh api -X GET "repos/${{ github.repository }}/actions/workflows/$wf/runs" -f created=">=$since" -f per_page=20 -q '[.workflow_runs[] | select(.id != ${{ github.run_id }} and (.conclusion == "success" or .status != "completed"))] | length')
+            if [ "${n:-0}" -gt 0 ]; then go=0; echo "::notice::최근 20시간 안에 성공·진행 중인 실행이 있어 이 예약 실행은 건너뜀"; fi
+          fi
+          echo "go=$go" >> "$GITHUB_OUTPUT"
+  update:
+    needs: guard
+    if: needs.guard.outputs.go == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150   # 새 분기 첫 실행은 후보군 가격 ~6,000 티커(약 70분), 평소 15~25분
+    env:
+      SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: SEC 연락처 확인
+        run: |
+          if [ -z "$SEC_USER_AGENT" ]; then echo "::error::Secret SEC_USER_AGENT 가 없다 —— SEC 는 연락처 없는 요청을 403 으로 막는다"; exit 1; fi
+      - name: 패널 받기(Release data-state)
+        run: |
+          gh release download data-state -p '*.parquet' -D data --clobber
+          for f in holdings_panel_541 f13_panel prices_full; do test -s "data/$f.parquet" || { echo "::error::data/$f.parquet 없음"; exit 1; }; done
+          ls -la data/*.parquet
+      - name: 갱신
+        run: bash scripts/weekly_update.sh
+      - name: 패널 올리기
+        run: gh release upload data-state data/holdings_panel_541.parquet data/f13_panel.parquet data/prices_full.parquet --clobber
+      - name: 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add README.md dashboard/*.json data/f13_windows.json data/card_tickers.json data/raw/F-F_*.csv data/raw/figi_map.json; test -f data/raw/px_missing.json && git add data/raw/px_missing.json || true
+          git diff --cached --quiet && { echo "변화 없음"; exit 0; }
+          git commit -q -m "자동 갱신 $(date +%F) · 리밸런싱 $(python -c "import json;print(json.load(open('dashboard/data.json'))['rebal'])")"
+          git push -q || { git pull -q --rebase -X theirs && git push -q; }
+      - name: 실행 실패 알림(이슈)
+        if: failure()
+        run: |
+          gh label create 실행실패 --color B60205 2>/dev/null || true
+          U="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          N=$(gh issue list --label 실행실패 --state open --json number -q '.[0].number')
+          if [ -n "$N" ]; then gh issue comment "$N" --body "$(date -u +%F) ${{ github.workflow }} 다시 실패: $U"
+          else gh issue create --label 실행실패 --title "[실행 실패] ${{ github.workflow }} $(date -u +%F)" --body "실패한 실행: $U —— 고쳐지면 이 이슈를 닫아 주세요."; fi

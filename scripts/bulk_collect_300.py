@@ -4,18 +4,23 @@ import os
 연속 분기 zip 다운→300펀드 accession만 스트리밍 추출(EC/EP)→삭제. point-in-time(FILING_DATE).
 출력: data/holdings_panel_300.parquet
 """
-import zipfile, io, csv, json, urllib.request, time, os
+import zipfile, io, csv, json, urllib.request, urllib.error, time, os
 from pathlib import Path
 import pandas as pd, datetime as dt
 ROOT=Path(__file__).resolve().parent.parent; UA = os.environ.get("SEC_USER_AGENT", "us_funds_alpha research your-email@example.com")
 EQ={"EC","EP"}
-QUARTERS=[f"{y}q{q}" for (y,q) in
-          [(2022,4),(2023,1),(2023,2),(2023,3),(2023,4),(2024,1),(2024,2),(2024,3),(2024,4),
-           (2025,1),(2025,2),(2025,3),(2025,4),(2026,1)]]
+def _quarters(start=(2022, 4)):
+    """2022Q4 부터 이번 분기까지. 아직 안 나온 최신 분기는 dl 에서 404 → '미발표'로 건너뜀."""
+    t = dt.date.today(); y, q = start; out = []
+    while (y, q) <= (t.year, (t.month - 1)//3 + 1):
+        out.append(f"{y}q{q}"); q += 1
+        if q == 5: y, q = y + 1, 1
+    return out
+QUARTERS = _quarters()
 
 def dl(q):
     url=f"https://www.sec.gov/files/dera/data/form-n-port-data-sets/{q}_nport.zip"
-    tmp=ROOT/"data"/"raw"/"nport_bulk"/f"_tmp_{q}.zip"
+    tmp=ROOT/"data"/"raw"/"nport_bulk"/f"_tmp_{q}.zip"; tmp.parent.mkdir(parents=True, exist_ok=True)
     if (ROOT/"data"/"raw"/"nport_bulk"/f"{q}_nport.zip").exists():
         return ROOT/"data"/"raw"/"nport_bulk"/f"{q}_nport.zip", False
     req=urllib.request.Request(url,headers={"User-Agent":UA})
@@ -37,7 +42,10 @@ def main():
     rows=[]
     for q in QUARTERS:
         try: zp,temp=dl(q)
-        except Exception as e: print(f"  ! {q} dl 실패 {e}",flush=True); continue
+        except urllib.error.HTTPError as e:
+            if e.code==404 and q in QUARTERS[-2:]: print(f"  - {q} 아직 미발표(404)",flush=True); continue
+            raise
+        except Exception as e: print(f"  ! {q} dl 실패 {e}",flush=True); raise
         z=zipfile.ZipFile(zp)
         # SUBMISSION: acc→(filing,report)
         sub={}

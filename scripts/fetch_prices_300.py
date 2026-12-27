@@ -16,7 +16,7 @@ def openfigi(cusips):
         body=json.dumps([{"idType":"ID_CUSIP","idValue":c} for c in b]).encode()
         try:
             res=json.load(urllib.request.urlopen(urllib.request.Request("https://api.openfigi.com/v3/mapping",
-                data=body,headers={"Content-Type":"application/json","User-Agent":UA}),timeout=30))
+                data=body,headers={"Content-Type":"application/json","User-Agent":"us-funds-alpha/1.0"}),timeout=30))   # OpenFIGI 엔 SEC 연락처를 보내지 않는다
             for c,r in zip(b,res):
                 tk=None
                 if "data" in r:

@@ -8,8 +8,8 @@
 
 <sub>밝은 톤 일일 모니터 — [전체 대시보드 스크린샷 보기](docs/dashboard.png)</sub>
 
-> ⚠️ **투자 조언이 아닙니다.** 모든 결과는 짧은 구간(2022–2026, 약 15분기)의 in-sample
-> 백테스트이며, long-only(시장베타 ≈ 1)·점추정치입니다. 과거 성과는 미래를 보장하지 않습니다.
+> 검증 결과는 짧은 구간(2022–2026, 약 15분기)의 표본 안 백테스트이고 long-only(시장 베타 ≈ 1)·점추정치입니다.
+> 2026-06 공개 이후는 같은 규칙을 그대로 돌려 **표본 밖 기록**으로 따로 쌓습니다(아래 '공개 뒤 기록', 매주 자동 갱신).
 
 ---
 
@@ -105,6 +105,27 @@ point-in-time** 이라 ~56일 공시 지연이 반영됩니다.
 비중 방식도 영향을 줍니다 — 랭크가중이 알파/견고성 최고, 역변동성이 Sharpe 최고, 동일가중이 가장
 단순합니다([`notes/validate.md`](notes/validate.md)).
 
+<!-- POST:START (scripts/readme_status.py 가 생성 — 손으로 고치지 말 것) -->
+### 공개 뒤 기록 — 2026-06-01 이후, 같은 규칙 그대로(표본 밖)
+
+연구 검증창(2024-09 ~ 2026-05)의 규칙을 바꾸지 않고 매 분기 다시 돌린 결과다. 기준일 2026-12-27 · 현재 리밸런싱 2026-12-01. 같은 기간 S&P 500(SPY) -0.8%. 기간이 짧아 알파·t 는 아직 내지 않는다(월 12개 미만).
+
+검증창 알파 · t 는 이 표를 만들 때의 Ken French 팩터(2026-05 까지 반영)로 다시 계산한 값이다. 본문의 수치는 첫 공개 때 팩터가 2026-03 까지만 있어 회귀가 2026-03 에서 끝난 값이라 이 표보다 높다(같은 창을 2026-03 까지로 자르면 본문 값이 거의 재현된다).
+
+| 카드(Top 30, 랭크 가중) | 검증창 알파 · t | 공개 뒤 누적 | S&P 500 대비 |
+|---|---|---|---|
+| 결합 앙상블(MF+HF) | +7.0% · 1.07 | -3.4% | -2.6%p |
+| 뮤추얼펀드 앙상블 | +7.0% · 1.22 | -7.0% | -6.2%p |
+| 헤지펀드 앙상블 | +9.6% · 3.13 | +1.0% | +1.8%p |
+| MF Mean Holding Weight | +7.6% · 2.17 | +0.8% | +1.6%p |
+| MF Large New Positions | +11.1% · 1.47 | -11.0% | -10.2%p |
+| MF Best-Ideas | +3.0% · 0.73 | +2.1% | +2.9%p |
+| MF ΔBreadth | +10.7% · 1.46 | -8.4% | -7.6%p |
+| HF Best-Ideas | +10.0% · 3.25 | +2.6% | +3.4%p |
+| ΔBreadth 롱−숏(시장중립) | +12.0% · 1.44 | -9.1% | -9.1%p (롱−숏 자체) |
+
+<!-- POST:END -->
+
 ---
 
 ## 왜 공개 정보인데 알파가 남는가 — 그리고 시그널마다 다른 이유
@@ -193,7 +214,7 @@ Money Smarter?*](https://mues.econ.muni.cz/media/3528254/13f_smart_money.pdf),
 
 카드 아래에는 **행동주의(activist) 13D 공시 피드**가 별도로 붙습니다. 검증된 액티비스트 18곳
 (Elliott·Starboard·Icahn·Trian·Pershing Square 등)의 **Schedule 13D**(상장사 지분 5% 초과 취득 시
-의무 공시)를 EDGAR에서 매일 받아, **대상 기업별 캠페인 스레드**로 묶어 보여줍니다 — 캠페인 개시
+의무 공시)를 EDGAR에서 매주 받아, **대상 기업별 캠페인 스레드**로 묶어 보여줍니다 — 캠페인 개시
 공시인 **신규 13D**를 머리로 두고, 그 아래로 이후의 **수정 공시(13D/A)** 를 시간순으로 접어둡니다.
 행을 펼치면 한 캠페인의 공시 타임라인이 펼쳐집니다(예: Starboard–TripAdvisor 개시+후속 5건).
 캠페인 개시가 모니터링 창(1년) 밖이면 — 행동주의 캠페인은 수년씩 가므로 대부분이 그렇습니다 —
@@ -227,12 +248,12 @@ Money Smarter?*](https://mues.econ.muni.cz/media/3528254/13f_smart_money.pdf),
 cd dashboard && python3 -m http.server 8769   # → http://localhost:8769/
 ```
 
-`launchd` 에이전트(`scripts/daily_update.sh`)가 매 영업일 아침 자동 갱신합니다 —
-두 소스의 신규 공시를 증분 수집(`update_filings.py all`: 펀드별 새 N-PORT + 매니저별 새
-13F-HR을 패널의 마지막 공시일 이후만 다운로드)하고, **액티비스트 13D 피드를 갱신**
-(`sc13d_monitor.py`: 18개 액티비스트의 최근 Schedule 13D를 캠페인 스레드로 묶어
-`dashboard/sc13d.json` 생성)한 뒤, 라이브 포트폴리오를 재가격(`dashboard_data.py`)합니다.
-검증 통계는 `compute_card_stats.py`가 미리 산출합니다.
+**GitHub Actions(`.github/workflows/weekly.yml`)가 매주 토요일 09:30(한국 시간) 자동 갱신합니다** —
+`scripts/weekly_update.sh` 가 순서대로 ① 팩터(Ken French) ② 펀드별 새 N-PORT 증분(`update_filings.py mf`, SEC 초당 2건 이하)
+③ 13F 새 벌크 창(`f13_collect.py --incremental`, 분기마다 SEC 가 공개) ④ **액티비스트 13D 피드**(`sc13d_monitor.py`)
+⑤ 카드 후보군 가격(`update_prices.py`) ⑥ 카드 통계(`compute_card_stats.py`) ⑦ 대시보드(`dashboard_data.py`) ⑧ README 공개 뒤 기록(`readme_status.py`)을 돌립니다.
+큰 패널(parquet)은 git 대신 Release `data-state` 첨부 파일로 이어 쓰고, 실패하면 저장소에 이슈가 열립니다.
+주 1회인 이유: 원자료가 분기 공시(N-PORT 약 60일 · 13F 45일 지연)라 매일 돌려도 바뀌는 것이 거의 없습니다.
 
 ---
 
@@ -281,7 +302,8 @@ scripts/
   validate.py, universe_research.py, reallocation.py                 검증·유니버스·재배분 분석
   altsignals.py, ls_analysis.py                                   대안 시그널 · ΔBreadth L/S(비용·버퍼)
   sc13d_collect.py, sc13d_monitor.py, activist_research.py         13D 수집·일일모니터·이벤트연구
-  compute_card_stats.py, dashboard_data.py, daily_update.sh        대시보드 파이프라인
+  compute_card_stats.py, dashboard_data.py, readme_status.py        대시보드 · README 파이프라인
+  update_factors.py, update_prices.py, weekly_update.sh             주간 갱신(GitHub Actions weekly.yml)
 dashboard/             자체 완결형 HTML 모니터 + JSON 데이터
 notes/                 단계별 연구 기록 (한글)
 ```
@@ -300,7 +322,6 @@ notes/                 단계별 연구 기록 (한글)
   유일한 시장중립 전략(ΔBreadth L/S)은 **회전율 ~370%/년**이라 비용에 민감(net ~+14% @10bp+1%,
   고비용이면 t<2) — 저비용 집행자에 한정.
 - 공시 지연(~56일) 및 알파 감쇠(decay)는 라이브로 계속 모니터링해야 합니다.
-- 본 저장소는 연구·교육 목적이며 **투자 조언이 아닙니다.**
 
 ## 라이선스
 

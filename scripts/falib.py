@@ -27,7 +27,15 @@ NONEQ = (r"select sector|spdr|ishares|invesco qqq|\betf\b|exchange.traded|powers
          r"american fds|ins ser|fedfund|\bfd\b|exch traded|state street(?! corp)")
 
 # 검증 백테스트의 분기 리밸런싱 그리드
-def rebalance_dates(start="2022-06-01", end="2026-03-01"):
+# STUDY_END: 연구·README 가 보고한 검증창의 끝(2026-06 공개 시점 기준 고정). 그 뒤 리밸런싱은 '공개 뒤(표본 밖)' 구간으로 따로 보고한다.
+STUDY_END = "2026-03-01"
+
+def latest_rebalance(today=None):
+    """오늘 이전 가장 최근 분기 리밸런싱일(3·6·9·12월 1일)."""
+    t = pd.Timestamp(today or pd.Timestamp.today().normalize())
+    return max(pd.Timestamp(y, m, 1) for y in (t.year - 1, t.year) for m in (3, 6, 9, 12) if pd.Timestamp(y, m, 1) <= t)
+
+def rebalance_dates(start="2022-06-01", end=STUDY_END):
     s, e = pd.Timestamp(start), pd.Timestamp(end)
     return [pd.Timestamp(y, m, 1) for y in range(s.year, e.year+1)
             for m in (3, 6, 9, 12) if s <= pd.Timestamp(y, m, 1) <= e]
@@ -45,8 +53,8 @@ def _parse_ff(path, cols):
     return pd.DataFrame(rows, columns=["ym"]+cols).set_index("ym")/100.0
 
 def load_factors():
-    ff5 = _parse_ff(RAW/"F-F_Research_Data_5_Factors_2x3.CSV", ["Mkt-RF","SMB","HML","RMW","CMA","RF"])
-    mom = _parse_ff(RAW/"F-F_Momentum_Factor.CSV", ["Mom"])
+    ff5 = _parse_ff(RAW/"F-F_Research_Data_5_Factors_2x3.csv", ["Mkt-RF","SMB","HML","RMW","CMA","RF"])
+    mom = _parse_ff(RAW/"F-F_Momentum_Factor.csv", ["Mom"])
     return ff5.join(mom, how="inner").dropna()
 
 # ── 보유 패널 ─────────────────────────────────────────────────────────

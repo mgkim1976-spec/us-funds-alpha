@@ -41,7 +41,7 @@ def fetch_prices(tickers):
     """리밸런싱 이후 라이브 가격 {ticker: {YYYY-MM-DD: adjclose}}. 원본 티커 키 유지."""
     end = TODAY + pd.Timedelta(days=1); out = {}
     for tk in sorted(set(tickers)):
-        out[tk] = {d.strftime('%Y-%m-%d'): p for d, p in fa.yahoo_chart(tk, "2026-01-15", end, timeout=20)}
+        out[tk] = {d.strftime('%Y-%m-%d'): p for d, p in fa.yahoo_chart(tk, REBAL - pd.Timedelta(days=30), end, timeout=20)}
         time.sleep(0.12)
     return out
 
@@ -78,7 +78,9 @@ def main():
     alltk = sorted(set(t for k in picks for t in picks[k]['ticker'].dropna())
                    | set(ls_long['ticker'].dropna()) | set(ls_short['ticker'].dropna()) | {"SPY"})
     px = fetch_prices(alltk)
-    dates = sorted({d for t in px for d in px[t]}); dates = [d for d in dates if d >= REBAL.strftime('%Y-%m-%d')]
+    # 거래일 = SPY 가격이 있는 날(주말 호가가 있는 티커 하나 때문에 마지막 날 값이 비어 0 으로 찍히던 문제)
+    dates = sorted(d for d in px.get("SPY", {}) if d >= REBAL.strftime('%Y-%m-%d'))
+    if len(dates) < 1: sys.exit("SPY 가격이 없어 라이브 추적 불가")
     cs = json.load(open(ROOT/"dashboard"/"card_stats.json")) if (ROOT/"dashboard"/"card_stats.json").exists() else {}
 
     def firstlast(p):
@@ -93,7 +95,8 @@ def main():
                 b = base.get(t)
                 if b and d in p: num += w[t]*(p[d]/b-1); ws += w[t]
             ser.append(num/ws if ws > 0 else None)
-        return (ser[-1]*100 if ser and ser[-1] is not None else 0.0)
+        if not ser or ser[-1] is None: sys.exit(f"라이브 수익 계산 실패(가격 없음): {list(tks)[:5]}")
+        return ser[-1]*100
     spy_ret = port(["SPY"], {"SPY": 1.0})
 
     def rankw(n):
@@ -114,7 +117,7 @@ def main():
                                   weight=round(w30[i]*100, 1), weight10=round(w10[i]*100, 1) if i < 10 else 0,
                                   ret=round(pr, 1) if pr is not None else None))
         st = cs.get("dbr_ls", {})
-        return dict(key="dbr_ls", name=nm, desc=desc, note=note, weight="rank", sub="2024–2026 시장중립(롱−숏)", marketneutral=True,
+        return dict(key="dbr_ls", name=nm, desc=desc, note=note, weight="rank", sub=f"검증 {cs.get('_study', '')} · 시장중립(롱−숏)", marketneutral=True, post=st.get('post'), post10=st.get('post10'),
                     alpha=st.get('alpha', '–'), t=st.get('t', '–'), sharpe=st.get('sharpe', '–'),
                     cagr=st.get('cagr', '–'), bt_curve=st.get('curve', []),
                     alpha10=st.get('alpha10', '–'), t10=st.get('t10', '–'), sharpe10=st.get('sharpe10', '–'),
@@ -136,7 +139,7 @@ def main():
                               weight=round(w30[i]*100, 1), weight10=round(w10[i]*100, 1) if i < 10 else 0,
                               ret=round(pr, 1) if pr is not None else None))
         st = cs.get(key, {})
-        return dict(key=key, name=nm, desc=desc, note=note, weight="rank", sub="2024–2026 백테스트",
+        return dict(key=key, name=nm, desc=desc, note=note, weight="rank", sub=f"검증 {cs.get('_study', '')} 백테스트", post=st.get('post'), post10=st.get('post10'),
                     alpha=st.get('alpha', '–'), t=st.get('t', '–'), sharpe=st.get('sharpe', '–'),
                     cagr=st.get('cagr', '–'), bt_curve=st.get('curve', []),
                     alpha10=st.get('alpha10', '–'), t10=st.get('t10', '–'), sharpe10=st.get('sharpe10', '–'),
@@ -148,8 +151,8 @@ def main():
     sc13d = json.load(open(ROOT/"dashboard"/"sc13d.json")) if (ROOT/"dashboard"/"sc13d.json").exists() else None
     data = dict(generated=dt.date.today().strftime("%Y-%m-%d"), rebal=REBAL.strftime("%Y-%m-%d"), sc13d=sc13d,
                 next_rebal=NEXT_REBAL.strftime("%Y-%m-%d"), bt_months=cs.get("_months", []), bt_spy=cs.get("_spy", []),
-                spy_since_rebal=round(spy_ret, 2),
-                note="MF=뮤추얼펀드(N-PORT) · HF=헤지펀드(13F 집중). 검증·곡선은 2024-2026(13F 가용기간). "
+                spy_since_rebal=round(spy_ret, 2), post_start=cs.get("_post_start"), spy_post=cs.get("_spy_post"), study=cs.get("_study"),
+                note="MF=뮤추얼펀드(N-PORT) · HF=헤지펀드(13F 집중). 알파·t·Sharpe 는 연구 검증창, '공개 뒤'는 같은 규칙의 표본 밖 기록. "
                      "결합=MF의 mhw·lnp + HF의 best-ideas. point-in-time·공시지연 반영. 투자 조언 아님.",
                 sections=sections)
     json.dump(data, open(ROOT/"dashboard"/"data.json", "w"), ensure_ascii=False, indent=1)

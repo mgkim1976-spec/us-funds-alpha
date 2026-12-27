@@ -128,7 +128,7 @@ a.subrow:hover{background:var(--card)}
 .hero .num.up{color:var(--up)} .hero .num.down{color:var(--down)}
 .chart{width:100%;height:92px;margin:8px 0 2px;display:block;overflow:visible}
 
-.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:12px 0 6px}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:12px 0 6px}
 .metrics .m{background:var(--soft);border:1px solid var(--line2);border-radius:11px;padding:8px 9px;min-width:0;overflow:hidden}
 .metrics .m .v{font-size:13.5px;font-weight:650}
 .metrics .m .l{font-size:10px;color:var(--mut);margin-top:2px}
@@ -180,10 +180,10 @@ details.holds>summary::-webkit-details-marker{display:none}
     <p>미국 액티브 뮤추얼펀드가 SEC에 분기마다 공시하는 <b>보유 종목(Form&nbsp;N-PORT)</b>에서, 매니저들이
        어떤 주식을 사 모으는지를 신호로 뽑아 만든 포트폴리오입니다. 매니저의 포지션 변화에는 시장이 아직
        반영하지 않은 정보가 담겨 있고, 그것이 수 주~수 개월에 걸쳐 가격에 점진적으로 반영됩니다.
-       모든 성과는 <b>2024–2026 백테스트</b>(시장·스타일 요인 제거한 팩터조정)이며 투자 조언이 아닙니다.</p>
+       알파·t·Sharpe 는 연구 검증 기간(카드 아래 표기)의 백테스트(시장·스타일 요인을 뺀 팩터 조정)이고, <b>공개 뒤</b>는 2026-06 이후 같은 규칙을 그대로 돌린 표본 밖 기록입니다.</p>
     <p><b>두 데이터 소스</b> — <b>뮤추얼펀드(MF, N-PORT, ~540개)</b>와 <b>헤지펀드(HF, 13F 집중 매니저, ~3,100개)</b>.
        비교해보면 <em>폭넓은 보유·신규매수는 뮤추얼펀드</em>가, <em>집중된 고확신(Best-Ideas)은 헤지펀드</em>가 강합니다.
-       <b>결합 앙상블</b>은 각 소스의 승자 신호만 합쳐(MF의 mhw·lnp + HF의 best-ideas) 가장 높은 알파(+13.8%)를 냅니다.</p>
+       <b>결합 앙상블</b>은 각 소스의 승자 신호만 합쳐(MF의 mhw·lnp + HF의 best-ideas) 소스 하나의 국면 위험을 나눕니다.</p>
     <div class="sigs">
       <div class="sigrow"><b>Mean Holding Wt</b><span>많은 펀드가 <em>크게</em> 담고 있는 종목 — 폭넓은 고확신.</span></div>
       <div class="sigrow"><b>Large New Pos</b><span>여러 펀드가 <em>새로</em> 비중 있게 산 종목 — 신규 매수 합의.</span></div>
@@ -192,12 +192,12 @@ details.holds>summary::-webkit-details-marker{display:none}
       <div class="sigrow"><b>ΔBreadth</b><span>보유 펀드 수가 <em>늘어나는</em> 종목 — 신규 매수 합의의 확산(Chen-Hong-Stein).</span></div>
       <div class="sigrow"><b>앙상블</b><span>상호보완적 신호를 z-score로 합쳐 <em>가장 견고</em>하게.</span></div>
     </div>
-    <div class="howto">📊 <b>카드 읽는 법</b> — 큰 숫자·초록 곡선 = 2024–2026 누적수익, 회색 점선 = S&P&nbsp;500 ·
-      <b>알파</b> = 시장·스타일 제거 후 초과수익(t&gt;2면 통계적 유의) · <b>리밸런싱 이후</b> = 현재 포트폴리오 실시간 성과 ·
+    <div class="howto">📊 <b>카드 읽는 법</b> — 큰 숫자·초록 곡선 = 2024-09 이후 누적수익, 회색 점선 = S&P&nbsp;500 ·
+      <b>알파</b> = 시장·스타일 제거 후 초과수익(t&gt;2면 통계적 유의) · <b>리밸런싱 이후</b> = 현재 포트폴리오 실시간 성과 · <b>공개 뒤</b> = 연구 공개(2026-06) 이후 누적, S&amp;P 500 대비 %p ·
       보유종목을 펼치면 종목별 <b>비중</b>과 이후 수익. 상단 토글로 <b>Top 10</b>=집중(수익↑·변동성↑) ↔ <b>Top 30</b>=분산(안정) 전환.</div>
   </div>
 
-  <div class="foot">SEC EDGAR N-PORT 보유 시그널 · 분기 리밸런싱 · point-in-time · 매일 갱신<br>연구·교육 목적 — 투자 조언이 아닙니다</div>
+  <div class="foot">SEC EDGAR N-PORT 보유 시그널 · 분기 리밸런싱 · point-in-time · 매주 갱신<br>출처: SEC EDGAR(N-PORT · 13F · 13D) · Yahoo Finance · Ken French Data Library</div>
 </div>
 <script>
 const fmt=(v,d=1)=>v==null?"–":(v>=0?"+":"")+(+v).toFixed(d);
@@ -237,6 +237,9 @@ function cardHTML(s,D){
   const curve=ten?(s.bt_curve10||s.bt_curve):s.bt_curve;
   const alpha=ten?(s.alpha10??s.alpha):s.alpha, tval=ten?(s.t10??s.t):s.t, sharpe=ten?(s.sharpe10??s.sharpe):s.sharpe;
   const since=ten?(s.since_rebal10??s.since_rebal):s.since_rebal;
+  // 공개 뒤(연구 검증창 이후, 같은 규칙) 누적: 일반 카드는 S&P 대비 초과(%p), 시장중립은 롱−숏 누적
+  const post=ten?(s.post10??s.post):s.post;
+  const postEx=post==null?null:(s.marketneutral?post:+(post-(D.spy_post||0)).toFixed(1));
   const bt=curve&&curve.length?curve[curve.length-1]:null;
   const spyF=D.bt_spy&&D.bt_spy.length?D.bt_spy[D.bt_spy.length-1]:null;
   const mn=s.marketneutral;
@@ -256,7 +259,7 @@ function cardHTML(s,D){
       <span class="wt tnum">${(h[wkey]||0).toFixed(1)}%</span>
       <span class="rt ${cls(h.ret)} tnum">${fmt(h.ret)}%</span>
     </div>`;}).join("");
-  const cap=mn?`2024–2026 누적 · 롱−숏 시장중립(베타≈0)`:`2024–2026 누적수익 · S&P 500 ${fmt(spyF,0)}%`;
+  const cap=mn?`2024-09 이후 누적 · 롱−숏 시장중립(베타≈0)`:`2024-09 이후 누적수익 · S&P 500 ${fmt(spyF,0)}%`;
   const sumtxt=mn?`롱 ${holds.filter(h=>h.side==='L').length} · 숏 ${holds.filter(h=>h.side==='S').length}종목 · 비중·이후`:`보유 ${holds.length}종목 · 비중·이후수익`;
   return `<article class="card${mn?' mn':''}">
     <div class="c-top"><div><div class="c-name">${s.name}</div><div class="c-desc">${s.desc}</div></div>
@@ -270,8 +273,9 @@ function cardHTML(s,D){
       <div class="m"><div class="v ${cls((alpha||'').replace('%',''))}">${alpha}</div><div class="l">알파 · t ${tval}</div></div>
       <div class="m"><div class="v">${sharpe}</div><div class="l">Sharpe</div></div>
       <div class="m"><div class="v ${cls(since)}">${fmt(since)}%</div><div class="l">${mn?'롱−숏 이후':'리밸런싱 이후'}</div></div>
+      <div class="m"><div class="v ${cls(postEx)}">${fmt(postEx)}${postEx==null?'':'%p'}</div><div class="l">공개 뒤 ${mn?'롱−숏':'vs S&P'}</div></div>
     </div>
-    <div class="subnote">${s.sub||'2024–2026 백테스트'}</div>
+    <div class="subnote">${s.sub||'백테스트'}</div>
     <details class="holds"><summary><span>${sumtxt}</span><span class="chev">›</span></summary>
       <div class="hl">${hrows}</div></details>
     <div class="note">${s.note||''}</div>

@@ -15,8 +15,13 @@ ROOT = Path(__file__).resolve().parent.parent
 UA = os.environ.get("SEC_USER_AGENT", "us_funds_alpha research your-email@example.com")
 EQ = {"EC", "EP"}
 
+_LAST = [0.0]
 def get(url, retries=3):
+    """SEC 요청 — 초당 2건 이하(직전 요청과 0.5초 간격)."""
     for i in range(retries):
+        w = 0.5 - (time.time() - _LAST[0])
+        if w > 0: time.sleep(w)
+        _LAST[0] = time.time()
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=40) as r:
                 return r.read()
