@@ -1011,46 +1011,46 @@
      "note": "두 소스 승자 신호 결합 — 단일 소스 레짐 위험을 분산 (견고)",
      "weight": "rank",
      "sub": "검증 2024-09 ~ 2026-05 백테스트",
-     "post": -3.4,
-     "post10": -4.7,
-     "alpha": "+7.0%",
-     "t": "1.07",
+     "post": -3.3,
+     "post10": -5.3,
+     "alpha": "+7.2%",
+     "t": "1.11",
      "sharpe": "1.17",
-     "cagr": "28.4%",
+     "cagr": "28.6%",
      "bt_curve": [
-      2.2,
-      3.1,
-      8.5,
-      12.3,
-      16.8,
-      12.0,
+      2.3,
       3.3,
-      3.4,
-      12.9,
-      20.0,
-      22.8,
-      26.7,
-      33.2,
-      37.5,
-      37.7,
-      38.3,
-      37.6,
-      33.7,
-      28.5,
-      49.7,
-      64.8,
-      63.8,
-      67.0,
-      71.0,
-      78.3,
-      64.7,
-      56.4,
-      59.1
+      8.8,
+      12.5,
+      17.1,
+      12.3,
+      3.5,
+      3.7,
+      13.2,
+      20.4,
+      23.1,
+      27.0,
+      33.6,
+      37.8,
+      38.1,
+      38.7,
+      38.0,
+      34.0,
+      28.8,
+      50.1,
+      65.4,
+      64.5,
+      67.6,
+      71.6,
+      79.0,
+      65.3,
+      57.0,
+      60.0
      ],
-     "alpha10": "+8.8%",
-     "t10": "1.03",
-     "sharpe10": "1.04",
-     "cagr10": "29.8%",
+     "alpha10": "+9.0%",
+     "t10": "1.07",
+     "sharpe10": "1.05",
+     "cagr10": "29.3%",
      "bt_curve10": [
       3.1,
       3.0,
@@ -1071,25 +1071,25 @@
       38.4,
       29.8,
       25.4,
-      51.8,
-      68.4,
-      56.7,
-      67.5,
-      72.9,
-      79.5,
-      68.4,
-      60.6,
-      60.5
+      50.6,
+      67.3,
+      55.8,
+      66.4,
+      71.9,
+      78.4,
+      67.3,
+      59.5,
+      58.4
      ],
-     "since_rebal": -0.21,
-     "vs_spy": -0.7,
-     "since_rebal10": -1.61,
-     "vs_spy10": -2.09,
+     "since_rebal": 0.23,
+     "vs_spy": -0.26,
+     "since_rebal10": -1.65,
+     "vs_spy10": -2.13,
      "holds": [
       {
        "ticker": "AAPL",
        "name": "APPLE INC.",
-       "funds": 195,
+       "funds": 203,
        "weight": 6.5,
        "weight10": 18.2,
        "ret": -1.6
@@ -1097,7 +1097,7 @@
       {
        "ticker": "MSFT",
        "name": "Microsoft",
-       "funds": 239,
+       "funds": 245,
        "weight": 6.2,
        "weight10": 16.4,
        "ret": -1.9
@@ -1105,34 +1105,34 @@
       {
        "ticker": "NVDA",
        "name": "NVIDIA CORP",
-       "funds": 194,
+       "funds": 203,
        "weight": 6.0,
        "weight10": 14.5,
        "ret": -9.3
       },
       {
-       "ticker": "AMZN",
-       "name": "Amazon.com Inc",
-       "funds": 214,
+       "ticker": "XOM",
+       "name": "EXXONMOBIL HOLDINGS CORPORATIO",
+       "funds": 73,
        "weight": 5.8,
        "weight10": 12.7,
+       "ret": -1.2
+      },
+      {
+       "ticker": "AMZN",
+       "name": "Amazon.com Inc",
+       "funds": 220,
+       "weight": 5.6,
+       "weight10": 10.9,
        "ret": 4.5
       },
       {
        "ticker": "GOOGL",
        "name": "Alphabet Inc",
-       "funds": 188,
-       "weight": 5.6,
-       "weight10": 10.9,
-       "ret": -2.3
-      },
-      {
-       "ticker": "MU",
-       "name": "MICRON TECHNOLOGY, INC.",
-       "funds": 141,
+       "funds": 182,
        "weight": 5.4,
        "weight10": 9.1,
-       "ret": 3.9
+       "ret": -2.3
       },
       {
        "ticker": "DFUVX",
@@ -1143,36 +1143,36 @@
        "ret": -0.3
       },
       {
+       "ticker": "MU",
+       "name": "MICRON TECHNOLOGY, INC.",
+       "funds": 147,
+       "weight": 4.9,
+       "weight10": 5.5,
+       "ret": 3.9
+      },
+      {
        "ticker": "GMSWX",
        "name": "GOLDMAN SACHS TR MGD FUT",
        "funds": 1,
-       "weight": 4.9,
-       "weight10": 5.5,
-       "ret": -7.4
-      },
-      {
-       "ticker": "AMD",
-       "name": "ADVANCED MICRO DEVICES, INC.",
-       "funds": 126,
        "weight": 4.7,
        "weight10": 3.6,
-       "ret": 3.8
-      },
-      {
-       "ticker": "GOOG",
-       "name": "Alphabet Inc",
-       "funds": 114,
-       "weight": 4.5,
-       "weight10": 1.8,
-       "ret": -2.4
+       "ret": -7.4
       },
       {
        "ticker": "META",
        "name": "META PLATFORMS, INC.",
-       "funds": 208,
+       "funds": 206,
+       "weight": 4.5,
+       "weight10": 1.8,
+       "ret": 13.8
+      },
+      {
+       "ticker": "GOOG",
+       "name": "Alphabet Inc",
+       "funds": 115,
        "weight": 4.3,
        "weight10": 0,
-       "ret": 13.8
+       "ret": -2.4
       },
       {
        "ticker": "SGLC",
@@ -1183,148 +1183,148 @@
        "ret": 0.3
       },
       {
+       "ticker": "SPCX",
+       "name": "SPACE EXPLORATION TECHNOLOGIES",
+       "funds": 64,
+       "weight": 3.9,
+       "weight10": 0,
+       "ret": 12.8
+      },
+      {
        "ticker": "V",
        "name": "VISA INC.",
-       "funds": 145,
-       "weight": 3.9,
+       "funds": 147,
+       "weight": 3.7,
        "weight10": 0,
        "ret": 5.3
       },
       {
        "ticker": "BRK/B",
        "name": "Berkshire Hathaway Inc",
-       "funds": 81,
-       "weight": 3.7,
+       "funds": 85,
+       "weight": 3.4,
        "weight10": 0,
        "ret": 2.5
       },
       {
+       "ticker": "AMD",
+       "name": "ADVANCED MICRO DEVICES, INC.",
+       "funds": 131,
+       "weight": 3.2,
+       "weight10": 0,
+       "ret": 3.8
+      },
+      {
        "ticker": "TSM",
        "name": "Taiwan Semiconductor ADS",
-       "funds": 71,
-       "weight": 3.4,
+       "funds": 73,
+       "weight": 3.0,
        "weight10": 0,
        "ret": -7.7
       },
       {
-       "ticker": "XOM",
-       "name": "EXXONMOBIL HOLDINGS CORPORATIO",
-       "funds": 23,
-       "weight": 3.2,
-       "weight10": 0,
-       "ret": -1.2
-      },
-      {
-       "ticker": "SPCX",
-       "name": "SPACE EXPLORATION TECHNOLOGIES",
-       "funds": 50,
-       "weight": 3.0,
-       "weight10": 0,
-       "ret": 12.8
-      },
-      {
-       "ticker": "AMAT",
-       "name": "APPLIED MATERIALS, INC.",
-       "funds": 120,
+       "ticker": "JPM",
+       "name": "JPMorgan Chase & Co",
+       "funds": 142,
        "weight": 2.8,
        "weight10": 0,
-       "ret": -13.9
-      },
-      {
-       "ticker": "HIMX",
-       "name": "HIMAX TECHNOLOGIES INC ADR",
-       "funds": 1,
-       "weight": 2.6,
-       "weight10": 0,
-       "ret": -7.8
+       "ret": -3.9
       },
       {
        "ticker": "AVGO",
        "name": "BROADCOM INC.",
-       "funds": 189,
-       "weight": 2.4,
+       "funds": 192,
+       "weight": 2.6,
        "weight10": 0,
        "ret": 16.7
       },
       {
+       "ticker": "ET",
+       "name": "ENERGY TRANSFER LP",
+       "funds": 11,
+       "weight": 2.4,
+       "weight10": 0,
+       "ret": 0.9
+      },
+      {
+       "ticker": "AMAT",
+       "name": "APPLIED MATERIALS, INC.",
+       "funds": 128,
+       "weight": 2.2,
+       "weight10": 0,
+       "ret": -13.9
+      },
+      {
        "ticker": "LLY",
        "name": "Eli Lilly",
-       "funds": 143,
-       "weight": 2.2,
+       "funds": 148,
+       "weight": 1.9,
        "weight10": 0,
        "ret": -2.0
       },
       {
        "ticker": "MA",
        "name": "MASTERCARD INCORPORATED.",
-       "funds": 134,
-       "weight": 1.9,
+       "funds": 133,
+       "weight": 1.7,
        "weight10": 0,
        "ret": 3.6
       },
       {
-       "ticker": "ET",
-       "name": "ENERGY TRANSFER LP",
-       "funds": 11,
-       "weight": 1.7,
-       "weight10": 0,
-       "ret": 0.9
-      },
-      {
-       "ticker": "JPM",
-       "name": "JPMorgan Chase & Co",
-       "funds": 138,
-       "weight": 1.5,
-       "weight10": 0,
-       "ret": -3.9
-      },
-      {
        "ticker": "INTC",
        "name": "Intel",
-       "funds": 85,
-       "weight": 1.3,
+       "funds": 92,
+       "weight": 1.5,
        "weight10": 0,
        "ret": -8.7
-      },
-      {
-       "ticker": "SNDK",
-       "name": "SANDISK CORP",
-       "funds": 87,
-       "weight": 1.1,
-       "weight10": 0,
-       "ret": -6.8
       },
       {
        "ticker": "MPLX",
        "name": "MPLX L.P.",
        "funds": 9,
-       "weight": 0.9,
+       "weight": 1.3,
        "weight10": 0,
        "ret": 4.2
       },
       {
+       "ticker": "UNH",
+       "name": "UNITEDHEALTH GROUP INC",
+       "funds": 136,
+       "weight": 1.1,
+       "weight10": 0,
+       "ret": 0.6
+      },
+      {
+       "ticker": "PAA",
+       "name": "Plains All American Pipeline, ",
+       "funds": 7,
+       "weight": 0.9,
+       "weight10": 0,
+       "ret": 2.1
+      },
+      {
        "ticker": "LRCX",
        "name": "LAM RESEARCH CORP",
-       "funds": 120,
+       "funds": 121,
        "weight": 0.6,
        "weight10": 0,
        "ret": -13.4
       },
       {
-       "ticker": "UNH",
-       "name": "UNITEDHEALTH GROUP INC",
-       "funds": 132,
+       "ticker": "SNOW",
+       "name": "Snowflake Inc",
+       "funds": 87,
        "weight": 0.4,
        "weight10": 0,
-       "ret": 0.6
+       "ret": -0.4
       },
       {
-       "ticker": "CAT",
-       "name": "CATERPILLAR INC",
-       "funds": 83,
+       "ticker": "WES",
+       "name": "Western Midstream Partners, L.",
+       "funds": 10,
        "weight": 0.2,
        "weight10": 0,
-       "ret": -0.2
+       "ret": -1.7
       }
      ]
     },
@@ -1335,46 +1335,46 @@
      "note": "폭넓은 보유·신규매수·보유폭 증가",
      "weight": "rank",
      "sub": "검증 2024-09 ~ 2026-05 백테스트",
-     "post": -7.0,
-     "post10": -7.5,
+     "post": -7.5,
+     "post10": -7.4,
      "alpha": "+7.0%",
-     "t": "1.22",
+     "t": "1.23",
      "sharpe": "1.16",
-     "cagr": "30.1%",
+     "cagr": "30.0%",
      "bt_curve": [
       3.4,
-      5.4,
-      12.8,
-      13.7,
-      17.9,
-      13.7,
-      5.6,
-      6.0,
-      15.9,
-      23.8,
-      26.8,
-      33.7,
-      39.5,
-      43.4,
+      5.3,
+      12.7,
+      13.6,
+      17.8,
+      13.6,
+      5.5,
+      5.9,
+      15.8,
+      23.7,
+      26.7,
+      33.6,
+      39.4,
+      43.3,
+      41.4,
       41.5,
-      41.6,
       39.6,
       36.4,
       30.0,
-      53.0,
-      69.2,
-      75.7,
-      70.2,
-      73.9,
-      84.2,
-      63.6,
-      52.5,
-      57.3
+      52.8,
+      69.0,
+      75.5,
+      70.0,
+      73.7,
+      84.0,
+      63.4,
+      52.3,
+      56.4
      ],
-     "alpha10": "+19.1%",
-     "t10": "2.09",
+     "alpha10": "+19.6%",
+     "t10": "2.18",
      "sharpe10": "1.04",
-     "cagr10": "32.5%",
+     "cagr10": "31.9%",
      "bt_curve10": [
       5.2,
       8.2,
@@ -1394,261 +1394,261 @@
       53.7,
       52.7,
       40.5,
-      34.4,
-      62.9,
-      75.5,
-      64.2,
-      72.3,
-      79.5,
-      90.1,
+      34.7,
+      61.6,
       74.0,
-      60.8,
-      62.3
+      62.8,
+      70.9,
+      77.9,
+      88.5,
+      72.5,
+      59.5,
+      61.1
      ],
-     "since_rebal": 0.28,
-     "vs_spy": -0.21,
-     "since_rebal10": -1.21,
-     "vs_spy10": -1.7,
+     "since_rebal": 0.21,
+     "vs_spy": -0.28,
+     "since_rebal10": -0.4,
+     "vs_spy10": -0.88,
      "holds": [
+      {
+       "ticker": "XOM",
+       "name": "EXXONMOBIL HOLDINGS CORPORATIO",
+       "funds": 73,
+       "weight": 6.5,
+       "weight10": 18.2,
+       "ret": -1.2
+      },
       {
        "ticker": "AAPL",
        "name": "APPLE INC.",
-       "funds": 195,
-       "weight": 6.5,
-       "weight10": 18.2,
+       "funds": 203,
+       "weight": 6.2,
+       "weight10": 16.4,
        "ret": -1.6
       },
       {
        "ticker": "MSFT",
        "name": "Microsoft",
-       "funds": 239,
-       "weight": 6.2,
-       "weight10": 16.4,
+       "funds": 245,
+       "weight": 6.0,
+       "weight10": 14.5,
        "ret": -1.9
       },
       {
        "ticker": "NVDA",
        "name": "NVIDIA CORP",
-       "funds": 194,
-       "weight": 6.0,
-       "weight10": 14.5,
-       "ret": -9.3
-      },
-      {
-       "ticker": "MU",
-       "name": "MICRON TECHNOLOGY, INC.",
-       "funds": 141,
+       "funds": 203,
        "weight": 5.8,
        "weight10": 12.7,
-       "ret": 3.9
+       "ret": -9.3
       },
       {
        "ticker": "AMZN",
        "name": "Amazon.com Inc",
-       "funds": 214,
+       "funds": 220,
        "weight": 5.6,
        "weight10": 10.9,
        "ret": 4.5
       },
       {
-       "ticker": "GOOGL",
-       "name": "Alphabet Inc",
-       "funds": 188,
+       "ticker": "MU",
+       "name": "MICRON TECHNOLOGY, INC.",
+       "funds": 147,
        "weight": 5.4,
        "weight10": 9.1,
+       "ret": 3.9
+      },
+      {
+       "ticker": "SPCX",
+       "name": "SPACE EXPLORATION TECHNOLOGIES",
+       "funds": 64,
+       "weight": 5.2,
+       "weight10": 7.3,
+       "ret": 12.8
+      },
+      {
+       "ticker": "GOOGL",
+       "name": "Alphabet Inc",
+       "funds": 182,
+       "weight": 4.9,
+       "weight10": 5.5,
        "ret": -2.3
       },
       {
        "ticker": "AMD",
        "name": "ADVANCED MICRO DEVICES, INC.",
-       "funds": 126,
-       "weight": 5.2,
-       "weight10": 7.3,
+       "funds": 131,
+       "weight": 4.7,
+       "weight10": 3.6,
        "ret": 3.8
       },
       {
        "ticker": "AMAT",
        "name": "APPLIED MATERIALS, INC.",
-       "funds": 120,
-       "weight": 4.9,
-       "weight10": 5.5,
-       "ret": -13.9
-      },
-      {
-       "ticker": "SPCX",
-       "name": "SPACE EXPLORATION TECHNOLOGIES",
-       "funds": 50,
-       "weight": 4.7,
-       "weight10": 3.6,
-       "ret": 12.8
-      },
-      {
-       "ticker": "XOM",
-       "name": "EXXONMOBIL HOLDINGS CORPORATIO",
-       "funds": 23,
+       "funds": 128,
        "weight": 4.5,
        "weight10": 1.8,
-       "ret": -1.2
+       "ret": -13.9
       },
       {
        "ticker": "AVGO",
        "name": "BROADCOM INC.",
-       "funds": 189,
+       "funds": 192,
        "weight": 4.3,
        "weight10": 0,
        "ret": 16.7
       },
       {
-       "ticker": "SNDK",
-       "name": "SANDISK CORP",
+       "ticker": "SNOW",
+       "name": "Snowflake Inc",
        "funds": 87,
        "weight": 4.1,
        "weight10": 0,
-       "ret": -6.8
-      },
-      {
-       "ticker": "LLY",
-       "name": "Eli Lilly",
-       "funds": 143,
-       "weight": 3.9,
-       "weight10": 0,
-       "ret": -2.0
+       "ret": -0.4
       },
       {
        "ticker": "LRCX",
        "name": "LAM RESEARCH CORP",
-       "funds": 120,
-       "weight": 3.7,
+       "funds": 121,
+       "weight": 3.9,
        "weight10": 0,
        "ret": -13.4
       },
       {
        "ticker": "INTC",
        "name": "Intel",
-       "funds": 85,
-       "weight": 3.4,
+       "funds": 92,
+       "weight": 3.7,
        "weight10": 0,
        "ret": -8.7
-      },
-      {
-       "ticker": "HONA",
-       "name": "Honeywell International Inc",
-       "funds": 45,
-       "weight": 3.2,
-       "weight10": 0,
-       "ret": 2.0
-      },
-      {
-       "ticker": "HON",
-       "name": "Honeywell International Inc",
-       "funds": 46,
-       "weight": 3.0,
-       "weight10": 0,
-       "ret": 0.3
-      },
-      {
-       "ticker": "LITE",
-       "name": "LUMENTUM HOLDINGS INC.",
-       "funds": 76,
-       "weight": 2.8,
-       "weight10": 0,
-       "ret": 9.0
-      },
-      {
-       "ticker": "GOOG",
-       "name": "Alphabet Inc",
-       "funds": 114,
-       "weight": 2.6,
-       "weight10": 0,
-       "ret": -2.4
       },
       {
        "ticker": "ET",
        "name": "ENERGY TRANSFER LP",
        "funds": 11,
-       "weight": 2.4,
+       "weight": 3.4,
        "weight10": 0,
        "ret": 0.9
       },
       {
        "ticker": "META",
        "name": "META PLATFORMS, INC.",
-       "funds": 208,
-       "weight": 2.2,
+       "funds": 206,
+       "weight": 3.2,
        "weight10": 0,
        "ret": 13.8
+      },
+      {
+       "ticker": "JPM",
+       "name": "JPMorgan Chase & Co",
+       "funds": 142,
+       "weight": 3.0,
+       "weight10": 0,
+       "ret": -3.9
+      },
+      {
+       "ticker": "LLY",
+       "name": "Eli Lilly",
+       "funds": 148,
+       "weight": 2.8,
+       "weight10": 0,
+       "ret": -2.0
+      },
+      {
+       "ticker": "GOOG",
+       "name": "Alphabet Inc",
+       "funds": 115,
+       "weight": 2.6,
+       "weight10": 0,
+       "ret": -2.4
       },
       {
        "ticker": "MPLX",
        "name": "MPLX L.P.",
        "funds": 9,
-       "weight": 1.9,
+       "weight": 2.4,
        "weight10": 0,
        "ret": 4.2
       },
       {
-       "ticker": "SNOW",
-       "name": "Snowflake Inc",
-       "funds": 77,
+       "ticker": "SNDK",
+       "name": "SANDISK CORP",
+       "funds": 95,
+       "weight": 2.2,
+       "weight10": 0,
+       "ret": -6.8
+      },
+      {
+       "ticker": "UNH",
+       "name": "UNITEDHEALTH GROUP INC",
+       "funds": 136,
+       "weight": 1.9,
+       "weight10": 0,
+       "ret": 0.6
+      },
+      {
+       "ticker": "PAA",
+       "name": "Plains All American Pipeline, ",
+       "funds": 7,
        "weight": 1.7,
        "weight10": 0,
-       "ret": -0.4
+       "ret": 2.1
+      },
+      {
+       "ticker": "WELL",
+       "name": "WELLTOWER OP LLC",
+       "funds": 68,
+       "weight": 1.5,
+       "weight10": 0,
+       "ret": 10.3
+      },
+      {
+       "ticker": "V",
+       "name": "VISA INC.",
+       "funds": 147,
+       "weight": 1.3,
+       "weight10": 0,
+       "ret": 5.3
+      },
+      {
+       "ticker": "WES",
+       "name": "Western Midstream Partners, L.",
+       "funds": 10,
+       "weight": 1.1,
+       "weight10": 0,
+       "ret": -1.7
+      },
+      {
+       "ticker": "CAT",
+       "name": "CATERPILLAR INC",
+       "funds": 86,
+       "weight": 0.9,
+       "weight10": 0,
+       "ret": -0.2
       },
       {
        "ticker": "DDOG",
        "name": "DATADOG, INC.",
-       "funds": 78,
-       "weight": 1.5,
+       "funds": 83,
+       "weight": 0.6,
        "weight10": 0,
        "ret": 6.5
       },
       {
        "ticker": "PANW",
        "name": "PALO ALTO NETWORKS, INC.",
-       "funds": 79,
-       "weight": 1.3,
+       "funds": 82,
+       "weight": 0.4,
        "weight10": 0,
        "ret": 26.0
       },
       {
-       "ticker": "CAT",
-       "name": "CATERPILLAR INC",
-       "funds": 83,
-       "weight": 1.1,
-       "weight10": 0,
-       "ret": -0.2
-      },
-      {
-       "ticker": "MRK",
-       "name": "Merck & Co Inc",
-       "funds": 123,
-       "weight": 0.9,
-       "weight10": 0,
-       "ret": -1.0
-      },
-      {
-       "ticker": "JPM",
-       "name": "JPMorgan Chase & Co",
-       "funds": 138,
-       "weight": 0.6,
-       "weight10": 0,
-       "ret": -3.9
-      },
-      {
-       "ticker": "V",
-       "name": "VISA INC.",
-       "funds": 145,
-       "weight": 0.4,
-       "weight10": 0,
-       "ret": 5.3
-      },
-      {
-       "ticker": "UNH",
-       "name": "UNITEDHEALTH GROUP INC",
-       "funds": 132,
+       "ticker": "LITE",
+       "name": "LUMENTUM HOLDINGS INC.",
+       "funds": 79,
        "weight": 0.2,
        "weight10": 0,
-       "ret": 0.6
+       "ret": 9.0
       }
      ]
     },
@@ -1801,7 +1801,7 @@
       {
        "ticker": "V",
        "name": "VISA INC.",
-       "funds": 1115,
+       "funds": 1116,
        "weight": 4.7,
        "weight10": 3.6,
        "ret": 5.3
@@ -1833,7 +1833,7 @@
       {
        "ticker": "MU",
        "name": "MICRON TECHNOLOGY, INC.",
-       "funds": 626,
+       "funds": 625,
        "weight": 3.9,
        "weight10": 0,
        "ret": 3.9
@@ -1873,7 +1873,7 @@
       {
        "ticker": "AMD",
        "name": "ADVANCED MICRO DEVICES, INC.",
-       "funds": 690,
+       "funds": 689,
        "weight": 2.8,
        "weight10": 0,
        "ret": 3.8
@@ -1990,10 +1990,10 @@
      "weight": "rank",
      "sub": "검증 2024-09 ~ 2026-05 백테스트",
      "post": 0.8,
-     "post10": 3.6,
-     "alpha": "+7.6%",
+     "post10": 3.8,
+     "alpha": "+7.7%",
      "t": "2.17",
-     "sharpe": "2.38",
+     "sharpe": "2.39",
      "cagr": "21.2%",
      "bt_curve": [
       0.6,
@@ -2014,16 +2014,16 @@
       29.4,
       33.9,
       35.3,
-      32.2,
+      32.3,
       45.1,
       46.9,
-      42.9,
-      50.9,
+      42.8,
+      50.8,
       55.1,
       50.1,
       50.1,
-      43.6,
-      48.1
+      43.5,
+      48.0
      ],
      "alpha10": "+8.5%",
      "t10": "1.25",
@@ -2057,12 +2057,12 @@
       57.0,
       62.2,
       49.1,
-      50.9
+      51.2
      ],
-     "since_rebal": 1.38,
-     "vs_spy": 0.9,
-     "since_rebal10": -0.36,
-     "vs_spy10": -0.85,
+     "since_rebal": 1.47,
+     "vs_spy": 0.98,
+     "since_rebal10": -0.16,
+     "vs_spy10": -0.64,
      "holds": [
       {
        "ticker": "ET",
@@ -2081,25 +2081,25 @@
        "ret": 4.2
       },
       {
-       "ticker": "NVDA",
-       "name": "NVIDIA CORP",
-       "funds": 194,
-       "weight": 6.0,
-       "weight10": 14.5,
-       "ret": -9.3
-      },
-      {
        "ticker": "PAA",
        "name": "Plains All American Pipeline, ",
-       "funds": 8,
+       "funds": 7,
+       "weight": 6.0,
+       "weight10": 14.5,
+       "ret": 2.1
+      },
+      {
+       "ticker": "NVDA",
+       "name": "NVIDIA CORP",
+       "funds": 203,
        "weight": 5.8,
        "weight10": 12.7,
-       "ret": 2.1
+       "ret": -9.3
       },
       {
        "ticker": "WES",
        "name": "Western Midstream Partners, L.",
-       "funds": 12,
+       "funds": 10,
        "weight": 5.6,
        "weight10": 10.9,
        "ret": -1.7
@@ -2107,7 +2107,7 @@
       {
        "ticker": "AAPL",
        "name": "APPLE INC.",
-       "funds": 195,
+       "funds": 203,
        "weight": 5.4,
        "weight10": 9.1,
        "ret": -1.6
@@ -2115,7 +2115,7 @@
       {
        "ticker": "MSFT",
        "name": "Microsoft",
-       "funds": 239,
+       "funds": 245,
        "weight": 5.2,
        "weight10": 7.3,
        "ret": -1.9
@@ -2123,7 +2123,7 @@
       {
        "ticker": "SUN",
        "name": "Sunoco L.P.",
-       "funds": 11,
+       "funds": 10,
        "weight": 4.9,
        "weight10": 5.5,
        "ret": 2.5
@@ -2131,7 +2131,7 @@
       {
        "ticker": "AMZN",
        "name": "Amazon.com Inc",
-       "funds": 214,
+       "funds": 220,
        "weight": 4.7,
        "weight10": 3.6,
        "ret": 4.5
@@ -2147,7 +2147,7 @@
       {
        "ticker": "GOOGL",
        "name": "Alphabet Inc",
-       "funds": 188,
+       "funds": 182,
        "weight": 4.3,
        "weight10": 0,
        "ret": -2.3
@@ -2155,34 +2155,34 @@
       {
        "ticker": "GOOG",
        "name": "Alphabet Inc",
-       "funds": 114,
+       "funds": 115,
        "weight": 4.1,
        "weight10": 0,
        "ret": -2.4
       },
       {
+       "ticker": "ARCC",
+       "name": "ARES CAPITAL CORPORATION",
+       "funds": 3,
+       "weight": 3.9,
+       "weight10": 0,
+       "ret": -0.7
+      },
+      {
        "ticker": "HESM",
        "name": "Hess Midstream LP",
        "funds": 11,
-       "weight": 3.9,
+       "weight": 3.7,
        "weight10": 0,
        "ret": 2.7
       },
       {
-       "ticker": "AVGO",
-       "name": "BROADCOM INC.",
-       "funds": 189,
-       "weight": 3.7,
-       "weight10": 0,
-       "ret": 16.7
-      },
-      {
-       "ticker": "BN",
-       "name": "BROOKFIELD CORP",
+       "ticker": "USAC",
+       "name": "USA Compression Partners, L.P.",
        "funds": 8,
        "weight": 3.4,
        "weight10": 0,
-       "ret": 2.4
+       "ret": 4.8
       },
       {
        "ticker": "NGL",
@@ -2193,44 +2193,44 @@
        "ret": 6.5
       },
       {
-       "ticker": "TSM",
-       "name": "Taiwan Semiconductor ADS",
-       "funds": 71,
+       "ticker": "AVGO",
+       "name": "BROADCOM INC.",
+       "funds": 192,
        "weight": 3.0,
        "weight10": 0,
-       "ret": -7.7
+       "ret": 16.7
       },
       {
-       "ticker": "ARCC",
-       "name": "ARES CAPITAL CORPORATION",
-       "funds": 4,
+       "ticker": "META",
+       "name": "META PLATFORMS, INC.",
+       "funds": 206,
        "weight": 2.8,
        "weight10": 0,
-       "ret": -0.7
+       "ret": 13.8
       },
       {
        "ticker": "WELL",
        "name": "WELLTOWER OP LLC",
-       "funds": 67,
+       "funds": 68,
        "weight": 2.6,
        "weight10": 0,
        "ret": 10.3
       },
       {
-       "ticker": "META",
-       "name": "META PLATFORMS, INC.",
-       "funds": 208,
+       "ticker": "TSM",
+       "name": "Taiwan Semiconductor ADS",
+       "funds": 73,
        "weight": 2.4,
        "weight10": 0,
-       "ret": 13.8
+       "ret": -7.7
       },
       {
-       "ticker": "USAC",
-       "name": "USA Compression Partners, L.P.",
-       "funds": 6,
+       "ticker": "BN",
+       "name": "BROOKFIELD CORP",
+       "funds": 9,
        "weight": 2.2,
        "weight10": 0,
-       "ret": 4.8
+       "ret": 2.4
       },
       {
        "ticker": "GEL",
@@ -2241,52 +2241,52 @@
        "ret": 1.6
       },
       {
-       "ticker": "LLY",
-       "name": "Eli Lilly",
-       "funds": 143,
-       "weight": 1.7,
-       "weight10": 0,
-       "ret": -2.0
-      },
-      {
        "ticker": "BRK/A",
        "name": "Berkshire Hathaway Inc.",
        "funds": 3,
-       "weight": 1.5,
+       "weight": 1.7,
        "weight10": 0,
        "ret": 2.6
       },
       {
+       "ticker": "LLY",
+       "name": "Eli Lilly",
+       "funds": 148,
+       "weight": 1.5,
+       "weight10": 0,
+       "ret": -2.0
+      },
+      {
        "ticker": "PAGP",
        "name": "Plains GP Holdings LP",
-       "funds": 9,
+       "funds": 10,
        "weight": 1.3,
        "weight10": 0,
        "ret": 1.1
       },
       {
-       "ticker": "MU",
-       "name": "MICRON TECHNOLOGY, INC.",
-       "funds": 141,
-       "weight": 1.1,
-       "weight10": 0,
-       "ret": 3.9
-      },
-      {
        "ticker": "JPM",
        "name": "JPMorgan Chase & Co",
-       "funds": 138,
-       "weight": 0.9,
+       "funds": 142,
+       "weight": 1.1,
        "weight10": 0,
        "ret": -3.9
       },
       {
-       "ticker": "XOM",
-       "name": "EXXONMOBIL HOLDINGS CORPORATIO",
-       "funds": 23,
+       "ticker": "V",
+       "name": "VISA INC.",
+       "funds": 147,
+       "weight": 0.9,
+       "weight10": 0,
+       "ret": 5.3
+      },
+      {
+       "ticker": "PLD",
+       "name": "Prologis Inc",
+       "funds": 65,
        "weight": 0.6,
        "weight10": 0,
-       "ret": -1.2
+       "ret": 4.7
       },
       {
        "ticker": "EQIX",
@@ -2297,12 +2297,12 @@
        "ret": 6.2
       },
       {
-       "ticker": "V",
-       "name": "VISA INC.",
-       "funds": 145,
+       "ticker": "MA",
+       "name": "MASTERCARD INCORPORATED.",
+       "funds": 133,
        "weight": 0.2,
        "weight10": 0,
-       "ret": 5.3
+       "ret": 3.6
       }
      ]
     },
@@ -2313,320 +2313,320 @@
      "note": "뮤추얼펀드 최강 신호",
      "weight": "rank",
      "sub": "검증 2024-09 ~ 2026-05 백테스트",
-     "post": -11.0,
-     "post10": -15.2,
-     "alpha": "+11.1%",
-     "t": "1.47",
-     "sharpe": "1.23",
+     "post": -11.6,
+     "post10": -15.6,
+     "alpha": "+11.2%",
+     "t": "1.48",
+     "sharpe": "1.24",
      "cagr": "32.4%",
      "bt_curve": [
       4.5,
       5.7,
       12.0,
-      12.3,
+      12.4,
       17.4,
       10.7,
       5.2,
       8.0,
-      17.3,
+      17.4,
       25.1,
       24.6,
-      34.3,
+      34.4,
       40.6,
-      41.4,
-      41.7,
+      41.5,
+      41.8,
       42.7,
       41.2,
       39.5,
-      33.5,
-      59.0,
-      75.4,
-      87.9,
-      77.0,
-      80.2,
-      92.4,
-      66.1,
-      50.9,
-      56.2
+      33.6,
+      58.5,
+      75.3,
+      87.7,
+      76.8,
+      80.0,
+      92.3,
+      65.9,
+      50.8,
+      54.9
      ],
-     "alpha10": "+17.5%",
-     "t10": "1.18",
-     "sharpe10": "0.99",
-     "cagr10": "37.3%",
+     "alpha10": "+17.7%",
+     "t10": "1.19",
+     "sharpe10": "1.00",
+     "cagr10": "37.5%",
      "bt_curve10": [
-      4.5,
+      4.4,
       6.9,
-      13.8,
-      22.4,
-      23.5,
-      15.2,
-      5.6,
-      7.8,
-      21.2,
-      31.6,
-      36.1,
-      46.6,
-      49.1,
-      48.6,
-      50.1,
-      51.5,
+      14.1,
+      22.7,
+      23.8,
+      15.5,
+      5.9,
+      8.1,
+      21.5,
+      31.9,
+      36.5,
+      47.0,
+      49.5,
+      49.0,
       50.5,
-      40.9,
-      30.5,
-      65.3,
-      88.5,
-      112.9,
-      85.1,
-      88.6,
-      105.8,
-      74.9,
-      55.7,
-      59.9
+      51.9,
+      50.9,
+      41.3,
+      30.8,
+      65.8,
+      89.0,
+      113.5,
+      85.6,
+      89.1,
+      106.3,
+      75.3,
+      56.1,
+      59.5
      ],
-     "since_rebal": 0.36,
-     "vs_spy": -0.12,
-     "since_rebal10": -0.1,
-     "vs_spy10": -0.58,
+     "since_rebal": -0.36,
+     "vs_spy": -0.84,
+     "since_rebal10": 0.14,
+     "vs_spy10": -0.34,
      "holds": [
+      {
+       "ticker": "XOM",
+       "name": "EXXONMOBIL HOLDINGS CORPORATIO",
+       "funds": 73,
+       "weight": 6.5,
+       "weight10": 18.2,
+       "ret": -1.2
+      },
       {
        "ticker": "AAPL",
        "name": "APPLE INC.",
-       "funds": 195,
-       "weight": 6.5,
-       "weight10": 18.2,
-       "ret": -1.6
-      },
-      {
-       "ticker": "MU",
-       "name": "MICRON TECHNOLOGY, INC.",
-       "funds": 141,
+       "funds": 203,
        "weight": 6.2,
        "weight10": 16.4,
-       "ret": 3.9
+       "ret": -1.6
       },
       {
        "ticker": "MSFT",
        "name": "Microsoft",
-       "funds": 239,
+       "funds": 245,
        "weight": 6.0,
        "weight10": 14.5,
        "ret": -1.9
       },
       {
-       "ticker": "AMD",
-       "name": "ADVANCED MICRO DEVICES, INC.",
-       "funds": 126,
+       "ticker": "MU",
+       "name": "MICRON TECHNOLOGY, INC.",
+       "funds": 147,
        "weight": 5.8,
        "weight10": 12.7,
-       "ret": 3.8
+       "ret": 3.9
       },
       {
-       "ticker": "XOM",
-       "name": "EXXONMOBIL HOLDINGS CORPORATIO",
-       "funds": 23,
+       "ticker": "SPCX",
+       "name": "SPACE EXPLORATION TECHNOLOGIES",
+       "funds": 64,
        "weight": 5.6,
        "weight10": 10.9,
-       "ret": -1.2
+       "ret": 12.8
+      },
+      {
+       "ticker": "AMD",
+       "name": "ADVANCED MICRO DEVICES, INC.",
+       "funds": 131,
+       "weight": 5.4,
+       "weight10": 9.1,
+       "ret": 3.8
       },
       {
        "ticker": "AMAT",
        "name": "APPLIED MATERIALS, INC.",
-       "funds": 120,
-       "weight": 5.4,
-       "weight10": 9.1,
+       "funds": 128,
+       "weight": 5.2,
+       "weight10": 7.3,
        "ret": -13.9
       },
       {
        "ticker": "AMZN",
        "name": "Amazon.com Inc",
-       "funds": 214,
-       "weight": 5.2,
-       "weight10": 7.3,
+       "funds": 220,
+       "weight": 4.9,
+       "weight10": 5.5,
        "ret": 4.5
       },
       {
-       "ticker": "SPCX",
-       "name": "SPACE EXPLORATION TECHNOLOGIES",
-       "funds": 50,
-       "weight": 4.9,
-       "weight10": 5.5,
-       "ret": 12.8
-      },
-      {
-       "ticker": "SNDK",
-       "name": "SANDISK CORP",
-       "funds": 87,
+       "ticker": "NVDA",
+       "name": "NVIDIA CORP",
+       "funds": 203,
        "weight": 4.7,
        "weight10": 3.6,
-       "ret": -6.8
-      },
-      {
-       "ticker": "GOOGL",
-       "name": "Alphabet Inc",
-       "funds": 188,
-       "weight": 4.5,
-       "weight10": 1.8,
-       "ret": -2.3
-      },
-      {
-       "ticker": "CAT",
-       "name": "CATERPILLAR INC",
-       "funds": 83,
-       "weight": 4.3,
-       "weight10": 0,
-       "ret": -0.2
-      },
-      {
-       "ticker": "LITE",
-       "name": "LUMENTUM HOLDINGS INC.",
-       "funds": 76,
-       "weight": 4.1,
-       "weight10": 0,
-       "ret": 9.0
+       "ret": -9.3
       },
       {
        "ticker": "LRCX",
        "name": "LAM RESEARCH CORP",
-       "funds": 120,
-       "weight": 3.9,
-       "weight10": 0,
+       "funds": 121,
+       "weight": 4.5,
+       "weight10": 1.8,
        "ret": -13.4
       },
       {
        "ticker": "INTC",
        "name": "Intel",
-       "funds": 85,
-       "weight": 3.7,
+       "funds": 92,
+       "weight": 4.3,
        "weight10": 0,
        "ret": -8.7
       },
       {
+       "ticker": "SNOW",
+       "name": "Snowflake Inc",
+       "funds": 87,
+       "weight": 4.1,
+       "weight10": 0,
+       "ret": -0.4
+      },
+      {
+       "ticker": "CAT",
+       "name": "CATERPILLAR INC",
+       "funds": 86,
+       "weight": 3.9,
+       "weight10": 0,
+       "ret": -0.2
+      },
+      {
+       "ticker": "SNDK",
+       "name": "SANDISK CORP",
+       "funds": 95,
+       "weight": 3.7,
+       "weight10": 0,
+       "ret": -6.8
+      },
+      {
+       "ticker": "UNH",
+       "name": "UNITEDHEALTH GROUP INC",
+       "funds": 136,
+       "weight": 3.4,
+       "weight10": 0,
+       "ret": 0.6
+      },
+      {
+       "ticker": "GOOGL",
+       "name": "Alphabet Inc",
+       "funds": 182,
+       "weight": 3.2,
+       "weight10": 0,
+       "ret": -2.3
+      },
+      {
+       "ticker": "LITE",
+       "name": "LUMENTUM HOLDINGS INC.",
+       "funds": 79,
+       "weight": 3.0,
+       "weight10": 0,
+       "ret": 9.0
+      },
+      {
+       "ticker": "DELL",
+       "name": "DELL TECHNOLOGIES INC.",
+       "funds": 72,
+       "weight": 2.8,
+       "weight10": 0,
+       "ret": 4.7
+      },
+      {
+       "ticker": "PWR",
+       "name": "QUANTA SERVICES, INC.",
+       "funds": 72,
+       "weight": 2.6,
+       "weight10": 0,
+       "ret": 2.4
+      },
+      {
+       "ticker": "PANW",
+       "name": "PALO ALTO NETWORKS, INC.",
+       "funds": 82,
+       "weight": 2.4,
+       "weight10": 0,
+       "ret": 26.0
+      },
+      {
+       "ticker": "HONA",
+       "name": "Honeywell International Inc",
+       "funds": 47,
+       "weight": 2.2,
+       "weight10": 0,
+       "ret": 2.0
+      },
+      {
+       "ticker": "JPM",
+       "name": "JPMorgan Chase & Co",
+       "funds": 142,
+       "weight": 1.9,
+       "weight10": 0,
+       "ret": -3.9
+      },
+      {
        "ticker": "DDOG",
        "name": "DATADOG, INC.",
-       "funds": 78,
-       "weight": 3.4,
+       "funds": 83,
+       "weight": 1.7,
        "weight10": 0,
        "ret": 6.5
       },
       {
        "ticker": "LLY",
        "name": "Eli Lilly",
-       "funds": 143,
-       "weight": 3.2,
+       "funds": 148,
+       "weight": 1.5,
        "weight10": 0,
        "ret": -2.0
       },
       {
-       "ticker": "MRK",
-       "name": "Merck & Co Inc",
-       "funds": 123,
-       "weight": 3.0,
+       "ticker": "STT",
+       "name": "STATE STREET CORPORATION",
+       "funds": 70,
+       "weight": 1.3,
        "weight10": 0,
-       "ret": -1.0
+       "ret": -4.2
       },
       {
-       "ticker": "SNOW",
-       "name": "Snowflake Inc",
-       "funds": 77,
-       "weight": 2.8,
+       "ticker": "EQR",
+       "name": "Equity Residential Properties ",
+       "funds": 40,
+       "weight": 1.1,
        "weight10": 0,
-       "ret": -0.4
-      },
-      {
-       "ticker": "DELL",
-       "name": "DELL TECHNOLOGIES INC.",
-       "funds": 69,
-       "weight": 2.6,
-       "weight10": 0,
-       "ret": 4.7
-      },
-      {
-       "ticker": "PANW",
-       "name": "PALO ALTO NETWORKS, INC.",
-       "funds": 79,
-       "weight": 2.4,
-       "weight10": 0,
-       "ret": 26.0
-      },
-      {
-       "ticker": "NFLX",
-       "name": "NETFLIX, INC.",
-       "funds": 120,
-       "weight": 2.2,
-       "weight10": 0,
-       "ret": 7.5
-      },
-      {
-       "ticker": "UNH",
-       "name": "UNITEDHEALTH GROUP INC",
-       "funds": 132,
-       "weight": 1.9,
-       "weight10": 0,
-       "ret": 0.6
+       "ret": null
       },
       {
        "ticker": "COF",
        "name": "CAPITAL ONE FINANCIAL CORP",
-       "funds": 83,
-       "weight": 1.7,
+       "funds": 84,
+       "weight": 0.9,
        "weight10": 0,
        "ret": -5.8
       },
       {
-       "ticker": "ALAB",
-       "name": "Astera Labs, Inc.",
-       "funds": 43,
-       "weight": 1.5,
-       "weight10": 0,
-       "ret": -8.5
-      },
-      {
-       "ticker": "TER",
-       "name": "TERADYNE INC",
-       "funds": 66,
-       "weight": 1.3,
-       "weight10": 0,
-       "ret": -11.4
-      },
-      {
-       "ticker": "ANET",
-       "name": "Arista Networks Inc",
-       "funds": 88,
-       "weight": 1.1,
-       "weight10": 0,
-       "ret": 19.8
-      },
-      {
-       "ticker": "PWR",
-       "name": "QUANTA SERVICES, INC.",
-       "funds": 68,
-       "weight": 0.9,
-       "weight10": 0,
-       "ret": 2.4
-      },
-      {
-       "ticker": "HONA",
-       "name": "Honeywell International Inc",
-       "funds": 45,
+       "ticker": "GLW",
+       "name": "CORNING INC",
+       "funds": 65,
        "weight": 0.6,
        "weight10": 0,
-       "ret": 2.0
+       "ret": -9.4
       },
       {
-       "ticker": "NRG",
-       "name": "NRG ENERGY INC",
-       "funds": 61,
+       "ticker": "META",
+       "name": "META PLATFORMS, INC.",
+       "funds": 206,
        "weight": 0.4,
        "weight10": 0,
-       "ret": 7.8
+       "ret": 13.8
       },
       {
-       "ticker": "NET",
-       "name": "CLOUDFLARE, INC.",
-       "funds": 62,
+       "ticker": "WDC",
+       "name": "WESTERN DIGITAL CORP",
+       "funds": 94,
        "weight": 0.2,
        "weight10": 0,
-       "ret": 19.4
+       "ret": 6.7
       }
      ]
     },
@@ -2637,12 +2637,12 @@
      "note": "뮤추얼펀드는 분산적이라 약함",
      "weight": "rank",
      "sub": "검증 2024-09 ~ 2026-05 백테스트",
-     "post": 2.1,
-     "post10": -3.2,
-     "alpha": "+3.0%",
-     "t": "0.73",
+     "post": 2.2,
+     "post10": -3.3,
+     "alpha": "+2.9%",
+     "t": "0.71",
      "sharpe": "1.10",
-     "cagr": "18.3%",
+     "cagr": "18.4%",
      "bt_curve": [
       0.7,
       0.3,
@@ -2664,14 +2664,14 @@
       26.4,
       21.1,
       34.9,
-      40.1,
-      36.6,
-      41.6,
-      45.4,
-      49.3,
-      44.1,
-      39.4,
-      43.1
+      40.3,
+      36.8,
+      41.8,
+      45.6,
+      49.5,
+      44.3,
+      39.6,
+      43.3
      ],
      "alpha10": "+8.6%",
      "t10": "1.21",
@@ -2705,41 +2705,41 @@
       64.7,
       54.9,
       49.9,
-      52.6
+      52.3
      ],
-     "since_rebal": 0.93,
-     "vs_spy": 0.45,
-     "since_rebal10": 0.49,
-     "vs_spy10": 0.0,
+     "since_rebal": 1.11,
+     "vs_spy": 0.63,
+     "since_rebal10": 0.51,
+     "vs_spy10": 0.02,
      "holds": [
       {
        "ticker": "NVDA",
        "name": "NVIDIA CORP",
-       "funds": 194,
+       "funds": 203,
        "weight": 6.5,
        "weight10": 18.2,
        "ret": -9.3
       },
       {
-       "ticker": "AAPL",
-       "name": "APPLE INC.",
-       "funds": 195,
-       "weight": 6.2,
-       "weight10": 16.4,
-       "ret": -1.6
-      },
-      {
        "ticker": "MSFT",
        "name": "Microsoft",
-       "funds": 239,
+       "funds": 245,
+       "weight": 6.2,
+       "weight10": 16.4,
+       "ret": -1.9
+      },
+      {
+       "ticker": "AAPL",
+       "name": "APPLE INC.",
+       "funds": 203,
        "weight": 6.0,
        "weight10": 14.5,
-       "ret": -1.9
+       "ret": -1.6
       },
       {
        "ticker": "AMZN",
        "name": "Amazon.com Inc",
-       "funds": 214,
+       "funds": 220,
        "weight": 5.8,
        "weight10": 12.7,
        "ret": 4.5
@@ -2747,7 +2747,7 @@
       {
        "ticker": "GOOGL",
        "name": "Alphabet Inc",
-       "funds": 188,
+       "funds": 182,
        "weight": 5.6,
        "weight10": 10.9,
        "ret": -2.3
@@ -2755,7 +2755,7 @@
       {
        "ticker": "AVGO",
        "name": "BROADCOM INC.",
-       "funds": 189,
+       "funds": 192,
        "weight": 5.4,
        "weight10": 9.1,
        "ret": 16.7
@@ -2763,7 +2763,7 @@
       {
        "ticker": "META",
        "name": "META PLATFORMS, INC.",
-       "funds": 208,
+       "funds": 206,
        "weight": 5.2,
        "weight10": 7.3,
        "ret": 13.8
@@ -2771,7 +2771,7 @@
       {
        "ticker": "GOOG",
        "name": "Alphabet Inc",
-       "funds": 114,
+       "funds": 115,
        "weight": 4.9,
        "weight10": 5.5,
        "ret": -2.4
@@ -2779,39 +2779,39 @@
       {
        "ticker": "LLY",
        "name": "Eli Lilly",
-       "funds": 143,
+       "funds": 148,
        "weight": 4.7,
        "weight10": 3.6,
        "ret": -2.0
       },
       {
-       "ticker": "MU",
-       "name": "MICRON TECHNOLOGY, INC.",
-       "funds": 141,
-       "weight": 4.5,
-       "weight10": 1.8,
-       "ret": 3.9
-      },
-      {
        "ticker": "V",
        "name": "VISA INC.",
-       "funds": 145,
-       "weight": 4.3,
-       "weight10": 0,
+       "funds": 147,
+       "weight": 4.5,
+       "weight10": 1.8,
        "ret": 5.3
       },
       {
        "ticker": "JPM",
        "name": "JPMorgan Chase & Co",
-       "funds": 138,
-       "weight": 4.1,
+       "funds": 142,
+       "weight": 4.3,
        "weight10": 0,
        "ret": -3.9
       },
       {
+       "ticker": "MU",
+       "name": "MICRON TECHNOLOGY, INC.",
+       "funds": 147,
+       "weight": 4.1,
+       "weight10": 0,
+       "ret": 3.9
+      },
+      {
        "ticker": "MA",
        "name": "MASTERCARD INCORPORATED.",
-       "funds": 134,
+       "funds": 133,
        "weight": 3.9,
        "weight10": 0,
        "ret": 3.6
@@ -2819,7 +2819,7 @@
       {
        "ticker": "AMD",
        "name": "ADVANCED MICRO DEVICES, INC.",
-       "funds": 126,
+       "funds": 131,
        "weight": 3.7,
        "weight10": 0,
        "ret": 3.8
@@ -2827,7 +2827,7 @@
       {
        "ticker": "TSLA",
        "name": "TESLA, INC.",
-       "funds": 113,
+       "funds": 114,
        "weight": 3.4,
        "weight10": 0,
        "ret": -7.3
@@ -2835,98 +2835,98 @@
       {
        "ticker": "TSM",
        "name": "Taiwan Semiconductor ADS",
-       "funds": 71,
+       "funds": 73,
        "weight": 3.2,
        "weight10": 0,
        "ret": -7.7
       },
       {
-       "ticker": "LRCX",
-       "name": "LAM RESEARCH CORP",
-       "funds": 120,
-       "weight": 3.0,
-       "weight10": 0,
-       "ret": -13.4
-      },
-      {
        "ticker": "JNJ",
        "name": "Johnson & Johnson",
-       "funds": 130,
-       "weight": 2.8,
+       "funds": 127,
+       "weight": 3.0,
        "weight10": 0,
        "ret": -3.0
       },
       {
        "ticker": "WELL",
        "name": "WELLTOWER OP LLC",
-       "funds": 67,
-       "weight": 2.6,
+       "funds": 68,
+       "weight": 2.8,
        "weight10": 0,
        "ret": 10.3
       },
       {
-       "ticker": "AMAT",
-       "name": "APPLIED MATERIALS, INC.",
-       "funds": 120,
-       "weight": 2.4,
+       "ticker": "LRCX",
+       "name": "LAM RESEARCH CORP",
+       "funds": 121,
+       "weight": 2.6,
        "weight10": 0,
-       "ret": -13.9
-      },
-      {
-       "ticker": "CSCO",
-       "name": "Cisco Systems",
-       "funds": 123,
-       "weight": 2.2,
-       "weight10": 0,
-       "ret": 31.0
+       "ret": -13.4
       },
       {
        "ticker": "UNH",
        "name": "UNITEDHEALTH GROUP INC",
-       "funds": 132,
-       "weight": 1.9,
+       "funds": 136,
+       "weight": 2.4,
        "weight10": 0,
        "ret": 0.6
       },
       {
-       "ticker": "XOM",
-       "name": "Exxon Mobil Corp",
-       "funds": 94,
-       "weight": 1.7,
+       "ticker": "MRK",
+       "name": "Merck & Co Inc",
+       "funds": 122,
+       "weight": 2.2,
        "weight10": 0,
-       "ret": -1.2
+       "ret": -1.0
       },
       {
        "ticker": "ABBV",
        "name": "AbbVie",
-       "funds": 123,
-       "weight": 1.5,
+       "funds": 119,
+       "weight": 1.9,
        "weight10": 0,
        "ret": 2.7
       },
       {
+       "ticker": "CSCO",
+       "name": "Cisco Systems",
+       "funds": 124,
+       "weight": 1.7,
+       "weight10": 0,
+       "ret": 31.0
+      },
+      {
        "ticker": "BAC",
        "name": "Bank of America Corp",
-       "funds": 112,
-       "weight": 1.3,
+       "funds": 121,
+       "weight": 1.5,
        "weight10": 0,
        "ret": -1.9
       },
       {
        "ticker": "BRK/B",
        "name": "Berkshire Hathaway Inc",
-       "funds": 81,
-       "weight": 1.1,
+       "funds": 85,
+       "weight": 1.3,
        "weight10": 0,
        "ret": 2.5
       },
       {
-       "ticker": "MRK",
-       "name": "Merck & Co Inc",
-       "funds": 123,
+       "ticker": "XOM",
+       "name": "EXXONMOBIL HOLDINGS CORPORATIO",
+       "funds": 73,
+       "weight": 1.1,
+       "weight10": 0,
+       "ret": -1.2
+      },
+      {
+       "ticker": "AMAT",
+       "name": "APPLIED MATERIALS, INC.",
+       "funds": 128,
        "weight": 0.9,
        "weight10": 0,
-       "ret": -1.0
+       "ret": -13.9
       },
       {
        "ticker": "EQIX",
@@ -2937,20 +2937,20 @@
        "ret": 6.2
       },
       {
+       "ticker": "TMO",
+       "name": "Thermo Fisher Scientific Inc",
+       "funds": 100,
+       "weight": 0.4,
+       "weight10": 0,
+       "ret": 7.7
+      },
+      {
        "ticker": "PLD",
        "name": "Prologis Inc",
        "funds": 65,
-       "weight": 0.4,
-       "weight10": 0,
-       "ret": 4.7
-      },
-      {
-       "ticker": "C",
-       "name": "CITIGROUP INC.",
-       "funds": 98,
        "weight": 0.2,
        "weight10": 0,
-       "ret": -5.8
+       "ret": 4.7
       }
      ]
     },
@@ -2961,12 +2961,12 @@
      "note": "최근(2024-26)엔 약화 — 레짐",
      "weight": "rank",
      "sub": "검증 2024-09 ~ 2026-05 백테스트",
-     "post": 17.2,
+     "post": 17.4,
      "post10": 15.0,
      "alpha": "-3.7%",
      "t": "-0.69",
      "sharpe": "1.02",
-     "cagr": "23.2%",
+     "cagr": "23.1%",
      "bt_curve": [
       3.9,
       7.1,
@@ -2987,14 +2987,14 @@
       31.9,
       26.9,
       21.0,
-      36.7,
-      51.7,
-      40.3,
-      53.4,
-      71.0,
-      69.1,
-      68.1,
-      66.4,
+      36.6,
+      51.5,
+      40.1,
+      53.2,
+      70.8,
+      68.9,
+      67.9,
+      66.2,
       77.8
      ],
      "alpha10": "+0.5%",
@@ -3031,15 +3031,15 @@
       52.9,
       65.8
      ],
-     "since_rebal": 5.46,
-     "vs_spy": 4.97,
+     "since_rebal": 5.63,
+     "vs_spy": 5.15,
      "since_rebal10": 7.24,
      "vs_spy10": 6.76,
      "holds": [
       {
        "ticker": "META",
        "name": "META PLATFORMS, INC.",
-       "funds": 208,
+       "funds": 206,
        "weight": 6.5,
        "weight10": 18.2,
        "ret": 13.8
@@ -3047,7 +3047,7 @@
       {
        "ticker": "MSFT",
        "name": "Microsoft",
-       "funds": 239,
+       "funds": 245,
        "weight": 6.2,
        "weight10": 16.4,
        "ret": -1.9
@@ -3055,7 +3055,7 @@
       {
        "ticker": "SHOP",
        "name": "SHOPIFY INC.",
-       "funds": 43,
+       "funds": 42,
        "weight": 6.0,
        "weight10": 14.5,
        "ret": 27.8
@@ -3063,7 +3063,7 @@
       {
        "ticker": "INTU",
        "name": "INTUIT INC.",
-       "funds": 87,
+       "funds": 82,
        "weight": 5.8,
        "weight10": 12.7,
        "ret": 3.9
@@ -3071,7 +3071,7 @@
       {
        "ticker": "SNOW",
        "name": "Snowflake Inc",
-       "funds": 77,
+       "funds": 87,
        "weight": 5.6,
        "weight10": 10.9,
        "ret": -0.4
@@ -3079,7 +3079,7 @@
       {
        "ticker": "MELI",
        "name": "Mercado Libre, Inc.",
-       "funds": 32,
+       "funds": 34,
        "weight": 5.4,
        "weight10": 9.1,
        "ret": -1.4
@@ -3087,7 +3087,7 @@
       {
        "ticker": "APP",
        "name": "AppLovin Corp",
-       "funds": 77,
+       "funds": 78,
        "weight": 5.2,
        "weight10": 7.3,
        "ret": 18.2
@@ -3095,7 +3095,7 @@
       {
        "ticker": "CRM",
        "name": "Salesforce Inc",
-       "funds": 98,
+       "funds": 99,
        "weight": 4.9,
        "weight10": 5.5,
        "ret": -19.2
@@ -3111,7 +3111,7 @@
       {
        "ticker": "ZS",
        "name": "Zscaler Inc",
-       "funds": 41,
+       "funds": 38,
        "weight": 4.5,
        "weight10": 1.8,
        "ret": 12.2
@@ -3119,7 +3119,7 @@
       {
        "ticker": "HUBS",
        "name": "HubSpot Inc",
-       "funds": 48,
+       "funds": 43,
        "weight": 4.3,
        "weight10": 0,
        "ret": -19.5
@@ -3127,7 +3127,7 @@
       {
        "ticker": "PLTR",
        "name": "Palantir Technologies Inc",
-       "funds": 86,
+       "funds": 89,
        "weight": 4.1,
        "weight10": 0,
        "ret": 15.3
@@ -3135,7 +3135,7 @@
       {
        "ticker": "MSI",
        "name": "MOTOROLA SOLUTIONS INC",
-       "funds": 77,
+       "funds": 76,
        "weight": 3.9,
        "weight10": 0,
        "ret": 4.4
@@ -3143,7 +3143,7 @@
       {
        "ticker": "ANET",
        "name": "Arista Networks Inc",
-       "funds": 88,
+       "funds": 94,
        "weight": 3.7,
        "weight10": 0,
        "ret": 19.8
@@ -3151,7 +3151,7 @@
       {
        "ticker": "MA",
        "name": "MASTERCARD INCORPORATED.",
-       "funds": 134,
+       "funds": 133,
        "weight": 3.4,
        "weight10": 0,
        "ret": 3.6
@@ -3159,7 +3159,7 @@
       {
        "ticker": "V",
        "name": "VISA INC.",
-       "funds": 145,
+       "funds": 147,
        "weight": 3.2,
        "weight10": 0,
        "ret": 5.3
@@ -3167,7 +3167,7 @@
       {
        "ticker": "DT",
        "name": "Dynatrace Inc",
-       "funds": 41,
+       "funds": 45,
        "weight": 3.0,
        "weight10": 0,
        "ret": 10.9
@@ -3175,7 +3175,7 @@
       {
        "ticker": "IOT",
        "name": "Samsara, Inc.",
-       "funds": 34,
+       "funds": 37,
        "weight": 2.8,
        "weight10": 0,
        "ret": 6.5
@@ -3183,7 +3183,7 @@
       {
        "ticker": "NFLX",
        "name": "NETFLIX, INC.",
-       "funds": 120,
+       "funds": 114,
        "weight": 2.6,
        "weight10": 0,
        "ret": 7.5
@@ -3191,7 +3191,7 @@
       {
        "ticker": "AMZN",
        "name": "Amazon.com Inc",
-       "funds": 214,
+       "funds": 220,
        "weight": 2.4,
        "weight10": 0,
        "ret": 4.5
@@ -3199,7 +3199,7 @@
       {
        "ticker": "NET",
        "name": "CLOUDFLARE, INC.",
-       "funds": 62,
+       "funds": 66,
        "weight": 2.2,
        "weight10": 0,
        "ret": 19.4
@@ -3207,7 +3207,7 @@
       {
        "ticker": "ORCL",
        "name": "Oracle Corp",
-       "funds": 106,
+       "funds": 101,
        "weight": 1.9,
        "weight10": 0,
        "ret": 9.9
@@ -3215,66 +3215,66 @@
       {
        "ticker": "CDNS",
        "name": "CADENCE DESIGN SYSTEMS, INC.",
-       "funds": 70,
+       "funds": 68,
        "weight": 1.7,
        "weight10": 0,
        "ret": -10.4
       },
       {
+       "ticker": "XOM",
+       "name": "EXXONMOBIL HOLDINGS CORPORATIO",
+       "funds": 73,
+       "weight": 1.5,
+       "weight10": 0,
+       "ret": -1.2
+      },
+      {
        "ticker": "GOOGL",
        "name": "Alphabet Inc",
-       "funds": 188,
-       "weight": 1.5,
+       "funds": 182,
+       "weight": 1.3,
        "weight10": 0,
        "ret": -2.3
       },
       {
-       "ticker": "AMAT",
-       "name": "APPLIED MATERIALS, INC.",
-       "funds": 120,
-       "weight": 1.3,
+       "ticker": "SPCX",
+       "name": "SPACE EXPLORATION TECHNOLOGIES",
+       "funds": 64,
+       "weight": 1.1,
        "weight10": 0,
-       "ret": -13.9
+       "ret": 12.8
       },
       {
        "ticker": "SNDK",
        "name": "SANDISK CORP",
-       "funds": 87,
-       "weight": 1.1,
+       "funds": 95,
+       "weight": 0.9,
        "weight10": 0,
        "ret": -6.8
       },
       {
        "ticker": "UNH",
        "name": "UNITEDHEALTH GROUP INC",
-       "funds": 132,
-       "weight": 0.9,
+       "funds": 136,
+       "weight": 0.6,
        "weight10": 0,
        "ret": 0.6
       },
       {
-       "ticker": "CSCO",
-       "name": "Cisco Systems",
-       "funds": 123,
-       "weight": 0.6,
-       "weight10": 0,
-       "ret": 31.0
-      },
-      {
-       "ticker": "XOM",
-       "name": "EXXONMOBIL HOLDINGS CORPORATIO",
-       "funds": 23,
+       "ticker": "USAC",
+       "name": "USA Compression Partners, L.P.",
+       "funds": 8,
        "weight": 0.4,
        "weight10": 0,
-       "ret": -1.2
+       "ret": 4.8
       },
       {
-       "ticker": "TSLA",
-       "name": "TESLA, INC.",
-       "funds": 113,
+       "ticker": "LITE",
+       "name": "LUMENTUM HOLDINGS INC.",
+       "funds": 79,
        "weight": 0.2,
        "weight10": 0,
-       "ret": -7.3
+       "ret": 9.0
       }
      ]
     },
@@ -3285,320 +3285,320 @@
      "note": "MF 최강 단일 신호 — 기존과 직교(Chen-Hong-Stein)",
      "weight": "rank",
      "sub": "검증 2024-09 ~ 2026-05 백테스트",
-     "post": -8.4,
-     "post10": -7.7,
-     "alpha": "+10.7%",
-     "t": "1.46",
-     "sharpe": "1.23",
-     "cagr": "45.9%",
+     "post": -10.7,
+     "post10": -12.4,
+     "alpha": "+11.3%",
+     "t": "1.58",
+     "sharpe": "1.30",
+     "cagr": "48.6%",
      "bt_curve": [
-      6.3,
-      11.2,
-      23.7,
-      13.6,
-      15.9,
-      10.3,
-      0.3,
-      2.2,
-      16.2,
-      24.7,
-      30.1,
-      39.6,
-      42.7,
-      45.8,
-      38.8,
-      40.5,
-      47.6,
-      48.8,
+      6.4,
+      11.4,
+      24.1,
+      14.9,
+      18.2,
+      12.8,
+      2.6,
+      4.0,
+      17.1,
+      26.1,
+      31.5,
+      41.2,
       44.4,
-      84.0,
-      112.9,
-      136.8,
-      110.9,
-      119.0,
-      121.3,
-      92.3,
-      81.0,
-      95.1
+      47.8,
+      41.1,
+      43.1,
+      52.5,
+      53.3,
+      49.0,
+      90.6,
+      121.0,
+      145.3,
+      118.4,
+      126.9,
+      129.1,
+      100.8,
+      89.6,
+      97.4
      ],
-     "alpha10": "+17.0%",
-     "t10": "1.39",
-     "sharpe10": "1.23",
-     "cagr10": "50.0%",
+     "alpha10": "+20.6%",
+     "t10": "1.80",
+     "sharpe10": "1.27",
+     "cagr10": "53.4%",
      "bt_curve10": [
-      9.5,
-      15.5,
-      29.8,
-      17.9,
-      17.8,
-      13.8,
-      5.8,
-      6.3,
-      22.9,
-      32.4,
-      45.6,
+      9.1,
+      14.9,
+      29.4,
+      21.0,
+      22.0,
+      17.4,
+      9.2,
+      9.6,
+      26.5,
+      36.4,
+      49.8,
+      60.3,
+      59.9,
+      64.7,
       55.1,
-      54.6,
-      59.3,
-      49.7,
-      51.5,
-      52.8,
-      50.2,
-      48.1,
-      90.2,
-      125.1,
-      133.3,
-      110.2,
-      132.1,
-      143.8,
-      105.0,
-      95.4,
-      107.7
+      56.8,
+      58.6,
+      55.9,
+      53.1,
+      98.2,
+      135.3,
+      141.2,
+      121.8,
+      142.5,
+      155.1,
+      114.7,
+      103.3,
+      106.2
      ],
-     "since_rebal": 2.57,
-     "vs_spy": 2.08,
-     "since_rebal10": 1.45,
-     "vs_spy10": 0.96,
+     "since_rebal": 1.07,
+     "vs_spy": 0.58,
+     "since_rebal10": -1.19,
+     "vs_spy10": -1.68,
      "holds": [
+      {
+       "ticker": "XOM",
+       "name": "EXXONMOBIL HOLDINGS CORPORATIO",
+       "funds": 73,
+       "weight": 6.5,
+       "weight10": 18.2,
+       "ret": -1.2
+      },
       {
        "ticker": "SPCX",
        "name": "SPACE EXPLORATION TECHNOLOGIES",
-       "funds": 50,
-       "weight": 6.5,
-       "weight10": 18.2,
-       "ret": 12.8
-      },
-      {
-       "ticker": "HON",
-       "name": "Honeywell International Inc",
-       "funds": 46,
+       "funds": 64,
        "weight": 6.2,
        "weight10": 16.4,
-       "ret": 0.3
-      },
-      {
-       "ticker": "HONA",
-       "name": "Honeywell International Inc",
-       "funds": 45,
-       "weight": 6.0,
-       "weight10": 14.5,
-       "ret": 2.0
+       "ret": 12.8
       },
       {
        "ticker": "AMAT",
        "name": "APPLIED MATERIALS, INC.",
-       "funds": 120,
-       "weight": 5.8,
-       "weight10": 12.7,
+       "funds": 128,
+       "weight": 6.0,
+       "weight10": 14.5,
        "ret": -13.9
       },
       {
        "ticker": "AMD",
        "name": "ADVANCED MICRO DEVICES, INC.",
-       "funds": 126,
-       "weight": 5.6,
-       "weight10": 10.9,
+       "funds": 131,
+       "weight": 5.8,
+       "weight10": 12.7,
        "ret": 3.8
       },
       {
        "ticker": "SNDK",
        "name": "SANDISK CORP",
-       "funds": 87,
-       "weight": 5.4,
-       "weight10": 9.1,
+       "funds": 95,
+       "weight": 5.6,
+       "weight10": 10.9,
        "ret": -6.8
-      },
-      {
-       "ticker": "CBRS",
-       "name": "CEREBRAS SYSTEMS INC",
-       "funds": 29,
-       "weight": 5.2,
-       "weight10": 7.3,
-       "ret": 12.5
-      },
-      {
-       "ticker": "DD",
-       "name": "DUPONT DE NEMOURS INC",
-       "funds": 28,
-       "weight": 4.9,
-       "weight10": 5.5,
-       "ret": -3.5
-      },
-      {
-       "ticker": "MU",
-       "name": "MICRON TECHNOLOGY, INC.",
-       "funds": 141,
-       "weight": 4.7,
-       "weight10": 3.6,
-       "ret": 3.9
-      },
-      {
-       "ticker": "FDXF",
-       "name": "FEDEX FREIGHT HOLDING COMPANY,",
-       "funds": 25,
-       "weight": 4.5,
-       "weight10": 1.8,
-       "ret": -4.8
       },
       {
        "ticker": "AAPL",
        "name": "APPLE INC.",
-       "funds": 195,
-       "weight": 4.3,
-       "weight10": 0,
+       "funds": 203,
+       "weight": 5.4,
+       "weight10": 9.1,
        "ret": -1.6
-      },
-      {
-       "ticker": "LITE",
-       "name": "LUMENTUM HOLDINGS INC.",
-       "funds": 76,
-       "weight": 4.1,
-       "weight10": 0,
-       "ret": 9.0
       },
       {
        "ticker": "INTC",
        "name": "Intel",
-       "funds": 85,
-       "weight": 3.9,
-       "weight10": 0,
+       "funds": 92,
+       "weight": 5.2,
+       "weight10": 7.3,
        "ret": -8.7
       },
       {
-       "ticker": "ARXS",
-       "name": "Arxis Inc",
-       "funds": 24,
-       "weight": 3.7,
-       "weight10": 0,
-       "ret": 2.6
-      },
-      {
-       "ticker": "FRVO",
-       "name": "FERVO ENERGY",
-       "funds": 23,
-       "weight": 3.4,
-       "weight10": 0,
-       "ret": 44.4
-      },
-      {
-       "ticker": "XOM",
-       "name": "EXXONMOBIL HOLDINGS CORPORATIO",
-       "funds": 23,
-       "weight": 3.2,
-       "weight10": 0,
-       "ret": -1.2
-      },
-      {
-       "ticker": "MSFT",
-       "name": "Microsoft",
-       "funds": 239,
-       "weight": 3.0,
-       "weight10": 0,
-       "ret": -1.9
-      },
-      {
-       "ticker": "YSWY",
-       "name": "YESWAY INC",
-       "funds": 18,
-       "weight": 2.8,
-       "weight10": 0,
-       "ret": 5.0
+       "ticker": "CNC",
+       "name": "Centene Corp",
+       "funds": 66,
+       "weight": 4.9,
+       "weight10": 5.5,
+       "ret": 0.8
       },
       {
        "ticker": "SNOW",
        "name": "Snowflake Inc",
-       "funds": 77,
-       "weight": 2.6,
-       "weight10": 0,
+       "funds": 87,
+       "weight": 4.7,
+       "weight10": 3.6,
        "ret": -0.4
       },
       {
-       "ticker": "DELL",
-       "name": "DELL TECHNOLOGIES INC.",
-       "funds": 69,
-       "weight": 2.4,
-       "weight10": 0,
-       "ret": 4.7
+       "ticker": "MSFT",
+       "name": "Microsoft",
+       "funds": 245,
+       "weight": 4.5,
+       "weight10": 1.8,
+       "ret": -1.9
       },
       {
-       "ticker": "HAL",
-       "name": "HALLIBURTON CO",
-       "funds": 53,
-       "weight": 2.2,
+       "ticker": "HON",
+       "name": "Honeywell International Inc",
+       "funds": 47,
+       "weight": 4.3,
        "weight10": 0,
-       "ret": -5.4
+       "ret": 0.3
       },
       {
-       "ticker": "KEYS",
-       "name": "KEYSIGHT TECHNOLOGIES, INC.",
-       "funds": 74,
-       "weight": 1.9,
+       "ticker": "FDXF",
+       "name": "FEDEX FREIGHT HOLDING COMPANY,",
+       "funds": 28,
+       "weight": 4.1,
        "weight10": 0,
-       "ret": 2.4
+       "ret": -4.8
       },
       {
-       "ticker": "ATROB",
-       "name": "Astronics Corp.",
-       "funds": 17,
-       "weight": 1.7,
+       "ticker": "HONA",
+       "name": "Honeywell International Inc",
+       "funds": 47,
+       "weight": 3.9,
        "weight10": 0,
-       "ret": 16.2
+       "ret": 2.0
       },
       {
-       "ticker": "PRAX",
-       "name": "Praxis Precision Medicines Inc",
-       "funds": 50,
-       "weight": 1.5,
-       "weight10": 0,
-       "ret": -13.7
-      },
-      {
-       "ticker": "ECG",
-       "name": "Everus Construction Group, Inc",
-       "funds": 41,
-       "weight": 1.3,
+       "ticker": "MU",
+       "name": "MICRON TECHNOLOGY, INC.",
+       "funds": 147,
+       "weight": 3.7,
        "weight10": 0,
        "ret": 3.9
       },
       {
-       "ticker": "JBL",
-       "name": "JABIL INC",
+       "ticker": "TWST",
+       "name": "Twist Bioscience Corp",
+       "funds": 48,
+       "weight": 3.4,
+       "weight10": 0,
+       "ret": 6.1
+      },
+      {
+       "ticker": "DD",
+       "name": "DUPONT DE NEMOURS INC",
+       "funds": 31,
+       "weight": 3.2,
+       "weight10": 0,
+       "ret": -3.5
+      },
+      {
+       "ticker": "PAY",
+       "name": "Paymentus Holdings Inc",
+       "funds": 26,
+       "weight": 3.0,
+       "weight10": 0,
+       "ret": 4.6
+      },
+      {
+       "ticker": "FRVO",
+       "name": "FERVO ENERGY",
+       "funds": 22,
+       "weight": 2.8,
+       "weight10": 0,
+       "ret": 44.4
+      },
+      {
+       "ticker": "NET",
+       "name": "CLOUDFLARE, INC.",
        "funds": 66,
+       "weight": 2.6,
+       "weight10": 0,
+       "ret": 19.4
+      },
+      {
+       "ticker": "GLW",
+       "name": "CORNING INC",
+       "funds": 65,
+       "weight": 2.4,
+       "weight10": 0,
+       "ret": -9.4
+      },
+      {
+       "ticker": "DFTX",
+       "name": "Definium Therapeutics Inc",
+       "funds": 31,
+       "weight": 2.2,
+       "weight10": 0,
+       "ret": 5.2
+      },
+      {
+       "ticker": "ABNB",
+       "name": "AIRBNB, INC.",
+       "funds": 65,
+       "weight": 1.9,
+       "weight10": 0,
+       "ret": 0.0
+      },
+      {
+       "ticker": "VSCO",
+       "name": "VICTORIA'S SECRET & CO.",
+       "funds": 35,
+       "weight": 1.7,
+       "weight10": 0,
+       "ret": null
+      },
+      {
+       "ticker": "LITE",
+       "name": "LUMENTUM HOLDINGS INC.",
+       "funds": 79,
+       "weight": 1.5,
+       "weight10": 0,
+       "ret": 9.0
+      },
+      {
+       "ticker": "OSCR",
+       "name": "Oscar Health, Inc.",
+       "funds": 28,
+       "weight": 1.3,
+       "weight10": 0,
+       "ret": 3.3
+      },
+      {
+       "ticker": "AXTI",
+       "name": "AXT Inc",
+       "funds": 23,
        "weight": 1.1,
        "weight10": 0,
-       "ret": 16.4
+       "ret": -12.0
       },
       {
-       "ticker": "MOH",
-       "name": "MOLINA HEALTHCARE INC",
-       "funds": 47,
+       "ticker": "CHYM",
+       "name": "Chime Financial Inc",
+       "funds": 24,
        "weight": 0.9,
        "weight10": 0,
-       "ret": 12.2
+       "ret": -0.9
       },
       {
-       "ticker": "SOLS",
-       "name": "SOLSTICE ADVANCED MATERIALS IN",
-       "funds": 43,
+       "ticker": "AMZN",
+       "name": "Amazon.com Inc",
+       "funds": 220,
        "weight": 0.6,
        "weight10": 0,
-       "ret": 4.7
+       "ret": 4.5
       },
       {
-       "ticker": "HPE",
-       "name": "Hewlett Packard Enterprise Co",
-       "funds": 60,
+       "ticker": "LRCX",
+       "name": "LAM RESEARCH CORP",
+       "funds": 121,
        "weight": 0.4,
        "weight10": 0,
-       "ret": 9.5
+       "ret": -13.4
       },
       {
-       "ticker": "SBUX",
-       "name": "STARBUCKS CORPORATION",
-       "funds": 66,
+       "ticker": "DDOG",
+       "name": "DATADOG, INC.",
+       "funds": 83,
        "weight": 0.2,
        "weight10": 0,
-       "ret": -2.6
+       "ret": 6.5
       }
      ]
     }
@@ -3716,7 +3716,7 @@
       },
       {
        "ticker": "LYNX",
-       "name": "LYNX",
+       "name": "LYNTRIS INC",
        "funds": 5,
        "weight": 5.8,
        "weight10": 12.7,
@@ -3828,7 +3828,7 @@
       },
       {
        "ticker": "ASBH",
-       "name": "ASBH",
+       "name": "American Savings Bank NA",
        "funds": 4,
        "weight": 2.8,
        "weight10": 0,
@@ -4073,7 +4073,7 @@
       {
        "ticker": "V",
        "name": "VISA INC.",
-       "funds": 1115,
+       "funds": 1116,
        "weight": 4.9,
        "weight10": 5.5,
        "ret": 5.3
@@ -4121,7 +4121,7 @@
       {
        "ticker": "MU",
        "name": "MICRON TECHNOLOGY, INC.",
-       "funds": 626,
+       "funds": 625,
        "weight": 3.7,
        "weight10": 0,
        "ret": 3.9
@@ -4137,7 +4137,7 @@
       {
        "ticker": "AMD",
        "name": "ADVANCED MICRO DEVICES, INC.",
-       "funds": 690,
+       "funds": 689,
        "weight": 3.2,
        "weight10": 0,
        "ret": 3.8
@@ -4413,7 +4413,7 @@
       {
        "ticker": "V",
        "name": "VISA INC.",
-       "funds": 1115,
+       "funds": 1116,
        "weight": 4.5,
        "weight10": 1.8,
        "ret": 5.3
@@ -4445,7 +4445,7 @@
       {
        "ticker": "MU",
        "name": "MICRON TECHNOLOGY, INC.",
-       "funds": 626,
+       "funds": 625,
        "weight": 3.7,
        "weight10": 0,
        "ret": 3.9
@@ -4485,7 +4485,7 @@
       {
        "ticker": "AMD",
        "name": "ADVANCED MICRO DEVICES, INC.",
-       "funds": 690,
+       "funds": 689,
        "weight": 2.6,
        "weight10": 0,
        "ret": 3.8
@@ -4865,7 +4865,7 @@
       {
        "ticker": "AMD",
        "name": "ADVANCED MICRO DEVICES, INC.",
-       "funds": 690,
+       "funds": 689,
        "weight": 1.1,
        "weight10": 0,
        "ret": 3.8
@@ -4918,372 +4918,372 @@
      "weight": "rank",
      "sub": "검증 2024-09 ~ 2026-05 · 시장중립(롱−숏)",
      "marketneutral": true,
-     "post": -9.1,
-     "post10": -15.4,
-     "alpha": "+12.0%",
-     "t": "1.44",
-     "sharpe": "1.14",
-     "cagr": "38.7%",
+     "post": -8.2,
+     "post10": -17.7,
+     "alpha": "+10.6%",
+     "t": "1.41",
+     "sharpe": "1.20",
+     "cagr": "40.0%",
      "bt_curve": [
       5.3,
-      8.1,
-      11.3,
-      5.0,
-      -0.9,
-      -2.4,
-      -6.4,
-      -1.6,
-      10.4,
-      11.1,
-      9.3,
-      14.7,
+      8.5,
+      11.8,
+      6.2,
+      1.6,
+      0.9,
+      -3.5,
+      0.9,
+      12.0,
+      13.0,
+      11.4,
+      16.6,
+      18.6,
+      19.4,
+      16.8,
       16.4,
-      16.4,
-      14.3,
-      14.3,
-      25.4,
-      33.5,
-      34.4,
-      67.1,
-      92.5,
-      119.5,
-      92.4,
-      85.1,
-      101.8,
-      73.8,
-      68.9,
-      74.9
+      29.0,
+      35.9,
+      36.8,
+      71.1,
+      96.1,
+      121.6,
+      92.6,
+      84.8,
+      102.3,
+      76.3,
+      73.3,
+      80.0
      ],
-     "alpha10": "+33.5%",
-     "t10": "2.70",
-     "sharpe10": "1.24",
-     "cagr10": "49.2%",
+     "alpha10": "+34.3%",
+     "t10": "3.67",
+     "sharpe10": "1.21",
+     "cagr10": "47.7%",
      "bt_curve10": [
-      10.9,
-      12.4,
-      17.3,
-      8.0,
-      -2.1,
-      -5.1,
-      -6.9,
-      -4.1,
-      11.5,
-      14.0,
-      19.5,
-      19.3,
-      20.3,
-      22.4,
-      18.9,
-      20.2,
-      35.0,
-      48.5,
-      52.0,
-      87.8,
-      122.7,
-      136.4,
-      113.0,
-      101.1,
-      125.3,
-      88.6,
-      81.9,
-      88.3
+      10.4,
+      11.4,
+      15.7,
+      11.6,
+      1.1,
+      -2.3,
+      -5.7,
+      -2.4,
+      13.8,
+      15.7,
+      21.5,
+      21.4,
+      21.6,
+      22.5,
+      19.1,
+      19.7,
+      34.5,
+      45.1,
+      47.9,
+      84.8,
+      118.3,
+      128.8,
+      110.6,
+      97.2,
+      121.3,
+      85.4,
+      77.7,
+      79.7
      ],
-     "since_rebal": 0.52,
-     "vs_spy": 0.52,
-     "since_rebal10": 0.9,
-     "vs_spy10": 0.9,
+     "since_rebal": 3.01,
+     "vs_spy": 3.01,
+     "since_rebal10": -1.15,
+     "vs_spy10": -1.15,
      "holds": [
       {
-       "ticker": "SPCX",
-       "name": "SPACE EXPLORATION TECHNOLOGIES",
-       "funds": 50,
+       "ticker": "XOM",
+       "name": "EXXONMOBIL HOLDINGS CORPORATIO",
+       "funds": 73,
        "side": "L",
        "weight": 6.5,
        "weight10": 18.2,
-       "ret": 12.8
+       "ret": -1.2
       },
       {
-       "ticker": "HON",
-       "name": "Honeywell International Inc",
-       "funds": 46,
+       "ticker": "SPCX",
+       "name": "SPACE EXPLORATION TECHNOLOGIES",
+       "funds": 64,
        "side": "L",
        "weight": 6.2,
        "weight10": 16.4,
-       "ret": 0.3
-      },
-      {
-       "ticker": "HONA",
-       "name": "Honeywell International Inc",
-       "funds": 45,
-       "side": "L",
-       "weight": 6.0,
-       "weight10": 14.5,
-       "ret": 2.0
+       "ret": 12.8
       },
       {
        "ticker": "AMAT",
        "name": "APPLIED MATERIALS, INC.",
-       "funds": 120,
+       "funds": 128,
        "side": "L",
-       "weight": 5.8,
-       "weight10": 12.7,
+       "weight": 6.0,
+       "weight10": 14.5,
        "ret": -13.9
       },
       {
        "ticker": "AMD",
        "name": "ADVANCED MICRO DEVICES, INC.",
-       "funds": 126,
+       "funds": 131,
        "side": "L",
-       "weight": 5.6,
-       "weight10": 10.9,
+       "weight": 5.8,
+       "weight10": 12.7,
        "ret": 3.8
       },
       {
        "ticker": "SNDK",
        "name": "SANDISK CORP",
-       "funds": 87,
+       "funds": 95,
        "side": "L",
-       "weight": 5.4,
-       "weight10": 9.1,
+       "weight": 5.6,
+       "weight10": 10.9,
        "ret": -6.8
-      },
-      {
-       "ticker": "CBRS",
-       "name": "CEREBRAS SYSTEMS INC",
-       "funds": 29,
-       "side": "L",
-       "weight": 5.2,
-       "weight10": 7.3,
-       "ret": 12.5
-      },
-      {
-       "ticker": "DD",
-       "name": "DUPONT DE NEMOURS INC",
-       "funds": 28,
-       "side": "L",
-       "weight": 4.9,
-       "weight10": 5.5,
-       "ret": -3.5
-      },
-      {
-       "ticker": "MU",
-       "name": "MICRON TECHNOLOGY, INC.",
-       "funds": 141,
-       "side": "L",
-       "weight": 4.7,
-       "weight10": 3.6,
-       "ret": 3.9
-      },
-      {
-       "ticker": "FDXF",
-       "name": "FEDEX FREIGHT HOLDING COMPANY,",
-       "funds": 25,
-       "side": "L",
-       "weight": 4.5,
-       "weight10": 1.8,
-       "ret": -4.8
       },
       {
        "ticker": "AAPL",
        "name": "APPLE INC.",
-       "funds": 195,
+       "funds": 203,
        "side": "L",
-       "weight": 4.3,
-       "weight10": 0,
+       "weight": 5.4,
+       "weight10": 9.1,
        "ret": -1.6
-      },
-      {
-       "ticker": "LITE",
-       "name": "LUMENTUM HOLDINGS INC.",
-       "funds": 76,
-       "side": "L",
-       "weight": 4.1,
-       "weight10": 0,
-       "ret": 9.0
       },
       {
        "ticker": "INTC",
        "name": "Intel",
-       "funds": 85,
+       "funds": 92,
        "side": "L",
-       "weight": 3.9,
-       "weight10": 0,
+       "weight": 5.2,
+       "weight10": 7.3,
        "ret": -8.7
       },
       {
-       "ticker": "ARXS",
-       "name": "Arxis Inc",
-       "funds": 24,
+       "ticker": "CNC",
+       "name": "Centene Corp",
+       "funds": 66,
        "side": "L",
-       "weight": 3.7,
-       "weight10": 0,
-       "ret": 2.6
-      },
-      {
-       "ticker": "FRVO",
-       "name": "FERVO ENERGY",
-       "funds": 23,
-       "side": "L",
-       "weight": 3.4,
-       "weight10": 0,
-       "ret": 44.4
-      },
-      {
-       "ticker": "XOM",
-       "name": "EXXONMOBIL HOLDINGS CORPORATIO",
-       "funds": 23,
-       "side": "L",
-       "weight": 3.2,
-       "weight10": 0,
-       "ret": -1.2
-      },
-      {
-       "ticker": "MSFT",
-       "name": "Microsoft",
-       "funds": 239,
-       "side": "L",
-       "weight": 3.0,
-       "weight10": 0,
-       "ret": -1.9
-      },
-      {
-       "ticker": "YSWY",
-       "name": "YESWAY INC",
-       "funds": 18,
-       "side": "L",
-       "weight": 2.8,
-       "weight10": 0,
-       "ret": 5.0
+       "weight": 4.9,
+       "weight10": 5.5,
+       "ret": 0.8
       },
       {
        "ticker": "SNOW",
        "name": "Snowflake Inc",
-       "funds": 77,
+       "funds": 87,
        "side": "L",
-       "weight": 2.6,
-       "weight10": 0,
+       "weight": 4.7,
+       "weight10": 3.6,
        "ret": -0.4
       },
       {
-       "ticker": "DELL",
-       "name": "DELL TECHNOLOGIES INC.",
-       "funds": 69,
+       "ticker": "MSFT",
+       "name": "Microsoft",
+       "funds": 245,
        "side": "L",
-       "weight": 2.4,
-       "weight10": 0,
-       "ret": 4.7
+       "weight": 4.5,
+       "weight10": 1.8,
+       "ret": -1.9
       },
       {
-       "ticker": "HAL",
-       "name": "HALLIBURTON CO",
-       "funds": 53,
+       "ticker": "HON",
+       "name": "Honeywell International Inc",
+       "funds": 47,
        "side": "L",
-       "weight": 2.2,
+       "weight": 4.3,
        "weight10": 0,
-       "ret": -5.4
+       "ret": 0.3
       },
       {
-       "ticker": "KEYS",
-       "name": "KEYSIGHT TECHNOLOGIES, INC.",
-       "funds": 74,
+       "ticker": "FDXF",
+       "name": "FEDEX FREIGHT HOLDING COMPANY,",
+       "funds": 28,
        "side": "L",
-       "weight": 1.9,
+       "weight": 4.1,
        "weight10": 0,
-       "ret": 2.4
+       "ret": -4.8
       },
       {
-       "ticker": "ATROB",
-       "name": "Astronics Corp.",
-       "funds": 17,
+       "ticker": "HONA",
+       "name": "Honeywell International Inc",
+       "funds": 47,
        "side": "L",
-       "weight": 1.7,
+       "weight": 3.9,
        "weight10": 0,
-       "ret": 16.2
+       "ret": 2.0
       },
       {
-       "ticker": "PRAX",
-       "name": "Praxis Precision Medicines Inc",
-       "funds": 50,
+       "ticker": "MU",
+       "name": "MICRON TECHNOLOGY, INC.",
+       "funds": 147,
        "side": "L",
-       "weight": 1.5,
-       "weight10": 0,
-       "ret": -13.7
-      },
-      {
-       "ticker": "ECG",
-       "name": "Everus Construction Group, Inc",
-       "funds": 41,
-       "side": "L",
-       "weight": 1.3,
+       "weight": 3.7,
        "weight10": 0,
        "ret": 3.9
       },
       {
-       "ticker": "JBL",
-       "name": "JABIL INC",
+       "ticker": "TWST",
+       "name": "Twist Bioscience Corp",
+       "funds": 48,
+       "side": "L",
+       "weight": 3.4,
+       "weight10": 0,
+       "ret": 6.1
+      },
+      {
+       "ticker": "DD",
+       "name": "DUPONT DE NEMOURS INC",
+       "funds": 31,
+       "side": "L",
+       "weight": 3.2,
+       "weight10": 0,
+       "ret": -3.5
+      },
+      {
+       "ticker": "PAY",
+       "name": "Paymentus Holdings Inc",
+       "funds": 26,
+       "side": "L",
+       "weight": 3.0,
+       "weight10": 0,
+       "ret": 4.6
+      },
+      {
+       "ticker": "FRVO",
+       "name": "FERVO ENERGY",
+       "funds": 22,
+       "side": "L",
+       "weight": 2.8,
+       "weight10": 0,
+       "ret": 44.4
+      },
+      {
+       "ticker": "NET",
+       "name": "CLOUDFLARE, INC.",
        "funds": 66,
+       "side": "L",
+       "weight": 2.6,
+       "weight10": 0,
+       "ret": 19.4
+      },
+      {
+       "ticker": "GLW",
+       "name": "CORNING INC",
+       "funds": 65,
+       "side": "L",
+       "weight": 2.4,
+       "weight10": 0,
+       "ret": -9.4
+      },
+      {
+       "ticker": "DFTX",
+       "name": "Definium Therapeutics Inc",
+       "funds": 31,
+       "side": "L",
+       "weight": 2.2,
+       "weight10": 0,
+       "ret": 5.2
+      },
+      {
+       "ticker": "ABNB",
+       "name": "AIRBNB, INC.",
+       "funds": 65,
+       "side": "L",
+       "weight": 1.9,
+       "weight10": 0,
+       "ret": 0.0
+      },
+      {
+       "ticker": "VSCO",
+       "name": "VICTORIA'S SECRET & CO.",
+       "funds": 35,
+       "side": "L",
+       "weight": 1.7,
+       "weight10": 0,
+       "ret": null
+      },
+      {
+       "ticker": "LITE",
+       "name": "LUMENTUM HOLDINGS INC.",
+       "funds": 79,
+       "side": "L",
+       "weight": 1.5,
+       "weight10": 0,
+       "ret": 9.0
+      },
+      {
+       "ticker": "OSCR",
+       "name": "Oscar Health, Inc.",
+       "funds": 28,
+       "side": "L",
+       "weight": 1.3,
+       "weight10": 0,
+       "ret": 3.3
+      },
+      {
+       "ticker": "AXTI",
+       "name": "AXT Inc",
+       "funds": 23,
        "side": "L",
        "weight": 1.1,
        "weight10": 0,
-       "ret": 16.4
+       "ret": -12.0
       },
       {
-       "ticker": "MOH",
-       "name": "MOLINA HEALTHCARE INC",
-       "funds": 47,
+       "ticker": "CHYM",
+       "name": "Chime Financial Inc",
+       "funds": 24,
        "side": "L",
        "weight": 0.9,
        "weight10": 0,
-       "ret": 12.2
+       "ret": -0.9
       },
       {
-       "ticker": "SOLS",
-       "name": "SOLSTICE ADVANCED MATERIALS IN",
-       "funds": 43,
+       "ticker": "AMZN",
+       "name": "Amazon.com Inc",
+       "funds": 220,
        "side": "L",
        "weight": 0.6,
        "weight10": 0,
-       "ret": 4.7
+       "ret": 4.5
       },
       {
-       "ticker": "HPE",
-       "name": "Hewlett Packard Enterprise Co",
-       "funds": 60,
+       "ticker": "LRCX",
+       "name": "LAM RESEARCH CORP",
+       "funds": 121,
        "side": "L",
        "weight": 0.4,
        "weight10": 0,
-       "ret": 9.5
+       "ret": -13.4
       },
       {
-       "ticker": "SBUX",
-       "name": "STARBUCKS CORPORATION",
-       "funds": 66,
+       "ticker": "DDOG",
+       "name": "DATADOG, INC.",
+       "funds": 83,
        "side": "L",
        "weight": 0.2,
        "weight10": 0,
-       "ret": -2.6
+       "ret": 6.5
+      },
+      {
+       "ticker": "XOM",
+       "name": "Exxon Mobil Corp",
+       "funds": 41,
+       "side": "S",
+       "weight": 6.5,
+       "weight10": 18.2,
+       "ret": -1.2
       },
       {
        "ticker": "HON",
        "name": "Honeywell International",
-       "funds": 20,
-       "side": "S",
-       "weight": 6.5,
-       "weight10": 18.2,
-       "ret": 0.3
-      },
-      {
-       "ticker": "DD",
-       "name": "DuPont de Nemours Inc",
-       "funds": 12,
+       "funds": 11,
        "side": "S",
        "weight": 6.2,
        "weight10": 16.4,
-       "ret": -3.5
+       "ret": 0.3
       },
       {
-       "ticker": "CTRA",
-       "name": "Coterra Energy Inc",
+       "ticker": "TMHC",
+       "name": "TAYLOR MORRISON HOME CORPORATI",
        "funds": 7,
        "side": "S",
        "weight": 6.0,
@@ -5291,247 +5291,247 @@
        "ret": null
       },
       {
-       "ticker": "TMHC",
-       "name": "TAYLOR MORRISON HOME CORPORATI",
-       "funds": 20,
+       "ticker": "EA",
+       "name": "ELECTRONIC ARTS INC",
+       "funds": 23,
        "side": "S",
        "weight": 5.8,
        "weight10": 12.7,
        "ret": null
       },
       {
-       "ticker": "BSX",
-       "name": "Boston Scientific Corp",
-       "funds": 65,
+       "ticker": "AVB",
+       "name": "AVALONBAY COMMUNITIES, INC.",
+       "funds": 20,
        "side": "S",
        "weight": 5.6,
        "weight10": 10.9,
-       "ret": 6.2
+       "ret": null
       },
       {
-       "ticker": "BLD",
-       "name": "TopBuild Corp",
-       "funds": 19,
+       "ticker": "APGE",
+       "name": "Apogee Therapeutics Inc",
+       "funds": 8,
        "side": "S",
        "weight": 5.4,
        "weight10": 9.1,
        "ret": null
       },
       {
-       "ticker": "WGS",
-       "name": "GeneDx Holdings Corp",
-       "funds": 15,
+       "ticker": "BLD",
+       "name": "TopBuild Corp",
+       "funds": 9,
        "side": "S",
        "weight": 5.2,
        "weight10": 7.3,
-       "ret": -3.2
+       "ret": null
       },
       {
-       "ticker": "KTOS",
-       "name": "KRATOS DEFENSE and SECURITY SO",
-       "funds": 30,
+       "ticker": "DD",
+       "name": "DuPont de Nemours Inc",
+       "funds": 8,
        "side": "S",
        "weight": 4.9,
        "weight10": 5.5,
-       "ret": 8.1
+       "ret": -3.5
       },
       {
        "ticker": "NUVL",
        "name": "Nuvalent Inc",
-       "funds": 14,
+       "funds": 6,
        "side": "S",
        "weight": 4.7,
        "weight10": 3.6,
        "ret": null
       },
       {
-       "ticker": "XOM",
-       "name": "Exxon Mobil Corp",
-       "funds": 94,
+       "ticker": "RMBS",
+       "name": "RAMBUS INC.",
+       "funds": 27,
        "side": "S",
        "weight": 4.5,
        "weight10": 1.8,
-       "ret": -1.2
+       "ret": 19.2
       },
       {
-       "ticker": "TMDX",
-       "name": "TransMedics Group Inc",
-       "funds": 27,
+       "ticker": "CPRX",
+       "name": "CATALYST PHARMACEUTICALS, INC.",
+       "funds": 6,
        "side": "S",
        "weight": 4.3,
-       "weight10": 0,
-       "ret": 2.2
-      },
-      {
-       "ticker": "AVAV",
-       "name": "AeroVironment Inc",
-       "funds": 12,
-       "side": "S",
-       "weight": 4.1,
-       "weight10": 0,
-       "ret": 31.5
-      },
-      {
-       "ticker": "PRIM",
-       "name": "Primoris Services Corp",
-       "funds": 30,
-       "side": "S",
-       "weight": 3.9,
-       "weight10": 0,
-       "ret": 13.6
-      },
-      {
-       "ticker": "INTU",
-       "name": "INTUIT INC.",
-       "funds": 87,
-       "side": "S",
-       "weight": 3.7,
-       "weight10": 0,
-       "ret": 3.9
-      },
-      {
-       "ticker": "CRM",
-       "name": "Salesforce Inc",
-       "funds": 98,
-       "side": "S",
-       "weight": 3.4,
-       "weight10": 0,
-       "ret": -19.2
-      },
-      {
-       "ticker": "CSGP",
-       "name": "COSTAR GROUP, INC.",
-       "funds": 32,
-       "side": "S",
-       "weight": 3.2,
-       "weight10": 0,
-       "ret": 0.2
-      },
-      {
-       "ticker": "PG",
-       "name": "Procter & Gamble",
-       "funds": 106,
-       "side": "S",
-       "weight": 3.0,
-       "weight10": 0,
-       "ret": 2.6
-      },
-      {
-       "ticker": "MASI",
-       "name": "MASIMO CORPORATION",
-       "funds": 5,
-       "side": "S",
-       "weight": 2.8,
        "weight10": 0,
        "ret": null
       },
       {
-       "ticker": "FLS",
-       "name": "FLOWSERVE CORPORATION",
-       "funds": 29,
+       "ticker": "AAOI",
+       "name": "Applied Optoelectronics Inc",
+       "funds": 24,
        "side": "S",
-       "weight": 2.6,
+       "weight": 4.1,
        "weight10": 0,
-       "ret": -0.5
+       "ret": -26.5
       },
       {
-       "ticker": "ABT",
-       "name": "Abbott Laboratories",
-       "funds": 70,
+       "ticker": "IONS",
+       "name": "IONIS PHARMACEUTICALS, INC.",
+       "funds": 35,
        "side": "S",
-       "weight": 2.4,
+       "weight": 3.9,
        "weight10": 0,
-       "ret": 3.0
+       "ret": -8.6
       },
       {
-       "ticker": "LEN",
-       "name": "Lennar Corp",
-       "funds": 33,
+       "ticker": "NXT",
+       "name": "NEXTracker Inc",
+       "funds": 32,
        "side": "S",
-       "weight": 2.2,
+       "weight": 3.7,
        "weight10": 0,
-       "ret": -21.3
+       "ret": -4.8
       },
       {
-       "ticker": "VEEV",
-       "name": "VEEVA SYSTEMS INC.",
-       "funds": 53,
+       "ticker": "CTRA",
+       "name": "Coterra Energy Inc",
+       "funds": 7,
        "side": "S",
-       "weight": 1.9,
+       "weight": 3.4,
        "weight10": 0,
-       "ret": 3.3
+       "ret": null
       },
       {
-       "ticker": "MCO",
-       "name": "MOODY'S CORPORATION",
-       "funds": 44,
+       "ticker": "TECH",
+       "name": "BIO-TECHNE CORPORATION",
+       "funds": 31,
        "side": "S",
-       "weight": 1.7,
+       "weight": 3.2,
        "weight10": 0,
-       "ret": 1.2
+       "ret": null
       },
       {
-       "ticker": "OLLI",
-       "name": "OLLIE'S BARGAIN OUTLET HOLDING",
-       "funds": 34,
+       "ticker": "NFLX",
+       "name": "NETFLIX, INC.",
+       "funds": 114,
        "side": "S",
-       "weight": 1.5,
+       "weight": 3.0,
        "weight10": 0,
-       "ret": 4.6
+       "ret": 7.5
       },
       {
-       "ticker": "JEF",
-       "name": "Jefferies Financial Group Inc",
-       "funds": 17,
+       "ticker": "QCOM",
+       "name": "QUALCOMM INCORPORATED",
+       "funds": 82,
        "side": "S",
-       "weight": 1.3,
+       "weight": 2.8,
        "weight10": 0,
-       "ret": -3.3
-      },
-      {
-       "ticker": "MTD",
-       "name": "METTLER-TOLEDO INTERNATIONAL I",
-       "funds": 46,
-       "side": "S",
-       "weight": 1.1,
-       "weight10": 0,
-       "ret": 0.4
-      },
-      {
-       "ticker": "MOS",
-       "name": "Mosaic Co/The",
-       "funds": 21,
-       "side": "S",
-       "weight": 0.9,
-       "weight10": 0,
-       "ret": 5.4
-      },
-      {
-       "ticker": "PLNT",
-       "name": "Planet Fitness Inc",
-       "funds": 22,
-       "side": "S",
-       "weight": 0.6,
-       "weight10": 0,
-       "ret": -3.2
+       "ret": -2.9
       },
       {
        "ticker": "SATS",
        "name": "ECHOSTAR CORP",
-       "funds": 31,
+       "funds": 28,
        "side": "S",
-       "weight": 0.4,
+       "weight": 2.6,
        "weight10": 0,
        "ret": -7.1
       },
       {
-       "ticker": "PLTR",
-       "name": "Palantir Technologies Inc",
-       "funds": 86,
+       "ticker": "NOW",
+       "name": "SERVICENOW INC",
+       "funds": 77,
+       "side": "S",
+       "weight": 2.4,
+       "weight10": 0,
+       "ret": -11.4
+      },
+      {
+       "ticker": "PRIM",
+       "name": "Primoris Services Corp",
+       "funds": 27,
+       "side": "S",
+       "weight": 2.2,
+       "weight10": 0,
+       "ret": 13.6
+      },
+      {
+       "ticker": "MTD",
+       "name": "METTLER-TOLEDO INTERNATIONAL I",
+       "funds": 45,
+       "side": "S",
+       "weight": 1.9,
+       "weight10": 0,
+       "ret": 0.4
+      },
+      {
+       "ticker": "ROKU",
+       "name": "ROKU, INC.",
+       "funds": 38,
+       "side": "S",
+       "weight": 1.7,
+       "weight10": 0,
+       "ret": null
+      },
+      {
+       "ticker": "VICR",
+       "name": "Vicor Corp",
+       "funds": 19,
+       "side": "S",
+       "weight": 1.5,
+       "weight10": 0,
+       "ret": -10.9
+      },
+      {
+       "ticker": "DVN",
+       "name": "Devon Energy Corp",
+       "funds": 45,
+       "side": "S",
+       "weight": 1.3,
+       "weight10": 0,
+       "ret": -1.2
+      },
+      {
+       "ticker": "FLS",
+       "name": "FLOWSERVE CORPORATION",
+       "funds": 26,
+       "side": "S",
+       "weight": 1.1,
+       "weight10": 0,
+       "ret": -0.5
+      },
+      {
+       "ticker": "OKE",
+       "name": "ONEOK INC",
+       "funds": 23,
+       "side": "S",
+       "weight": 0.9,
+       "weight10": 0,
+       "ret": 5.5
+      },
+      {
+       "ticker": "KTOS",
+       "name": "KRATOS DEFENSE and SECURITY SO",
+       "funds": 28,
+       "side": "S",
+       "weight": 0.6,
+       "weight10": 0,
+       "ret": 8.1
+      },
+      {
+       "ticker": "PG",
+       "name": "Procter & Gamble",
+       "funds": 102,
+       "side": "S",
+       "weight": 0.4,
+       "weight10": 0,
+       "ret": 2.6
+      },
+      {
+       "ticker": "BROS",
+       "name": "Dutch Bros Inc",
+       "funds": 34,
        "side": "S",
        "weight": 0.2,
        "weight10": 0,
-       "ret": 15.3
+       "ret": -11.2
       }
      ]
     }
