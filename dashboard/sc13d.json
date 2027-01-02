@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-27",
+ "generated": "2027-01-02",
  "lookback_amend": 270,
  "lookback_init": 365,
  "announce_note": "발표 [0,+1] 평균 +5.5% (t4.34) · +1일 진입·21일 보유 +5.8% (t3.76) — sc13d.md",
- "n_total": 43,
+ "n_total": 41,
  "n_new": 2,
- "n_campaigns": 22,
- "n_initial_campaigns": 18,
+ "n_campaigns": 19,
+ "n_initial_campaigns": 15,
  "campaigns": [
   {
    "activist": "SachemHead",
@@ -225,76 +225,6 @@
   },
   {
    "activist": "Starboard",
-   "ticker": "TRIP",
-   "name": "TripAdvisor, Inc.",
-   "purpose": "이사회·이사",
-   "latest": "2026-04-03",
-   "latest_ret": -45.2,
-   "initial_date": "2025-07-03",
-   "initial_backfilled": true,
-   "n": 2,
-   "has_initial": true,
-   "letter": false,
-   "filings": [
-    {
-     "date": "2026-04-03",
-     "form": "SCHEDULE 13D/A",
-     "new": false,
-     "ret": -45.2,
-     "purpose": null,
-     "letter": false,
-     "url": "https://www.sec.gov/Archives/edgar/data/1517137/000119380526000409/",
-     "backfilled": false
-    },
-    {
-     "date": "2025-07-03",
-     "form": "SCHEDULE 13D",
-     "new": true,
-     "ret": null,
-     "purpose": "이사회·이사",
-     "letter": false,
-     "url": "https://www.sec.gov/Archives/edgar/data/1517137/000119380525000968/",
-     "backfilled": true
-    }
-   ]
-  },
-  {
-   "activist": "Elliott",
-   "ticker": "LUV",
-   "name": "SOUTHWEST AIRLINES CO",
-   "purpose": "일반(13D)",
-   "latest": "2026-04-03",
-   "latest_ret": 2.6,
-   "initial_date": "2024-08-05",
-   "initial_backfilled": true,
-   "n": 2,
-   "has_initial": true,
-   "letter": false,
-   "filings": [
-    {
-     "date": "2026-04-03",
-     "form": "SCHEDULE 13D/A",
-     "new": false,
-     "ret": 2.6,
-     "purpose": "일반(13D)",
-     "letter": false,
-     "url": "https://www.sec.gov/Archives/edgar/data/1791786/000090266426001872/",
-     "backfilled": false
-    },
-    {
-     "date": "2024-08-05",
-     "form": "SCHEDULE 13D",
-     "new": true,
-     "ret": null,
-     "purpose": null,
-     "letter": false,
-     "url": "https://www.sec.gov/Archives/edgar/data/1791786/000090266424004970/",
-     "backfilled": true
-    }
-   ]
-  },
-  {
-   "activist": "Starboard",
    "ticker": "MTCH",
    "name": "Match Group, Inc.",
    "purpose": null,
@@ -449,41 +379,6 @@
      "purpose": null,
      "letter": false,
      "url": "https://www.sec.gov/Archives/edgar/data/1517137/000119380523001197/",
-     "backfilled": true
-    }
-   ]
-  },
-  {
-   "activist": "Starboard",
-   "ticker": "AGQPF",
-   "name": "ALGONQUIN POWER & UTILITIES CORP.",
-   "purpose": null,
-   "latest": "2026-04-01",
-   "latest_ret": -4.5,
-   "initial_date": "2023-06-30",
-   "initial_backfilled": true,
-   "n": 2,
-   "has_initial": true,
-   "letter": false,
-   "filings": [
-    {
-     "date": "2026-04-01",
-     "form": "SCHEDULE 13D/A",
-     "new": false,
-     "ret": -4.5,
-     "purpose": null,
-     "letter": false,
-     "url": "https://www.sec.gov/Archives/edgar/data/1517137/000119380526000394/",
-     "backfilled": false
-    },
-    {
-     "date": "2023-06-30",
-     "form": "SCHEDULE 13D",
-     "new": true,
-     "ret": null,
-     "purpose": null,
-     "letter": false,
-     "url": "https://www.sec.gov/Archives/edgar/data/1517137/000119380523000930/",
      "backfilled": true
     }
    ]
@@ -661,7 +556,7 @@
   {
    "activist": "Legion",
    "ticker": "LFCR",
-   "name": "LIFECORE BIOMEDICAL, INC. \\DE\\",
+   "name": "LIFECORE BIOMEDICAL, INC. DE",
    "purpose": "매각·합병",
    "latest": "2026-09-28",
    "latest_ret": 3.3,
@@ -780,6 +675,61 @@
   },
   {
    "activist": "Icahn",
+   "ticker": "IEP",
+   "name": "ICAHN ENTERPRISES L.P.",
+   "purpose": null,
+   "latest": "2026-12-29",
+   "latest_ret": null,
+   "initial_date": null,
+   "initial_backfilled": false,
+   "n": 4,
+   "has_initial": false,
+   "letter": false,
+   "filings": [
+    {
+     "date": "2026-12-29",
+     "form": "SCHEDULE 13D/A",
+     "new": false,
+     "ret": null,
+     "purpose": null,
+     "letter": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003432/",
+     "backfilled": false
+    },
+    {
+     "date": "2026-09-25",
+     "form": "SCHEDULE 13D/A",
+     "new": false,
+     "ret": -54.5,
+     "purpose": null,
+     "letter": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726002605/",
+     "backfilled": false
+    },
+    {
+     "date": "2026-06-29",
+     "form": "SCHEDULE 13D/A",
+     "new": false,
+     "ret": -57.2,
+     "purpose": null,
+     "letter": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726001890/",
+     "backfilled": false
+    },
+    {
+     "date": "2026-04-17",
+     "form": "SCHEDULE 13D/A",
+     "new": false,
+     "ret": -62.2,
+     "purpose": null,
+     "letter": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726001145/",
+     "backfilled": false
+    }
+   ]
+  },
+  {
+   "activist": "Icahn",
    "ticker": "CVI",
    "name": "CVR ENERGY INC",
    "purpose": "매각·합병",
@@ -844,51 +794,6 @@
      "purpose": "매각·합병",
      "letter": true,
      "url": "https://www.sec.gov/Archives/edgar/data/1345471/000093041326003164/",
-     "backfilled": false
-    }
-   ]
-  },
-  {
-   "activist": "Icahn",
-   "ticker": "IEP",
-   "name": "ICAHN ENTERPRISES L.P.",
-   "purpose": null,
-   "latest": "2026-09-25",
-   "latest_ret": -54.5,
-   "initial_date": null,
-   "initial_backfilled": false,
-   "n": 3,
-   "has_initial": false,
-   "letter": false,
-   "filings": [
-    {
-     "date": "2026-09-25",
-     "form": "SCHEDULE 13D/A",
-     "new": false,
-     "ret": -54.5,
-     "purpose": null,
-     "letter": false,
-     "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726002605/",
-     "backfilled": false
-    },
-    {
-     "date": "2026-06-29",
-     "form": "SCHEDULE 13D/A",
-     "new": false,
-     "ret": -57.2,
-     "purpose": null,
-     "letter": false,
-     "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726001890/",
-     "backfilled": false
-    },
-    {
-     "date": "2026-04-17",
-     "form": "SCHEDULE 13D/A",
-     "new": false,
-     "ret": -62.2,
-     "purpose": null,
-     "letter": false,
-     "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726001145/",
      "backfilled": false
     }
    ]

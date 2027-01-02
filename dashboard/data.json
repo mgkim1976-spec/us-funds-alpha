@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-27",
+ "generated": "2027-01-02",
  "rebal": "2026-12-01",
  "sc13d": {
-  "generated": "2026-12-27",
+  "generated": "2027-01-02",
   "lookback_amend": 270,
   "lookback_init": 365,
   "announce_note": "발표 [0,+1] 평균 +5.5% (t4.34) · +1일 진입·21일 보유 +5.8% (t3.76) — sc13d.md",
-  "n_total": 43,
+  "n_total": 41,
   "n_new": 2,
-  "n_campaigns": 22,
-  "n_initial_campaigns": 18,
+  "n_campaigns": 19,
+  "n_initial_campaigns": 15,
   "campaigns": [
    {
     "activist": "SachemHead",
@@ -228,76 +228,6 @@
    },
    {
     "activist": "Starboard",
-    "ticker": "TRIP",
-    "name": "TripAdvisor, Inc.",
-    "purpose": "이사회·이사",
-    "latest": "2026-04-03",
-    "latest_ret": -45.2,
-    "initial_date": "2025-07-03",
-    "initial_backfilled": true,
-    "n": 2,
-    "has_initial": true,
-    "letter": false,
-    "filings": [
-     {
-      "date": "2026-04-03",
-      "form": "SCHEDULE 13D/A",
-      "new": false,
-      "ret": -45.2,
-      "purpose": null,
-      "letter": false,
-      "url": "https://www.sec.gov/Archives/edgar/data/1517137/000119380526000409/",
-      "backfilled": false
-     },
-     {
-      "date": "2025-07-03",
-      "form": "SCHEDULE 13D",
-      "new": true,
-      "ret": null,
-      "purpose": "이사회·이사",
-      "letter": false,
-      "url": "https://www.sec.gov/Archives/edgar/data/1517137/000119380525000968/",
-      "backfilled": true
-     }
-    ]
-   },
-   {
-    "activist": "Elliott",
-    "ticker": "LUV",
-    "name": "SOUTHWEST AIRLINES CO",
-    "purpose": "일반(13D)",
-    "latest": "2026-04-03",
-    "latest_ret": 2.6,
-    "initial_date": "2024-08-05",
-    "initial_backfilled": true,
-    "n": 2,
-    "has_initial": true,
-    "letter": false,
-    "filings": [
-     {
-      "date": "2026-04-03",
-      "form": "SCHEDULE 13D/A",
-      "new": false,
-      "ret": 2.6,
-      "purpose": "일반(13D)",
-      "letter": false,
-      "url": "https://www.sec.gov/Archives/edgar/data/1791786/000090266426001872/",
-      "backfilled": false
-     },
-     {
-      "date": "2024-08-05",
-      "form": "SCHEDULE 13D",
-      "new": true,
-      "ret": null,
-      "purpose": null,
-      "letter": false,
-      "url": "https://www.sec.gov/Archives/edgar/data/1791786/000090266424004970/",
-      "backfilled": true
-     }
-    ]
-   },
-   {
-    "activist": "Starboard",
     "ticker": "MTCH",
     "name": "Match Group, Inc.",
     "purpose": null,
@@ -452,41 +382,6 @@
       "purpose": null,
       "letter": false,
       "url": "https://www.sec.gov/Archives/edgar/data/1517137/000119380523001197/",
-      "backfilled": true
-     }
-    ]
-   },
-   {
-    "activist": "Starboard",
-    "ticker": "AGQPF",
-    "name": "ALGONQUIN POWER & UTILITIES CORP.",
-    "purpose": null,
-    "latest": "2026-04-01",
-    "latest_ret": -4.5,
-    "initial_date": "2023-06-30",
-    "initial_backfilled": true,
-    "n": 2,
-    "has_initial": true,
-    "letter": false,
-    "filings": [
-     {
-      "date": "2026-04-01",
-      "form": "SCHEDULE 13D/A",
-      "new": false,
-      "ret": -4.5,
-      "purpose": null,
-      "letter": false,
-      "url": "https://www.sec.gov/Archives/edgar/data/1517137/000119380526000394/",
-      "backfilled": false
-     },
-     {
-      "date": "2023-06-30",
-      "form": "SCHEDULE 13D",
-      "new": true,
-      "ret": null,
-      "purpose": null,
-      "letter": false,
-      "url": "https://www.sec.gov/Archives/edgar/data/1517137/000119380523000930/",
       "backfilled": true
      }
     ]
@@ -664,7 +559,7 @@
    {
     "activist": "Legion",
     "ticker": "LFCR",
-    "name": "LIFECORE BIOMEDICAL, INC. \\DE\\",
+    "name": "LIFECORE BIOMEDICAL, INC. DE",
     "purpose": "매각·합병",
     "latest": "2026-09-28",
     "latest_ret": 3.3,
@@ -783,6 +678,61 @@
    },
    {
     "activist": "Icahn",
+    "ticker": "IEP",
+    "name": "ICAHN ENTERPRISES L.P.",
+    "purpose": null,
+    "latest": "2026-12-29",
+    "latest_ret": null,
+    "initial_date": null,
+    "initial_backfilled": false,
+    "n": 4,
+    "has_initial": false,
+    "letter": false,
+    "filings": [
+     {
+      "date": "2026-12-29",
+      "form": "SCHEDULE 13D/A",
+      "new": false,
+      "ret": null,
+      "purpose": null,
+      "letter": false,
+      "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003432/",
+      "backfilled": false
+     },
+     {
+      "date": "2026-09-25",
+      "form": "SCHEDULE 13D/A",
+      "new": false,
+      "ret": -54.5,
+      "purpose": null,
+      "letter": false,
+      "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726002605/",
+      "backfilled": false
+     },
+     {
+      "date": "2026-06-29",
+      "form": "SCHEDULE 13D/A",
+      "new": false,
+      "ret": -57.2,
+      "purpose": null,
+      "letter": false,
+      "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726001890/",
+      "backfilled": false
+     },
+     {
+      "date": "2026-04-17",
+      "form": "SCHEDULE 13D/A",
+      "new": false,
+      "ret": -62.2,
+      "purpose": null,
+      "letter": false,
+      "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726001145/",
+      "backfilled": false
+     }
+    ]
+   },
+   {
+    "activist": "Icahn",
     "ticker": "CVI",
     "name": "CVR ENERGY INC",
     "purpose": "매각·합병",
@@ -847,51 +797,6 @@
       "purpose": "매각·합병",
       "letter": true,
       "url": "https://www.sec.gov/Archives/edgar/data/1345471/000093041326003164/",
-      "backfilled": false
-     }
-    ]
-   },
-   {
-    "activist": "Icahn",
-    "ticker": "IEP",
-    "name": "ICAHN ENTERPRISES L.P.",
-    "purpose": null,
-    "latest": "2026-09-25",
-    "latest_ret": -54.5,
-    "initial_date": null,
-    "initial_backfilled": false,
-    "n": 3,
-    "has_initial": false,
-    "letter": false,
-    "filings": [
-     {
-      "date": "2026-09-25",
-      "form": "SCHEDULE 13D/A",
-      "new": false,
-      "ret": -54.5,
-      "purpose": null,
-      "letter": false,
-      "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726002605/",
-      "backfilled": false
-     },
-     {
-      "date": "2026-06-29",
-      "form": "SCHEDULE 13D/A",
-      "new": false,
-      "ret": -57.2,
-      "purpose": null,
-      "letter": false,
-      "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726001890/",
-      "backfilled": false
-     },
-     {
-      "date": "2026-04-17",
-      "form": "SCHEDULE 13D/A",
-      "new": false,
-      "ret": -62.2,
-      "purpose": null,
-      "letter": false,
-      "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726001145/",
       "backfilled": false
      }
     ]
@@ -962,7 +867,8 @@
   "2026-09",
   "2026-10",
   "2026-11",
-  "2026-12"
+  "2026-12",
+  "2027-01"
  ],
  "bt_spy": [
   2.1,
@@ -992,11 +898,12 @@
   39.6,
   38.3,
   34.2,
-  35.9
+  33.2,
+  33.2
  ],
- "spy_since_rebal": 0.49,
+ "spy_since_rebal": -1.8,
  "post_start": "2026-06-01",
- "spy_post": -0.8,
+ "spy_post": -2.8,
  "study": "2024-09 ~ 2026-05",
  "note": "MF=뮤추얼펀드(N-PORT) · HF=헤지펀드(13F 집중). 알파·t·Sharpe 는 연구 검증창, '공개 뒤'는 같은 규칙의 표본 밖 기록. 결합=MF의 mhw·lnp + HF의 best-ideas. point-in-time·공시지연 반영. 투자 조언 아님.",
  "sections": [
@@ -1011,8 +918,8 @@
      "note": "두 소스 승자 신호 결합 — 단일 소스 레짐 위험을 분산 (견고)",
      "weight": "rank",
      "sub": "검증 2024-09 ~ 2026-05 백테스트",
-     "post": -3.3,
-     "post10": -5.3,
+     "post": -5.6,
+     "post10": -7.4,
      "alpha": "+7.2%",
      "t": "1.11",
      "sharpe": "1.17",
@@ -1045,7 +952,8 @@
       79.0,
       65.3,
       57.0,
-      60.0
+      56.1,
+      56.1
      ],
      "alpha10": "+9.0%",
      "t10": "1.07",
@@ -1079,12 +987,13 @@
       78.4,
       67.3,
       59.5,
-      58.4
+      54.9,
+      54.9
      ],
-     "since_rebal": 0.23,
-     "vs_spy": -0.26,
-     "since_rebal10": -1.65,
-     "vs_spy10": -2.13,
+     "since_rebal": -2.35,
+     "vs_spy": -0.55,
+     "since_rebal10": -4.08,
+     "vs_spy10": -2.28,
      "holds": [
       {
        "ticker": "AAPL",
@@ -1092,7 +1001,7 @@
        "funds": 203,
        "weight": 6.5,
        "weight10": 18.2,
-       "ret": -1.6
+       "ret": -3.9
       },
       {
        "ticker": "MSFT",
@@ -1100,7 +1009,7 @@
        "funds": 245,
        "weight": 6.2,
        "weight10": 16.4,
-       "ret": -1.9
+       "ret": -3.8
       },
       {
        "ticker": "NVDA",
@@ -1108,7 +1017,7 @@
        "funds": 203,
        "weight": 6.0,
        "weight10": 14.5,
-       "ret": -9.3
+       "ret": -13.8
       },
       {
        "ticker": "XOM",
@@ -1116,7 +1025,7 @@
        "funds": 73,
        "weight": 5.8,
        "weight10": 12.7,
-       "ret": -1.2
+       "ret": 1.0
       },
       {
        "ticker": "AMZN",
@@ -1124,7 +1033,7 @@
        "funds": 220,
        "weight": 5.6,
        "weight10": 10.9,
-       "ret": 4.5
+       "ret": 2.9
       },
       {
        "ticker": "GOOGL",
@@ -1132,7 +1041,7 @@
        "funds": 182,
        "weight": 5.4,
        "weight10": 9.1,
-       "ret": -2.3
+       "ret": -6.2
       },
       {
        "ticker": "DFUVX",
@@ -1140,7 +1049,7 @@
        "funds": 2,
        "weight": 5.2,
        "weight10": 7.3,
-       "ret": -0.3
+       "ret": -1.7
       },
       {
        "ticker": "MU",
@@ -1148,7 +1057,7 @@
        "funds": 147,
        "weight": 4.9,
        "weight10": 5.5,
-       "ret": 3.9
+       "ret": -7.0
       },
       {
        "ticker": "GMSWX",
@@ -1156,7 +1065,7 @@
        "funds": 1,
        "weight": 4.7,
        "weight10": 3.6,
-       "ret": -7.4
+       "ret": -7.1
       },
       {
        "ticker": "META",
@@ -1164,7 +1073,7 @@
        "funds": 206,
        "weight": 4.5,
        "weight10": 1.8,
-       "ret": 13.8
+       "ret": 8.6
       },
       {
        "ticker": "GOOG",
@@ -1172,7 +1081,7 @@
        "funds": 115,
        "weight": 4.3,
        "weight10": 0,
-       "ret": -2.4
+       "ret": -6.3
       },
       {
        "ticker": "SGLC",
@@ -1180,7 +1089,7 @@
        "funds": 2,
        "weight": 4.1,
        "weight10": 0,
-       "ret": 0.3
+       "ret": -1.8
       },
       {
        "ticker": "SPCX",
@@ -1188,7 +1097,7 @@
        "funds": 64,
        "weight": 3.9,
        "weight10": 0,
-       "ret": 12.8
+       "ret": 10.8
       },
       {
        "ticker": "V",
@@ -1196,7 +1105,7 @@
        "funds": 147,
        "weight": 3.7,
        "weight10": 0,
-       "ret": 5.3
+       "ret": 2.2
       },
       {
        "ticker": "BRK/B",
@@ -1204,7 +1113,7 @@
        "funds": 85,
        "weight": 3.4,
        "weight10": 0,
-       "ret": 2.5
+       "ret": 2.3
       },
       {
        "ticker": "AMD",
@@ -1212,7 +1121,7 @@
        "funds": 131,
        "weight": 3.2,
        "weight10": 0,
-       "ret": 3.8
+       "ret": 0.6
       },
       {
        "ticker": "TSM",
@@ -1220,7 +1129,7 @@
        "funds": 73,
        "weight": 3.0,
        "weight10": 0,
-       "ret": -7.7
+       "ret": -10.1
       },
       {
        "ticker": "JPM",
@@ -1228,7 +1137,7 @@
        "funds": 142,
        "weight": 2.8,
        "weight10": 0,
-       "ret": -3.9
+       "ret": -5.8
       },
       {
        "ticker": "AVGO",
@@ -1236,7 +1145,7 @@
        "funds": 192,
        "weight": 2.6,
        "weight10": 0,
-       "ret": 16.7
+       "ret": 13.4
       },
       {
        "ticker": "ET",
@@ -1244,7 +1153,7 @@
        "funds": 11,
        "weight": 2.4,
        "weight10": 0,
-       "ret": 0.9
+       "ret": -0.4
       },
       {
        "ticker": "AMAT",
@@ -1252,7 +1161,7 @@
        "funds": 128,
        "weight": 2.2,
        "weight10": 0,
-       "ret": -13.9
+       "ret": -17.2
       },
       {
        "ticker": "LLY",
@@ -1260,7 +1169,7 @@
        "funds": 148,
        "weight": 1.9,
        "weight10": 0,
-       "ret": -2.0
+       "ret": -3.6
       },
       {
        "ticker": "MA",
@@ -1268,7 +1177,7 @@
        "funds": 133,
        "weight": 1.7,
        "weight10": 0,
-       "ret": 3.6
+       "ret": 0.3
       },
       {
        "ticker": "INTC",
@@ -1276,7 +1185,7 @@
        "funds": 92,
        "weight": 1.5,
        "weight10": 0,
-       "ret": -8.7
+       "ret": -11.2
       },
       {
        "ticker": "MPLX",
@@ -1284,7 +1193,7 @@
        "funds": 9,
        "weight": 1.3,
        "weight10": 0,
-       "ret": 4.2
+       "ret": 2.2
       },
       {
        "ticker": "UNH",
@@ -1292,7 +1201,7 @@
        "funds": 136,
        "weight": 1.1,
        "weight10": 0,
-       "ret": 0.6
+       "ret": 0.5
       },
       {
        "ticker": "PAA",
@@ -1300,7 +1209,7 @@
        "funds": 7,
        "weight": 0.9,
        "weight10": 0,
-       "ret": 2.1
+       "ret": 1.1
       },
       {
        "ticker": "LRCX",
@@ -1308,7 +1217,7 @@
        "funds": 121,
        "weight": 0.6,
        "weight10": 0,
-       "ret": -13.4
+       "ret": -16.7
       },
       {
        "ticker": "SNOW",
@@ -1316,7 +1225,7 @@
        "funds": 87,
        "weight": 0.4,
        "weight10": 0,
-       "ret": -0.4
+       "ret": 4.4
       },
       {
        "ticker": "WES",
@@ -1324,7 +1233,7 @@
        "funds": 10,
        "weight": 0.2,
        "weight10": 0,
-       "ret": -1.7
+       "ret": -2.7
       }
      ]
     },
@@ -1335,8 +1244,8 @@
      "note": "폭넓은 보유·신규매수·보유폭 증가",
      "weight": "rank",
      "sub": "검증 2024-09 ~ 2026-05 백테스트",
-     "post": -7.5,
-     "post10": -7.4,
+     "post": -10.0,
+     "post10": -9.6,
      "alpha": "+7.0%",
      "t": "1.23",
      "sharpe": "1.16",
@@ -1369,7 +1278,8 @@
       84.0,
       63.4,
       52.3,
-      56.4
+      52.1,
+      52.1
      ],
      "alpha10": "+19.6%",
      "t10": "2.18",
@@ -1403,12 +1313,13 @@
       88.5,
       72.5,
       59.5,
-      61.1
+      57.3,
+      57.3
      ],
-     "since_rebal": 0.21,
-     "vs_spy": -0.28,
-     "since_rebal10": -0.4,
-     "vs_spy10": -0.88,
+     "since_rebal": -2.3,
+     "vs_spy": -0.51,
+     "since_rebal10": -2.94,
+     "vs_spy10": -1.15,
      "holds": [
       {
        "ticker": "XOM",
@@ -1416,7 +1327,7 @@
        "funds": 73,
        "weight": 6.5,
        "weight10": 18.2,
-       "ret": -1.2
+       "ret": 1.0
       },
       {
        "ticker": "AAPL",
@@ -1424,7 +1335,7 @@
        "funds": 203,
        "weight": 6.2,
        "weight10": 16.4,
-       "ret": -1.6
+       "ret": -3.9
       },
       {
        "ticker": "MSFT",
@@ -1432,7 +1343,7 @@
        "funds": 245,
        "weight": 6.0,
        "weight10": 14.5,
-       "ret": -1.9
+       "ret": -3.8
       },
       {
        "ticker": "NVDA",
@@ -1440,7 +1351,7 @@
        "funds": 203,
        "weight": 5.8,
        "weight10": 12.7,
-       "ret": -9.3
+       "ret": -13.8
       },
       {
        "ticker": "AMZN",
@@ -1448,7 +1359,7 @@
        "funds": 220,
        "weight": 5.6,
        "weight10": 10.9,
-       "ret": 4.5
+       "ret": 2.9
       },
       {
        "ticker": "MU",
@@ -1456,7 +1367,7 @@
        "funds": 147,
        "weight": 5.4,
        "weight10": 9.1,
-       "ret": 3.9
+       "ret": -7.0
       },
       {
        "ticker": "SPCX",
@@ -1464,7 +1375,7 @@
        "funds": 64,
        "weight": 5.2,
        "weight10": 7.3,
-       "ret": 12.8
+       "ret": 10.8
       },
       {
        "ticker": "GOOGL",
@@ -1472,7 +1383,7 @@
        "funds": 182,
        "weight": 4.9,
        "weight10": 5.5,
-       "ret": -2.3
+       "ret": -6.2
       },
       {
        "ticker": "AMD",
@@ -1480,7 +1391,7 @@
        "funds": 131,
        "weight": 4.7,
        "weight10": 3.6,
-       "ret": 3.8
+       "ret": 0.6
       },
       {
        "ticker": "AMAT",
@@ -1488,7 +1399,7 @@
        "funds": 128,
        "weight": 4.5,
        "weight10": 1.8,
-       "ret": -13.9
+       "ret": -17.2
       },
       {
        "ticker": "AVGO",
@@ -1496,7 +1407,7 @@
        "funds": 192,
        "weight": 4.3,
        "weight10": 0,
-       "ret": 16.7
+       "ret": 13.4
       },
       {
        "ticker": "SNOW",
@@ -1504,7 +1415,7 @@
        "funds": 87,
        "weight": 4.1,
        "weight10": 0,
-       "ret": -0.4
+       "ret": 4.4
       },
       {
        "ticker": "LRCX",
@@ -1512,7 +1423,7 @@
        "funds": 121,
        "weight": 3.9,
        "weight10": 0,
-       "ret": -13.4
+       "ret": -16.7
       },
       {
        "ticker": "INTC",
@@ -1520,7 +1431,7 @@
        "funds": 92,
        "weight": 3.7,
        "weight10": 0,
-       "ret": -8.7
+       "ret": -11.2
       },
       {
        "ticker": "ET",
@@ -1528,7 +1439,7 @@
        "funds": 11,
        "weight": 3.4,
        "weight10": 0,
-       "ret": 0.9
+       "ret": -0.4
       },
       {
        "ticker": "META",
@@ -1536,7 +1447,7 @@
        "funds": 206,
        "weight": 3.2,
        "weight10": 0,
-       "ret": 13.8
+       "ret": 8.6
       },
       {
        "ticker": "JPM",
@@ -1544,7 +1455,7 @@
        "funds": 142,
        "weight": 3.0,
        "weight10": 0,
-       "ret": -3.9
+       "ret": -5.8
       },
       {
        "ticker": "LLY",
@@ -1552,7 +1463,7 @@
        "funds": 148,
        "weight": 2.8,
        "weight10": 0,
-       "ret": -2.0
+       "ret": -3.6
       },
       {
        "ticker": "GOOG",
@@ -1560,7 +1471,7 @@
        "funds": 115,
        "weight": 2.6,
        "weight10": 0,
-       "ret": -2.4
+       "ret": -6.3
       },
       {
        "ticker": "MPLX",
@@ -1568,7 +1479,7 @@
        "funds": 9,
        "weight": 2.4,
        "weight10": 0,
-       "ret": 4.2
+       "ret": 2.2
       },
       {
        "ticker": "SNDK",
@@ -1576,7 +1487,7 @@
        "funds": 95,
        "weight": 2.2,
        "weight10": 0,
-       "ret": -6.8
+       "ret": -10.8
       },
       {
        "ticker": "UNH",
@@ -1584,7 +1495,7 @@
        "funds": 136,
        "weight": 1.9,
        "weight10": 0,
-       "ret": 0.6
+       "ret": 0.5
       },
       {
        "ticker": "PAA",
@@ -1592,7 +1503,7 @@
        "funds": 7,
        "weight": 1.7,
        "weight10": 0,
-       "ret": 2.1
+       "ret": 1.1
       },
       {
        "ticker": "WELL",
@@ -1600,7 +1511,7 @@
        "funds": 68,
        "weight": 1.5,
        "weight10": 0,
-       "ret": 10.3
+       "ret": 6.2
       },
       {
        "ticker": "V",
@@ -1608,7 +1519,7 @@
        "funds": 147,
        "weight": 1.3,
        "weight10": 0,
-       "ret": 5.3
+       "ret": 2.2
       },
       {
        "ticker": "WES",
@@ -1616,7 +1527,7 @@
        "funds": 10,
        "weight": 1.1,
        "weight10": 0,
-       "ret": -1.7
+       "ret": -2.7
       },
       {
        "ticker": "CAT",
@@ -1624,7 +1535,7 @@
        "funds": 86,
        "weight": 0.9,
        "weight10": 0,
-       "ret": -0.2
+       "ret": -3.8
       },
       {
        "ticker": "DDOG",
@@ -1632,7 +1543,7 @@
        "funds": 83,
        "weight": 0.6,
        "weight10": 0,
-       "ret": 6.5
+       "ret": 8.6
       },
       {
        "ticker": "PANW",
@@ -1640,7 +1551,7 @@
        "funds": 82,
        "weight": 0.4,
        "weight10": 0,
-       "ret": 26.0
+       "ret": 29.3
       },
       {
        "ticker": "LITE",
@@ -1648,7 +1559,7 @@
        "funds": 79,
        "weight": 0.2,
        "weight10": 0,
-       "ret": 9.0
+       "ret": 4.3
       }
      ]
     },
@@ -1659,8 +1570,8 @@
      "note": "집중 확신에 강함",
      "weight": "rank",
      "sub": "검증 2024-09 ~ 2026-05 백테스트",
-     "post": 1.0,
-     "post10": -1.1,
+     "post": -1.6,
+     "post10": -3.6,
      "alpha": "+9.6%",
      "t": "3.13",
      "sharpe": "1.22",
@@ -1693,7 +1604,8 @@
       57.0,
       50.6,
       47.1,
-      50.6
+      46.8,
+      46.8
      ],
      "alpha10": "+7.0%",
      "t10": "1.35",
@@ -1727,12 +1639,13 @@
       55.8,
       49.7,
       46.8,
-      46.8
+      43.1,
+      43.1
      ],
-     "since_rebal": 0.97,
-     "vs_spy": 0.48,
-     "since_rebal10": -0.6,
-     "vs_spy10": -1.08,
+     "since_rebal": -1.89,
+     "vs_spy": -0.1,
+     "since_rebal10": -3.53,
+     "vs_spy10": -1.73,
      "holds": [
       {
        "ticker": "MSFT",
@@ -1740,7 +1653,7 @@
        "funds": 2205,
        "weight": 6.5,
        "weight10": 18.2,
-       "ret": -1.9
+       "ret": -3.8
       },
       {
        "ticker": "AAPL",
@@ -1748,7 +1661,7 @@
        "funds": 2113,
        "weight": 6.2,
        "weight10": 16.4,
-       "ret": -1.6
+       "ret": -3.9
       },
       {
        "ticker": "NVDA",
@@ -1756,7 +1669,7 @@
        "funds": 1959,
        "weight": 6.0,
        "weight10": 14.5,
-       "ret": -9.3
+       "ret": -13.8
       },
       {
        "ticker": "AMZN",
@@ -1764,7 +1677,7 @@
        "funds": 2161,
        "weight": 5.8,
        "weight10": 12.7,
-       "ret": 4.5
+       "ret": 2.9
       },
       {
        "ticker": "GOOGL",
@@ -1772,7 +1685,7 @@
        "funds": 1792,
        "weight": 5.6,
        "weight10": 10.9,
-       "ret": -2.3
+       "ret": -6.2
       },
       {
        "ticker": "DFAC",
@@ -1780,7 +1693,7 @@
        "funds": 348,
        "weight": 5.4,
        "weight10": 9.1,
-       "ret": -0.8
+       "ret": -3.0
       },
       {
        "ticker": "META",
@@ -1788,7 +1701,7 @@
        "funds": 1495,
        "weight": 5.2,
        "weight10": 7.3,
-       "ret": 13.8
+       "ret": 8.6
       },
       {
        "ticker": "GOOG",
@@ -1796,7 +1709,7 @@
        "funds": 1448,
        "weight": 4.9,
        "weight10": 5.5,
-       "ret": -2.4
+       "ret": -6.3
       },
       {
        "ticker": "V",
@@ -1804,7 +1717,7 @@
        "funds": 1116,
        "weight": 4.7,
        "weight10": 3.6,
-       "ret": 5.3
+       "ret": 2.2
       },
       {
        "ticker": "BRK/B",
@@ -1812,7 +1725,7 @@
        "funds": 1318,
        "weight": 4.5,
        "weight10": 1.8,
-       "ret": 2.5
+       "ret": 2.3
       },
       {
        "ticker": "TSM",
@@ -1820,7 +1733,7 @@
        "funds": 728,
        "weight": 4.3,
        "weight10": 0,
-       "ret": -7.7
+       "ret": -10.1
       },
       {
        "ticker": "MA",
@@ -1828,7 +1741,7 @@
        "funds": 709,
        "weight": 4.1,
        "weight10": 0,
-       "ret": 3.6
+       "ret": 0.3
       },
       {
        "ticker": "MU",
@@ -1836,7 +1749,7 @@
        "funds": 625,
        "weight": 3.9,
        "weight10": 0,
-       "ret": 3.9
+       "ret": -7.0
       },
       {
        "ticker": "SPCX",
@@ -1844,7 +1757,7 @@
        "funds": 300,
        "weight": 3.7,
        "weight10": 0,
-       "ret": 12.8
+       "ret": 10.8
       },
       {
        "ticker": "AVGO",
@@ -1852,7 +1765,7 @@
        "funds": 1070,
        "weight": 3.4,
        "weight10": 0,
-       "ret": 16.7
+       "ret": 13.4
       },
       {
        "ticker": "JPM",
@@ -1860,7 +1773,7 @@
        "funds": 1305,
        "weight": 3.2,
        "weight10": 0,
-       "ret": -3.9
+       "ret": -5.8
       },
       {
        "ticker": "UNH",
@@ -1868,7 +1781,7 @@
        "funds": 534,
        "weight": 3.0,
        "weight10": 0,
-       "ret": 0.6
+       "ret": 0.5
       },
       {
        "ticker": "AMD",
@@ -1876,7 +1789,7 @@
        "funds": 689,
        "weight": 2.8,
        "weight10": 0,
-       "ret": 3.8
+       "ret": 0.6
       },
       {
        "ticker": "TSLA",
@@ -1884,7 +1797,7 @@
        "funds": 983,
        "weight": 2.6,
        "weight10": 0,
-       "ret": -7.3
+       "ret": -8.1
       },
       {
        "ticker": "IRDM",
@@ -1900,7 +1813,7 @@
        "funds": 980,
        "weight": 2.2,
        "weight10": 0,
-       "ret": -2.0
+       "ret": -3.6
       },
       {
        "ticker": "DFIC",
@@ -1908,7 +1821,7 @@
        "funds": 211,
        "weight": 1.9,
        "weight10": 0,
-       "ret": 0.9
+       "ret": -0.7
       },
       {
        "ticker": "CNA",
@@ -1916,7 +1829,7 @@
        "funds": 3,
        "weight": 1.7,
        "weight10": 0,
-       "ret": -1.8
+       "ret": -1.9
       },
       {
        "ticker": "FAD",
@@ -1924,7 +1837,7 @@
        "funds": 3,
        "weight": 1.5,
        "weight10": 0,
-       "ret": 1.3
+       "ret": -0.9
       },
       {
        "ticker": "BRK/A",
@@ -1932,7 +1845,7 @@
        "funds": 260,
        "weight": 1.3,
        "weight10": 0,
-       "ret": 2.6
+       "ret": 2.3
       },
       {
        "ticker": "INTC",
@@ -1940,7 +1853,7 @@
        "funds": 446,
        "weight": 1.1,
        "weight10": 0,
-       "ret": -8.7
+       "ret": -11.2
       },
       {
        "ticker": "AVUV",
@@ -1948,7 +1861,7 @@
        "funds": 290,
        "weight": 0.9,
        "weight10": 0,
-       "ret": -5.2
+       "ret": -7.3
       },
       {
        "ticker": "SCHB",
@@ -1956,7 +1869,7 @@
        "funds": 276,
        "weight": 0.6,
        "weight10": 0,
-       "ret": 0.4
+       "ret": -1.9
       },
       {
        "ticker": "DFAU",
@@ -1964,7 +1877,7 @@
        "funds": 200,
        "weight": 0.4,
        "weight10": 0,
-       "ret": -0.2
+       "ret": -2.4
       },
       {
        "ticker": "SCHX",
@@ -1972,7 +1885,7 @@
        "funds": 299,
        "weight": 0.2,
        "weight10": 0,
-       "ret": 0.5
+       "ret": -1.8
       }
      ]
     }
@@ -1989,8 +1902,8 @@
      "note": "뮤추얼펀드가 우월(안정)",
      "weight": "rank",
      "sub": "검증 2024-09 ~ 2026-05 백테스트",
-     "post": 0.8,
-     "post10": 3.8,
+     "post": -0.7,
+     "post10": 2.2,
      "alpha": "+7.7%",
      "t": "2.17",
      "sharpe": "2.39",
@@ -2023,7 +1936,8 @@
       50.1,
       50.1,
       43.5,
-      48.0
+      45.8,
+      45.8
      ],
      "alpha10": "+8.5%",
      "t10": "1.25",
@@ -2057,12 +1971,13 @@
       57.0,
       62.2,
       49.1,
-      51.2
+      48.9,
+      48.9
      ],
-     "since_rebal": 1.47,
-     "vs_spy": 0.98,
-     "since_rebal10": -0.16,
-     "vs_spy10": -0.64,
+     "since_rebal": -0.37,
+     "vs_spy": 1.43,
+     "since_rebal10": -2.0,
+     "vs_spy10": -0.2,
      "holds": [
       {
        "ticker": "ET",
@@ -2070,7 +1985,7 @@
        "funds": 11,
        "weight": 6.5,
        "weight10": 18.2,
-       "ret": 0.9
+       "ret": -0.4
       },
       {
        "ticker": "MPLX",
@@ -2078,7 +1993,7 @@
        "funds": 9,
        "weight": 6.2,
        "weight10": 16.4,
-       "ret": 4.2
+       "ret": 2.2
       },
       {
        "ticker": "PAA",
@@ -2086,7 +2001,7 @@
        "funds": 7,
        "weight": 6.0,
        "weight10": 14.5,
-       "ret": 2.1
+       "ret": 1.1
       },
       {
        "ticker": "NVDA",
@@ -2094,7 +2009,7 @@
        "funds": 203,
        "weight": 5.8,
        "weight10": 12.7,
-       "ret": -9.3
+       "ret": -13.8
       },
       {
        "ticker": "WES",
@@ -2102,7 +2017,7 @@
        "funds": 10,
        "weight": 5.6,
        "weight10": 10.9,
-       "ret": -1.7
+       "ret": -2.7
       },
       {
        "ticker": "AAPL",
@@ -2110,7 +2025,7 @@
        "funds": 203,
        "weight": 5.4,
        "weight10": 9.1,
-       "ret": -1.6
+       "ret": -3.9
       },
       {
        "ticker": "MSFT",
@@ -2118,7 +2033,7 @@
        "funds": 245,
        "weight": 5.2,
        "weight10": 7.3,
-       "ret": -1.9
+       "ret": -3.8
       },
       {
        "ticker": "SUN",
@@ -2126,7 +2041,7 @@
        "funds": 10,
        "weight": 4.9,
        "weight10": 5.5,
-       "ret": 2.5
+       "ret": 2.3
       },
       {
        "ticker": "AMZN",
@@ -2134,7 +2049,7 @@
        "funds": 220,
        "weight": 4.7,
        "weight10": 3.6,
-       "ret": 4.5
+       "ret": 2.9
       },
       {
        "ticker": "EPD",
@@ -2142,7 +2057,7 @@
        "funds": 21,
        "weight": 4.5,
        "weight10": 1.8,
-       "ret": 2.3
+       "ret": 0.8
       },
       {
        "ticker": "GOOGL",
@@ -2150,7 +2065,7 @@
        "funds": 182,
        "weight": 4.3,
        "weight10": 0,
-       "ret": -2.3
+       "ret": -6.2
       },
       {
        "ticker": "GOOG",
@@ -2158,7 +2073,7 @@
        "funds": 115,
        "weight": 4.1,
        "weight10": 0,
-       "ret": -2.4
+       "ret": -6.3
       },
       {
        "ticker": "ARCC",
@@ -2166,7 +2081,7 @@
        "funds": 3,
        "weight": 3.9,
        "weight10": 0,
-       "ret": -0.7
+       "ret": -2.4
       },
       {
        "ticker": "HESM",
@@ -2174,7 +2089,7 @@
        "funds": 11,
        "weight": 3.7,
        "weight10": 0,
-       "ret": 2.7
+       "ret": 2.9
       },
       {
        "ticker": "USAC",
@@ -2182,7 +2097,7 @@
        "funds": 8,
        "weight": 3.4,
        "weight10": 0,
-       "ret": 4.8
+       "ret": 4.0
       },
       {
        "ticker": "NGL",
@@ -2190,7 +2105,7 @@
        "funds": 4,
        "weight": 3.2,
        "weight10": 0,
-       "ret": 6.5
+       "ret": 9.3
       },
       {
        "ticker": "AVGO",
@@ -2198,7 +2113,7 @@
        "funds": 192,
        "weight": 3.0,
        "weight10": 0,
-       "ret": 16.7
+       "ret": 13.4
       },
       {
        "ticker": "META",
@@ -2206,7 +2121,7 @@
        "funds": 206,
        "weight": 2.8,
        "weight10": 0,
-       "ret": 13.8
+       "ret": 8.6
       },
       {
        "ticker": "WELL",
@@ -2214,7 +2129,7 @@
        "funds": 68,
        "weight": 2.6,
        "weight10": 0,
-       "ret": 10.3
+       "ret": 6.2
       },
       {
        "ticker": "TSM",
@@ -2222,7 +2137,7 @@
        "funds": 73,
        "weight": 2.4,
        "weight10": 0,
-       "ret": -7.7
+       "ret": -10.1
       },
       {
        "ticker": "BN",
@@ -2230,7 +2145,7 @@
        "funds": 9,
        "weight": 2.2,
        "weight10": 0,
-       "ret": 2.4
+       "ret": -0.5
       },
       {
        "ticker": "GEL",
@@ -2238,7 +2153,7 @@
        "funds": 7,
        "weight": 1.9,
        "weight10": 0,
-       "ret": 1.6
+       "ret": 4.4
       },
       {
        "ticker": "BRK/A",
@@ -2246,7 +2161,7 @@
        "funds": 3,
        "weight": 1.7,
        "weight10": 0,
-       "ret": 2.6
+       "ret": 2.3
       },
       {
        "ticker": "LLY",
@@ -2254,7 +2169,7 @@
        "funds": 148,
        "weight": 1.5,
        "weight10": 0,
-       "ret": -2.0
+       "ret": -3.6
       },
       {
        "ticker": "PAGP",
@@ -2262,7 +2177,7 @@
        "funds": 10,
        "weight": 1.3,
        "weight10": 0,
-       "ret": 1.1
+       "ret": 0.2
       },
       {
        "ticker": "JPM",
@@ -2270,7 +2185,7 @@
        "funds": 142,
        "weight": 1.1,
        "weight10": 0,
-       "ret": -3.9
+       "ret": -5.8
       },
       {
        "ticker": "V",
@@ -2278,7 +2193,7 @@
        "funds": 147,
        "weight": 0.9,
        "weight10": 0,
-       "ret": 5.3
+       "ret": 2.2
       },
       {
        "ticker": "PLD",
@@ -2286,7 +2201,7 @@
        "funds": 65,
        "weight": 0.6,
        "weight10": 0,
-       "ret": 4.7
+       "ret": 0.6
       },
       {
        "ticker": "EQIX",
@@ -2294,7 +2209,7 @@
        "funds": 68,
        "weight": 0.4,
        "weight10": 0,
-       "ret": 6.2
+       "ret": 3.9
       },
       {
        "ticker": "MA",
@@ -2302,7 +2217,7 @@
        "funds": 133,
        "weight": 0.2,
        "weight10": 0,
-       "ret": 3.6
+       "ret": 0.3
       }
      ]
     },
@@ -2313,8 +2228,8 @@
      "note": "뮤추얼펀드 최강 신호",
      "weight": "rank",
      "sub": "검증 2024-09 ~ 2026-05 백테스트",
-     "post": -11.6,
-     "post10": -15.6,
+     "post": -14.0,
+     "post10": -17.9,
      "alpha": "+11.2%",
      "t": "1.48",
      "sharpe": "1.24",
@@ -2347,7 +2262,8 @@
       92.3,
       65.9,
       50.8,
-      54.9
+      50.7,
+      50.7
      ],
      "alpha10": "+17.7%",
      "t10": "1.19",
@@ -2381,12 +2297,13 @@
       106.3,
       75.3,
       56.1,
-      59.5
+      55.2,
+      55.2
      ],
-     "since_rebal": -0.36,
-     "vs_spy": -0.84,
-     "since_rebal10": 0.14,
-     "vs_spy10": -0.34,
+     "since_rebal": -2.79,
+     "vs_spy": -0.99,
+     "since_rebal10": -2.58,
+     "vs_spy10": -0.78,
      "holds": [
       {
        "ticker": "XOM",
@@ -2394,7 +2311,7 @@
        "funds": 73,
        "weight": 6.5,
        "weight10": 18.2,
-       "ret": -1.2
+       "ret": 1.0
       },
       {
        "ticker": "AAPL",
@@ -2402,7 +2319,7 @@
        "funds": 203,
        "weight": 6.2,
        "weight10": 16.4,
-       "ret": -1.6
+       "ret": -3.9
       },
       {
        "ticker": "MSFT",
@@ -2410,7 +2327,7 @@
        "funds": 245,
        "weight": 6.0,
        "weight10": 14.5,
-       "ret": -1.9
+       "ret": -3.8
       },
       {
        "ticker": "MU",
@@ -2418,7 +2335,7 @@
        "funds": 147,
        "weight": 5.8,
        "weight10": 12.7,
-       "ret": 3.9
+       "ret": -7.0
       },
       {
        "ticker": "SPCX",
@@ -2426,7 +2343,7 @@
        "funds": 64,
        "weight": 5.6,
        "weight10": 10.9,
-       "ret": 12.8
+       "ret": 10.8
       },
       {
        "ticker": "AMD",
@@ -2434,7 +2351,7 @@
        "funds": 131,
        "weight": 5.4,
        "weight10": 9.1,
-       "ret": 3.8
+       "ret": 0.6
       },
       {
        "ticker": "AMAT",
@@ -2442,7 +2359,7 @@
        "funds": 128,
        "weight": 5.2,
        "weight10": 7.3,
-       "ret": -13.9
+       "ret": -17.2
       },
       {
        "ticker": "AMZN",
@@ -2450,7 +2367,7 @@
        "funds": 220,
        "weight": 4.9,
        "weight10": 5.5,
-       "ret": 4.5
+       "ret": 2.9
       },
       {
        "ticker": "NVDA",
@@ -2458,7 +2375,7 @@
        "funds": 203,
        "weight": 4.7,
        "weight10": 3.6,
-       "ret": -9.3
+       "ret": -13.8
       },
       {
        "ticker": "LRCX",
@@ -2466,7 +2383,7 @@
        "funds": 121,
        "weight": 4.5,
        "weight10": 1.8,
-       "ret": -13.4
+       "ret": -16.7
       },
       {
        "ticker": "INTC",
@@ -2474,7 +2391,7 @@
        "funds": 92,
        "weight": 4.3,
        "weight10": 0,
-       "ret": -8.7
+       "ret": -11.2
       },
       {
        "ticker": "SNOW",
@@ -2482,7 +2399,7 @@
        "funds": 87,
        "weight": 4.1,
        "weight10": 0,
-       "ret": -0.4
+       "ret": 4.4
       },
       {
        "ticker": "CAT",
@@ -2490,7 +2407,7 @@
        "funds": 86,
        "weight": 3.9,
        "weight10": 0,
-       "ret": -0.2
+       "ret": -3.8
       },
       {
        "ticker": "SNDK",
@@ -2498,7 +2415,7 @@
        "funds": 95,
        "weight": 3.7,
        "weight10": 0,
-       "ret": -6.8
+       "ret": -10.8
       },
       {
        "ticker": "UNH",
@@ -2506,7 +2423,7 @@
        "funds": 136,
        "weight": 3.4,
        "weight10": 0,
-       "ret": 0.6
+       "ret": 0.5
       },
       {
        "ticker": "GOOGL",
@@ -2514,7 +2431,7 @@
        "funds": 182,
        "weight": 3.2,
        "weight10": 0,
-       "ret": -2.3
+       "ret": -6.2
       },
       {
        "ticker": "LITE",
@@ -2522,7 +2439,7 @@
        "funds": 79,
        "weight": 3.0,
        "weight10": 0,
-       "ret": 9.0
+       "ret": 4.3
       },
       {
        "ticker": "DELL",
@@ -2530,7 +2447,7 @@
        "funds": 72,
        "weight": 2.8,
        "weight10": 0,
-       "ret": 4.7
+       "ret": 1.3
       },
       {
        "ticker": "PWR",
@@ -2538,7 +2455,7 @@
        "funds": 72,
        "weight": 2.6,
        "weight10": 0,
-       "ret": 2.4
+       "ret": 1.1
       },
       {
        "ticker": "PANW",
@@ -2546,7 +2463,7 @@
        "funds": 82,
        "weight": 2.4,
        "weight10": 0,
-       "ret": 26.0
+       "ret": 29.3
       },
       {
        "ticker": "HONA",
@@ -2554,7 +2471,7 @@
        "funds": 47,
        "weight": 2.2,
        "weight10": 0,
-       "ret": 2.0
+       "ret": -2.3
       },
       {
        "ticker": "JPM",
@@ -2562,7 +2479,7 @@
        "funds": 142,
        "weight": 1.9,
        "weight10": 0,
-       "ret": -3.9
+       "ret": -5.8
       },
       {
        "ticker": "DDOG",
@@ -2570,7 +2487,7 @@
        "funds": 83,
        "weight": 1.7,
        "weight10": 0,
-       "ret": 6.5
+       "ret": 8.6
       },
       {
        "ticker": "LLY",
@@ -2578,7 +2495,7 @@
        "funds": 148,
        "weight": 1.5,
        "weight10": 0,
-       "ret": -2.0
+       "ret": -3.6
       },
       {
        "ticker": "STT",
@@ -2586,7 +2503,7 @@
        "funds": 70,
        "weight": 1.3,
        "weight10": 0,
-       "ret": -4.2
+       "ret": -7.4
       },
       {
        "ticker": "EQR",
@@ -2602,7 +2519,7 @@
        "funds": 84,
        "weight": 0.9,
        "weight10": 0,
-       "ret": -5.8
+       "ret": -8.9
       },
       {
        "ticker": "GLW",
@@ -2610,7 +2527,7 @@
        "funds": 65,
        "weight": 0.6,
        "weight10": 0,
-       "ret": -9.4
+       "ret": -13.3
       },
       {
        "ticker": "META",
@@ -2618,7 +2535,7 @@
        "funds": 206,
        "weight": 0.4,
        "weight10": 0,
-       "ret": 13.8
+       "ret": 8.6
       },
       {
        "ticker": "WDC",
@@ -2626,7 +2543,7 @@
        "funds": 94,
        "weight": 0.2,
        "weight10": 0,
-       "ret": 6.7
+       "ret": 2.7
       }
      ]
     },
@@ -2637,8 +2554,8 @@
      "note": "뮤추얼펀드는 분산적이라 약함",
      "weight": "rank",
      "sub": "검증 2024-09 ~ 2026-05 백테스트",
-     "post": 2.2,
-     "post10": -3.3,
+     "post": -0.6,
+     "post10": -6.1,
      "alpha": "+2.9%",
      "t": "0.71",
      "sharpe": "1.10",
@@ -2671,7 +2588,8 @@
       49.5,
       44.3,
       39.6,
-      43.3
+      39.4,
+      39.4
      ],
      "alpha10": "+8.6%",
      "t10": "1.21",
@@ -2705,12 +2623,13 @@
       64.7,
       54.9,
       49.9,
-      52.3
+      48.0,
+      48.0
      ],
-     "since_rebal": 1.11,
-     "vs_spy": 0.63,
-     "since_rebal10": 0.51,
-     "vs_spy10": 0.02,
+     "since_rebal": -1.78,
+     "vs_spy": 0.02,
+     "since_rebal10": -2.61,
+     "vs_spy10": -0.81,
      "holds": [
       {
        "ticker": "NVDA",
@@ -2718,7 +2637,7 @@
        "funds": 203,
        "weight": 6.5,
        "weight10": 18.2,
-       "ret": -9.3
+       "ret": -13.8
       },
       {
        "ticker": "MSFT",
@@ -2726,7 +2645,7 @@
        "funds": 245,
        "weight": 6.2,
        "weight10": 16.4,
-       "ret": -1.9
+       "ret": -3.8
       },
       {
        "ticker": "AAPL",
@@ -2734,7 +2653,7 @@
        "funds": 203,
        "weight": 6.0,
        "weight10": 14.5,
-       "ret": -1.6
+       "ret": -3.9
       },
       {
        "ticker": "AMZN",
@@ -2742,7 +2661,7 @@
        "funds": 220,
        "weight": 5.8,
        "weight10": 12.7,
-       "ret": 4.5
+       "ret": 2.9
       },
       {
        "ticker": "GOOGL",
@@ -2750,7 +2669,7 @@
        "funds": 182,
        "weight": 5.6,
        "weight10": 10.9,
-       "ret": -2.3
+       "ret": -6.2
       },
       {
        "ticker": "AVGO",
@@ -2758,7 +2677,7 @@
        "funds": 192,
        "weight": 5.4,
        "weight10": 9.1,
-       "ret": 16.7
+       "ret": 13.4
       },
       {
        "ticker": "META",
@@ -2766,7 +2685,7 @@
        "funds": 206,
        "weight": 5.2,
        "weight10": 7.3,
-       "ret": 13.8
+       "ret": 8.6
       },
       {
        "ticker": "GOOG",
@@ -2774,7 +2693,7 @@
        "funds": 115,
        "weight": 4.9,
        "weight10": 5.5,
-       "ret": -2.4
+       "ret": -6.3
       },
       {
        "ticker": "LLY",
@@ -2782,7 +2701,7 @@
        "funds": 148,
        "weight": 4.7,
        "weight10": 3.6,
-       "ret": -2.0
+       "ret": -3.6
       },
       {
        "ticker": "V",
@@ -2790,7 +2709,7 @@
        "funds": 147,
        "weight": 4.5,
        "weight10": 1.8,
-       "ret": 5.3
+       "ret": 2.2
       },
       {
        "ticker": "JPM",
@@ -2798,7 +2717,7 @@
        "funds": 142,
        "weight": 4.3,
        "weight10": 0,
-       "ret": -3.9
+       "ret": -5.8
       },
       {
        "ticker": "MU",
@@ -2806,7 +2725,7 @@
        "funds": 147,
        "weight": 4.1,
        "weight10": 0,
-       "ret": 3.9
+       "ret": -7.0
       },
       {
        "ticker": "MA",
@@ -2814,7 +2733,7 @@
        "funds": 133,
        "weight": 3.9,
        "weight10": 0,
-       "ret": 3.6
+       "ret": 0.3
       },
       {
        "ticker": "AMD",
@@ -2822,7 +2741,7 @@
        "funds": 131,
        "weight": 3.7,
        "weight10": 0,
-       "ret": 3.8
+       "ret": 0.6
       },
       {
        "ticker": "TSLA",
@@ -2830,7 +2749,7 @@
        "funds": 114,
        "weight": 3.4,
        "weight10": 0,
-       "ret": -7.3
+       "ret": -8.1
       },
       {
        "ticker": "TSM",
@@ -2838,7 +2757,7 @@
        "funds": 73,
        "weight": 3.2,
        "weight10": 0,
-       "ret": -7.7
+       "ret": -10.1
       },
       {
        "ticker": "JNJ",
@@ -2846,7 +2765,7 @@
        "funds": 127,
        "weight": 3.0,
        "weight10": 0,
-       "ret": -3.0
+       "ret": -3.3
       },
       {
        "ticker": "WELL",
@@ -2854,7 +2773,7 @@
        "funds": 68,
        "weight": 2.8,
        "weight10": 0,
-       "ret": 10.3
+       "ret": 6.2
       },
       {
        "ticker": "LRCX",
@@ -2862,7 +2781,7 @@
        "funds": 121,
        "weight": 2.6,
        "weight10": 0,
-       "ret": -13.4
+       "ret": -16.7
       },
       {
        "ticker": "UNH",
@@ -2870,7 +2789,7 @@
        "funds": 136,
        "weight": 2.4,
        "weight10": 0,
-       "ret": 0.6
+       "ret": 0.5
       },
       {
        "ticker": "MRK",
@@ -2878,7 +2797,7 @@
        "funds": 122,
        "weight": 2.2,
        "weight10": 0,
-       "ret": -1.0
+       "ret": -2.0
       },
       {
        "ticker": "ABBV",
@@ -2886,7 +2805,7 @@
        "funds": 119,
        "weight": 1.9,
        "weight10": 0,
-       "ret": 2.7
+       "ret": 2.1
       },
       {
        "ticker": "CSCO",
@@ -2894,7 +2813,7 @@
        "funds": 124,
        "weight": 1.7,
        "weight10": 0,
-       "ret": 31.0
+       "ret": 32.1
       },
       {
        "ticker": "BAC",
@@ -2902,7 +2821,7 @@
        "funds": 121,
        "weight": 1.5,
        "weight10": 0,
-       "ret": -1.9
+       "ret": -3.9
       },
       {
        "ticker": "BRK/B",
@@ -2910,7 +2829,7 @@
        "funds": 85,
        "weight": 1.3,
        "weight10": 0,
-       "ret": 2.5
+       "ret": 2.3
       },
       {
        "ticker": "XOM",
@@ -2918,7 +2837,7 @@
        "funds": 73,
        "weight": 1.1,
        "weight10": 0,
-       "ret": -1.2
+       "ret": 1.0
       },
       {
        "ticker": "AMAT",
@@ -2926,7 +2845,7 @@
        "funds": 128,
        "weight": 0.9,
        "weight10": 0,
-       "ret": -13.9
+       "ret": -17.2
       },
       {
        "ticker": "EQIX",
@@ -2934,7 +2853,7 @@
        "funds": 68,
        "weight": 0.6,
        "weight10": 0,
-       "ret": 6.2
+       "ret": 3.9
       },
       {
        "ticker": "TMO",
@@ -2942,7 +2861,7 @@
        "funds": 100,
        "weight": 0.4,
        "weight10": 0,
-       "ret": 7.7
+       "ret": 6.5
       },
       {
        "ticker": "PLD",
@@ -2950,7 +2869,7 @@
        "funds": 65,
        "weight": 0.2,
        "weight10": 0,
-       "ret": 4.7
+       "ret": 0.6
       }
      ]
     },
@@ -2961,12 +2880,12 @@
      "note": "최근(2024-26)엔 약화 — 레짐",
      "weight": "rank",
      "sub": "검증 2024-09 ~ 2026-05 백테스트",
-     "post": 17.4,
-     "post10": 15.0,
-     "alpha": "-3.7%",
-     "t": "-0.69",
-     "sharpe": "1.02",
-     "cagr": "23.1%",
+     "post": 16.3,
+     "post10": 13.4,
+     "alpha": "-3.4%",
+     "t": "-0.66",
+     "sharpe": "1.03",
+     "cagr": "23.3%",
      "bt_curve": [
       3.9,
       7.1,
@@ -2985,17 +2904,18 @@
       29.7,
       32.6,
       31.9,
-      26.9,
-      21.0,
-      36.6,
-      51.5,
-      40.1,
-      53.2,
-      70.8,
-      68.9,
-      67.9,
-      66.2,
-      77.8
+      27.3,
+      21.3,
+      37.0,
+      52.0,
+      40.5,
+      53.6,
+      71.4,
+      69.5,
+      68.4,
+      66.7,
+      76.8,
+      76.8
      ],
      "alpha10": "+0.5%",
      "t10": "0.06",
@@ -3029,12 +2949,13 @@
       59.2,
       56.4,
       52.9,
-      65.8
+      63.5,
+      63.5
      ],
-     "since_rebal": 5.63,
-     "vs_spy": 5.15,
-     "since_rebal10": 7.24,
-     "vs_spy10": 6.76,
+     "since_rebal": 4.06,
+     "vs_spy": 5.86,
+     "since_rebal10": 4.62,
+     "vs_spy10": 6.41,
      "holds": [
       {
        "ticker": "META",
@@ -3042,7 +2963,7 @@
        "funds": 206,
        "weight": 6.5,
        "weight10": 18.2,
-       "ret": 13.8
+       "ret": 8.6
       },
       {
        "ticker": "MSFT",
@@ -3050,7 +2971,7 @@
        "funds": 245,
        "weight": 6.2,
        "weight10": 16.4,
-       "ret": -1.9
+       "ret": -3.8
       },
       {
        "ticker": "SHOP",
@@ -3058,7 +2979,7 @@
        "funds": 42,
        "weight": 6.0,
        "weight10": 14.5,
-       "ret": 27.8
+       "ret": 22.2
       },
       {
        "ticker": "INTU",
@@ -3066,7 +2987,7 @@
        "funds": 82,
        "weight": 5.8,
        "weight10": 12.7,
-       "ret": 3.9
+       "ret": 0.5
       },
       {
        "ticker": "SNOW",
@@ -3074,7 +2995,7 @@
        "funds": 87,
        "weight": 5.6,
        "weight10": 10.9,
-       "ret": -0.4
+       "ret": 4.4
       },
       {
        "ticker": "MELI",
@@ -3082,7 +3003,7 @@
        "funds": 34,
        "weight": 5.4,
        "weight10": 9.1,
-       "ret": -1.4
+       "ret": -4.7
       },
       {
        "ticker": "APP",
@@ -3090,7 +3011,7 @@
        "funds": 78,
        "weight": 5.2,
        "weight10": 7.3,
-       "ret": 18.2
+       "ret": 15.3
       },
       {
        "ticker": "CRM",
@@ -3098,7 +3019,7 @@
        "funds": 99,
        "weight": 4.9,
        "weight10": 5.5,
-       "ret": -19.2
+       "ret": -21.4
       },
       {
        "ticker": "DASH",
@@ -3106,7 +3027,7 @@
        "funds": 54,
        "weight": 4.7,
        "weight10": 3.6,
-       "ret": 4.8
+       "ret": 2.4
       },
       {
        "ticker": "ZS",
@@ -3114,7 +3035,7 @@
        "funds": 38,
        "weight": 4.5,
        "weight10": 1.8,
-       "ret": 12.2
+       "ret": 16.8
       },
       {
        "ticker": "HUBS",
@@ -3122,7 +3043,7 @@
        "funds": 43,
        "weight": 4.3,
        "weight10": 0,
-       "ret": -19.5
+       "ret": -20.4
       },
       {
        "ticker": "PLTR",
@@ -3130,7 +3051,7 @@
        "funds": 89,
        "weight": 4.1,
        "weight10": 0,
-       "ret": 15.3
+       "ret": 16.6
       },
       {
        "ticker": "MSI",
@@ -3138,7 +3059,7 @@
        "funds": 76,
        "weight": 3.9,
        "weight10": 0,
-       "ret": 4.4
+       "ret": 3.8
       },
       {
        "ticker": "ANET",
@@ -3146,7 +3067,7 @@
        "funds": 94,
        "weight": 3.7,
        "weight10": 0,
-       "ret": 19.8
+       "ret": 16.5
       },
       {
        "ticker": "MA",
@@ -3154,7 +3075,7 @@
        "funds": 133,
        "weight": 3.4,
        "weight10": 0,
-       "ret": 3.6
+       "ret": 0.3
       },
       {
        "ticker": "V",
@@ -3162,7 +3083,7 @@
        "funds": 147,
        "weight": 3.2,
        "weight10": 0,
-       "ret": 5.3
+       "ret": 2.2
       },
       {
        "ticker": "DT",
@@ -3170,7 +3091,7 @@
        "funds": 45,
        "weight": 3.0,
        "weight10": 0,
-       "ret": 10.9
+       "ret": 15.2
       },
       {
        "ticker": "IOT",
@@ -3178,7 +3099,7 @@
        "funds": 37,
        "weight": 2.8,
        "weight10": 0,
-       "ret": 6.5
+       "ret": 10.3
       },
       {
        "ticker": "NFLX",
@@ -3186,7 +3107,7 @@
        "funds": 114,
        "weight": 2.6,
        "weight10": 0,
-       "ret": 7.5
+       "ret": 2.2
       },
       {
        "ticker": "AMZN",
@@ -3194,7 +3115,7 @@
        "funds": 220,
        "weight": 2.4,
        "weight10": 0,
-       "ret": 4.5
+       "ret": 2.9
       },
       {
        "ticker": "NET",
@@ -3202,7 +3123,7 @@
        "funds": 66,
        "weight": 2.2,
        "weight10": 0,
-       "ret": 19.4
+       "ret": 23.4
       },
       {
        "ticker": "ORCL",
@@ -3210,7 +3131,7 @@
        "funds": 101,
        "weight": 1.9,
        "weight10": 0,
-       "ret": 9.9
+       "ret": 1.7
       },
       {
        "ticker": "CDNS",
@@ -3218,7 +3139,7 @@
        "funds": 68,
        "weight": 1.7,
        "weight10": 0,
-       "ret": -10.4
+       "ret": -14.1
       },
       {
        "ticker": "XOM",
@@ -3226,7 +3147,7 @@
        "funds": 73,
        "weight": 1.5,
        "weight10": 0,
-       "ret": -1.2
+       "ret": 1.0
       },
       {
        "ticker": "GOOGL",
@@ -3234,7 +3155,7 @@
        "funds": 182,
        "weight": 1.3,
        "weight10": 0,
-       "ret": -2.3
+       "ret": -6.2
       },
       {
        "ticker": "SPCX",
@@ -3242,7 +3163,7 @@
        "funds": 64,
        "weight": 1.1,
        "weight10": 0,
-       "ret": 12.8
+       "ret": 10.8
       },
       {
        "ticker": "SNDK",
@@ -3250,7 +3171,7 @@
        "funds": 95,
        "weight": 0.9,
        "weight10": 0,
-       "ret": -6.8
+       "ret": -10.8
       },
       {
        "ticker": "UNH",
@@ -3258,7 +3179,7 @@
        "funds": 136,
        "weight": 0.6,
        "weight10": 0,
-       "ret": 0.6
+       "ret": 0.5
       },
       {
        "ticker": "USAC",
@@ -3266,7 +3187,7 @@
        "funds": 8,
        "weight": 0.4,
        "weight10": 0,
-       "ret": 4.8
+       "ret": 4.0
       },
       {
        "ticker": "LITE",
@@ -3274,7 +3195,7 @@
        "funds": 79,
        "weight": 0.2,
        "weight10": 0,
-       "ret": 9.0
+       "ret": 4.3
       }
      ]
     },
@@ -3285,80 +3206,82 @@
      "note": "MF 최강 단일 신호 — 기존과 직교(Chen-Hong-Stein)",
      "weight": "rank",
      "sub": "검증 2024-09 ~ 2026-05 백테스트",
-     "post": -10.7,
-     "post10": -12.4,
-     "alpha": "+11.3%",
-     "t": "1.58",
-     "sharpe": "1.30",
-     "cagr": "48.6%",
+     "post": -13.0,
+     "post10": -14.9,
+     "alpha": "+10.0%",
+     "t": "1.42",
+     "sharpe": "1.24",
+     "cagr": "47.1%",
      "bt_curve": [
-      6.4,
-      11.4,
-      24.1,
-      14.9,
-      18.2,
-      12.8,
-      2.6,
-      4.0,
-      17.1,
-      26.1,
-      31.5,
-      41.2,
-      44.4,
-      47.8,
-      41.1,
-      43.1,
-      52.5,
-      53.3,
-      49.0,
-      90.6,
-      121.0,
-      145.3,
-      118.4,
-      126.9,
-      129.1,
-      100.8,
-      89.6,
-      97.4
+      6.2,
+      10.6,
+      23.1,
+      13.5,
+      16.1,
+      10.8,
+      1.1,
+      2.8,
+      16.2,
+      24.5,
+      29.7,
+      39.4,
+      42.6,
+      45.7,
+      39.6,
+      41.6,
+      47.7,
+      49.2,
+      44.9,
+      86.0,
+      116.5,
+      139.6,
+      114.0,
+      122.8,
+      125.5,
+      97.0,
+      86.0,
+      88.4,
+      88.4
      ],
-     "alpha10": "+20.6%",
-     "t10": "1.80",
-     "sharpe10": "1.27",
-     "cagr10": "53.4%",
+     "alpha10": "+13.6%",
+     "t10": "1.16",
+     "sharpe10": "1.18",
+     "cagr10": "53.7%",
      "bt_curve10": [
-      9.1,
-      14.9,
-      29.4,
-      21.0,
-      22.0,
-      17.4,
-      9.2,
-      9.6,
-      26.5,
-      36.4,
-      49.8,
-      60.3,
-      59.9,
-      64.7,
-      55.1,
-      56.8,
-      58.6,
-      55.9,
-      53.1,
-      98.2,
-      135.3,
-      141.2,
-      121.8,
-      142.5,
-      155.1,
-      114.7,
-      103.3,
-      106.2
+      8.7,
+      14.5,
+      28.7,
+      17.6,
+      18.8,
+      14.0,
+      6.0,
+      6.5,
+      22.9,
+      32.8,
+      44.3,
+      54.8,
+      54.7,
+      58.8,
+      49.1,
+      50.6,
+      52.2,
+      50.5,
+      47.6,
+      94.7,
+      136.4,
+      143.5,
+      121.7,
+      143.5,
+      156.8,
+      114.9,
+      102.7,
+      101.1,
+      101.1
      ],
-     "since_rebal": 1.07,
-     "vs_spy": 0.58,
-     "since_rebal10": -1.19,
-     "vs_spy10": -1.68,
+     "since_rebal": -1.68,
+     "vs_spy": 0.12,
+     "since_rebal10": -2.69,
+     "vs_spy10": -0.89,
      "holds": [
       {
        "ticker": "XOM",
@@ -3366,7 +3289,7 @@
        "funds": 73,
        "weight": 6.5,
        "weight10": 18.2,
-       "ret": -1.2
+       "ret": 1.0
       },
       {
        "ticker": "SPCX",
@@ -3374,7 +3297,7 @@
        "funds": 64,
        "weight": 6.2,
        "weight10": 16.4,
-       "ret": 12.8
+       "ret": 10.8
       },
       {
        "ticker": "AMAT",
@@ -3382,7 +3305,7 @@
        "funds": 128,
        "weight": 6.0,
        "weight10": 14.5,
-       "ret": -13.9
+       "ret": -17.2
       },
       {
        "ticker": "AMD",
@@ -3390,7 +3313,7 @@
        "funds": 131,
        "weight": 5.8,
        "weight10": 12.7,
-       "ret": 3.8
+       "ret": 0.6
       },
       {
        "ticker": "SNDK",
@@ -3398,7 +3321,7 @@
        "funds": 95,
        "weight": 5.6,
        "weight10": 10.9,
-       "ret": -6.8
+       "ret": -10.8
       },
       {
        "ticker": "AAPL",
@@ -3406,7 +3329,7 @@
        "funds": 203,
        "weight": 5.4,
        "weight10": 9.1,
-       "ret": -1.6
+       "ret": -3.9
       },
       {
        "ticker": "INTC",
@@ -3414,7 +3337,7 @@
        "funds": 92,
        "weight": 5.2,
        "weight10": 7.3,
-       "ret": -8.7
+       "ret": -11.2
       },
       {
        "ticker": "CNC",
@@ -3430,7 +3353,7 @@
        "funds": 87,
        "weight": 4.7,
        "weight10": 3.6,
-       "ret": -0.4
+       "ret": 4.4
       },
       {
        "ticker": "MSFT",
@@ -3438,7 +3361,7 @@
        "funds": 245,
        "weight": 4.5,
        "weight10": 1.8,
-       "ret": -1.9
+       "ret": -3.8
       },
       {
        "ticker": "HON",
@@ -3446,7 +3369,7 @@
        "funds": 47,
        "weight": 4.3,
        "weight10": 0,
-       "ret": 0.3
+       "ret": -2.8
       },
       {
        "ticker": "FDXF",
@@ -3454,7 +3377,7 @@
        "funds": 28,
        "weight": 4.1,
        "weight10": 0,
-       "ret": -4.8
+       "ret": -8.6
       },
       {
        "ticker": "HONA",
@@ -3462,7 +3385,7 @@
        "funds": 47,
        "weight": 3.9,
        "weight10": 0,
-       "ret": 2.0
+       "ret": -2.3
       },
       {
        "ticker": "MU",
@@ -3470,7 +3393,7 @@
        "funds": 147,
        "weight": 3.7,
        "weight10": 0,
-       "ret": 3.9
+       "ret": -7.0
       },
       {
        "ticker": "TWST",
@@ -3478,7 +3401,7 @@
        "funds": 48,
        "weight": 3.4,
        "weight10": 0,
-       "ret": 6.1
+       "ret": 3.0
       },
       {
        "ticker": "DD",
@@ -3486,7 +3409,7 @@
        "funds": 31,
        "weight": 3.2,
        "weight10": 0,
-       "ret": -3.5
+       "ret": -4.6
       },
       {
        "ticker": "PAY",
@@ -3494,7 +3417,7 @@
        "funds": 26,
        "weight": 3.0,
        "weight10": 0,
-       "ret": 4.6
+       "ret": 0.0
       },
       {
        "ticker": "FRVO",
@@ -3502,7 +3425,7 @@
        "funds": 22,
        "weight": 2.8,
        "weight10": 0,
-       "ret": 44.4
+       "ret": 36.9
       },
       {
        "ticker": "NET",
@@ -3510,7 +3433,7 @@
        "funds": 66,
        "weight": 2.6,
        "weight10": 0,
-       "ret": 19.4
+       "ret": 23.4
       },
       {
        "ticker": "GLW",
@@ -3518,7 +3441,7 @@
        "funds": 65,
        "weight": 2.4,
        "weight10": 0,
-       "ret": -9.4
+       "ret": -13.3
       },
       {
        "ticker": "DFTX",
@@ -3526,7 +3449,7 @@
        "funds": 31,
        "weight": 2.2,
        "weight10": 0,
-       "ret": 5.2
+       "ret": -6.7
       },
       {
        "ticker": "ABNB",
@@ -3534,7 +3457,7 @@
        "funds": 65,
        "weight": 1.9,
        "weight10": 0,
-       "ret": 0.0
+       "ret": -3.5
       },
       {
        "ticker": "VSCO",
@@ -3550,7 +3473,7 @@
        "funds": 79,
        "weight": 1.5,
        "weight10": 0,
-       "ret": 9.0
+       "ret": 4.3
       },
       {
        "ticker": "OSCR",
@@ -3558,7 +3481,7 @@
        "funds": 28,
        "weight": 1.3,
        "weight10": 0,
-       "ret": 3.3
+       "ret": -4.2
       },
       {
        "ticker": "AXTI",
@@ -3566,7 +3489,7 @@
        "funds": 23,
        "weight": 1.1,
        "weight10": 0,
-       "ret": -12.0
+       "ret": -23.4
       },
       {
        "ticker": "CHYM",
@@ -3574,7 +3497,7 @@
        "funds": 24,
        "weight": 0.9,
        "weight10": 0,
-       "ret": -0.9
+       "ret": -4.6
       },
       {
        "ticker": "AMZN",
@@ -3582,7 +3505,7 @@
        "funds": 220,
        "weight": 0.6,
        "weight10": 0,
-       "ret": 4.5
+       "ret": 2.9
       },
       {
        "ticker": "LRCX",
@@ -3590,7 +3513,7 @@
        "funds": 121,
        "weight": 0.4,
        "weight10": 0,
-       "ret": -13.4
+       "ret": -16.7
       },
       {
        "ticker": "DDOG",
@@ -3598,7 +3521,7 @@
        "funds": 83,
        "weight": 0.2,
        "weight10": 0,
-       "ret": 6.5
+       "ret": 8.6
       }
      ]
     }
@@ -3615,8 +3538,8 @@
      "note": "집중 매니저라 보유자 적어 약함",
      "weight": "rank",
      "sub": "검증 2024-09 ~ 2026-05 백테스트",
-     "post": -0.4,
-     "post10": 7.0,
+     "post": -1.6,
+     "post10": 5.9,
      "alpha": "-8.8%",
      "t": "-1.90",
      "sharpe": "0.55",
@@ -3649,7 +3572,8 @@
       11.3,
       13.6,
       14.1,
-      13.3
+      11.9,
+      11.9
      ],
      "alpha10": "-21.6%",
      "t10": "-3.65",
@@ -3683,12 +3607,13 @@
       4.3,
       5.6,
       9.5,
-      10.5
+      9.3,
+      9.3
      ],
-     "since_rebal": -1.49,
-     "vs_spy": -1.98,
-     "since_rebal10": -0.56,
-     "vs_spy10": -1.05,
+     "since_rebal": -3.0,
+     "vs_spy": -1.2,
+     "since_rebal10": -1.77,
+     "vs_spy10": 0.03,
      "holds": [
       {
        "ticker": "CNA",
@@ -3696,7 +3621,7 @@
        "funds": 3,
        "weight": 6.5,
        "weight10": 18.2,
-       "ret": -1.8
+       "ret": -1.9
       },
       {
        "ticker": "FAD",
@@ -3704,7 +3629,7 @@
        "funds": 3,
        "weight": 6.2,
        "weight10": 16.4,
-       "ret": 1.3
+       "ret": -0.9
       },
       {
        "ticker": "IRDM",
@@ -3720,7 +3645,7 @@
        "funds": 5,
        "weight": 5.8,
        "weight10": 12.7,
-       "ret": 15.7
+       "ret": 12.7
       },
       {
        "ticker": "BANF",
@@ -3728,7 +3653,7 @@
        "funds": 3,
        "weight": 5.6,
        "weight10": 10.9,
-       "ret": -18.0
+       "ret": -18.7
       },
       {
        "ticker": "SNOXX",
@@ -3744,7 +3669,7 @@
        "funds": 4,
        "weight": 5.2,
        "weight10": 7.3,
-       "ret": -10.6
+       "ret": -10.9
       },
       {
        "ticker": "ALMR",
@@ -3752,7 +3677,7 @@
        "funds": 5,
        "weight": 4.9,
        "weight10": 5.5,
-       "ret": 11.5
+       "ret": 9.5
       },
       {
        "ticker": "SNAXX",
@@ -3768,7 +3693,7 @@
        "funds": 5,
        "weight": 4.5,
        "weight10": 1.8,
-       "ret": -14.6
+       "ret": -17.1
       },
       {
        "ticker": "FMX",
@@ -3776,7 +3701,7 @@
        "funds": 17,
        "weight": 4.3,
        "weight10": 0,
-       "ret": -3.6
+       "ret": -5.4
       },
       {
        "ticker": "SNTH",
@@ -3784,7 +3709,7 @@
        "funds": 4,
        "weight": 4.1,
        "weight10": 0,
-       "ret": -0.9
+       "ret": -3.6
       },
       {
        "ticker": "EBI",
@@ -3792,7 +3717,7 @@
        "funds": 6,
        "weight": 3.9,
        "weight10": 0,
-       "ret": -1.4
+       "ret": -3.3
       },
       {
        "ticker": "SDOG",
@@ -3800,7 +3725,7 @@
        "funds": 5,
        "weight": 3.7,
        "weight10": 0,
-       "ret": -2.3
+       "ret": -3.8
       },
       {
        "ticker": "VEON",
@@ -3808,7 +3733,7 @@
        "funds": 4,
        "weight": 3.4,
        "weight10": 0,
-       "ret": -4.5
+       "ret": -5.8
       },
       {
        "ticker": "ORBS",
@@ -3816,7 +3741,7 @@
        "funds": 6,
        "weight": 3.2,
        "weight10": 0,
-       "ret": 7.0
+       "ret": 1.5
       },
       {
        "ticker": "CMTG",
@@ -3824,7 +3749,7 @@
        "funds": 3,
        "weight": 3.0,
        "weight10": 0,
-       "ret": 5.8
+       "ret": 10.9
       },
       {
        "ticker": "ASBH",
@@ -3832,7 +3757,7 @@
        "funds": 4,
        "weight": 2.8,
        "weight10": 0,
-       "ret": -5.9
+       "ret": -8.2
       },
       {
        "ticker": "QQH",
@@ -3840,7 +3765,7 @@
        "funds": 3,
        "weight": 2.6,
        "weight10": 0,
-       "ret": 1.0
+       "ret": -2.7
       },
       {
        "ticker": "WCPB",
@@ -3848,7 +3773,7 @@
        "funds": 3,
        "weight": 2.4,
        "weight10": 0,
-       "ret": -0.2
+       "ret": -1.3
       },
       {
        "ticker": "DFAC",
@@ -3856,7 +3781,7 @@
        "funds": 10,
        "weight": 2.2,
        "weight10": 0,
-       "ret": -0.8
+       "ret": -3.0
       },
       {
        "ticker": "KOF",
@@ -3864,7 +3789,7 @@
        "funds": 11,
        "weight": 1.9,
        "weight10": 0,
-       "ret": -1.6
+       "ret": -2.6
       },
       {
        "ticker": "MFDX",
@@ -3872,7 +3797,7 @@
        "funds": 4,
        "weight": 1.7,
        "weight10": 0,
-       "ret": 0.3
+       "ret": -1.5
       },
       {
        "ticker": "WHR",
@@ -3880,7 +3805,7 @@
        "funds": 11,
        "weight": 1.5,
        "weight10": 0,
-       "ret": -21.7
+       "ret": -27.2
       },
       {
        "ticker": "DFAC",
@@ -3888,7 +3813,7 @@
        "funds": 348,
        "weight": 1.3,
        "weight10": 0,
-       "ret": -0.8
+       "ret": -3.0
       },
       {
        "ticker": "PBI",
@@ -3896,7 +3821,7 @@
        "funds": 10,
        "weight": 1.1,
        "weight10": 0,
-       "ret": -0.1
+       "ret": -3.3
       },
       {
        "ticker": "PSBD",
@@ -3904,7 +3829,7 @@
        "funds": 8,
        "weight": 0.9,
        "weight10": 0,
-       "ret": 3.0
+       "ret": 1.0
       },
       {
        "ticker": "RNG",
@@ -3912,7 +3837,7 @@
        "funds": 9,
        "weight": 0.6,
        "weight10": 0,
-       "ret": 1.4
+       "ret": 1.7
       },
       {
        "ticker": "BOKF",
@@ -3920,7 +3845,7 @@
        "funds": 5,
        "weight": 0.4,
        "weight10": 0,
-       "ret": -6.7
+       "ret": -8.1
       },
       {
        "ticker": "CRGY",
@@ -3928,7 +3853,7 @@
        "funds": 15,
        "weight": 0.2,
        "weight10": 0,
-       "ret": -9.2
+       "ret": -9.1
       }
      ]
     },
@@ -3939,8 +3864,8 @@
      "note": "안정적",
      "weight": "rank",
      "sub": "검증 2024-09 ~ 2026-05 백테스트",
-     "post": -0.7,
-     "post10": -0.3,
+     "post": -3.2,
+     "post10": -2.9,
      "alpha": "+9.3%",
      "t": "2.58",
      "sharpe": "1.27",
@@ -3973,7 +3898,8 @@
       67.5,
       59.2,
       54.8,
-      57.9
+      54.0,
+      54.0
      ],
      "alpha10": "+12.7%",
      "t10": "2.05",
@@ -4007,12 +3933,13 @@
       58.1,
       51.6,
       48.9,
-      49.5
+      45.7,
+      45.7
      ],
-     "since_rebal": 0.6,
-     "vs_spy": 0.11,
-     "since_rebal10": -0.19,
-     "vs_spy10": -0.68,
+     "since_rebal": -2.11,
+     "vs_spy": -0.32,
+     "since_rebal10": -3.18,
+     "vs_spy10": -1.39,
      "holds": [
       {
        "ticker": "MSFT",
@@ -4020,7 +3947,7 @@
        "funds": 2205,
        "weight": 6.5,
        "weight10": 18.2,
-       "ret": -1.9
+       "ret": -3.8
       },
       {
        "ticker": "AAPL",
@@ -4028,7 +3955,7 @@
        "funds": 2113,
        "weight": 6.2,
        "weight10": 16.4,
-       "ret": -1.6
+       "ret": -3.9
       },
       {
        "ticker": "NVDA",
@@ -4036,7 +3963,7 @@
        "funds": 1959,
        "weight": 6.0,
        "weight10": 14.5,
-       "ret": -9.3
+       "ret": -13.8
       },
       {
        "ticker": "AMZN",
@@ -4044,7 +3971,7 @@
        "funds": 2161,
        "weight": 5.8,
        "weight10": 12.7,
-       "ret": 4.5
+       "ret": 2.9
       },
       {
        "ticker": "GOOGL",
@@ -4052,7 +3979,7 @@
        "funds": 1792,
        "weight": 5.6,
        "weight10": 10.9,
-       "ret": -2.3
+       "ret": -6.2
       },
       {
        "ticker": "META",
@@ -4060,7 +3987,7 @@
        "funds": 1495,
        "weight": 5.4,
        "weight10": 9.1,
-       "ret": 13.8
+       "ret": 8.6
       },
       {
        "ticker": "GOOG",
@@ -4068,7 +3995,7 @@
        "funds": 1448,
        "weight": 5.2,
        "weight10": 7.3,
-       "ret": -2.4
+       "ret": -6.3
       },
       {
        "ticker": "V",
@@ -4076,7 +4003,7 @@
        "funds": 1116,
        "weight": 4.9,
        "weight10": 5.5,
-       "ret": 5.3
+       "ret": 2.2
       },
       {
        "ticker": "BRK/B",
@@ -4084,7 +4011,7 @@
        "funds": 1318,
        "weight": 4.7,
        "weight10": 3.6,
-       "ret": 2.5
+       "ret": 2.3
       },
       {
        "ticker": "DFAC",
@@ -4092,7 +4019,7 @@
        "funds": 348,
        "weight": 4.5,
        "weight10": 1.8,
-       "ret": -0.8
+       "ret": -3.0
       },
       {
        "ticker": "UNH",
@@ -4100,7 +4027,7 @@
        "funds": 534,
        "weight": 4.3,
        "weight10": 0,
-       "ret": 0.6
+       "ret": 0.5
       },
       {
        "ticker": "MA",
@@ -4108,7 +4035,7 @@
        "funds": 709,
        "weight": 4.1,
        "weight10": 0,
-       "ret": 3.6
+       "ret": 0.3
       },
       {
        "ticker": "TSM",
@@ -4116,7 +4043,7 @@
        "funds": 728,
        "weight": 3.9,
        "weight10": 0,
-       "ret": -7.7
+       "ret": -10.1
       },
       {
        "ticker": "MU",
@@ -4124,7 +4051,7 @@
        "funds": 625,
        "weight": 3.7,
        "weight10": 0,
-       "ret": 3.9
+       "ret": -7.0
       },
       {
        "ticker": "SPCX",
@@ -4132,7 +4059,7 @@
        "funds": 300,
        "weight": 3.4,
        "weight10": 0,
-       "ret": 12.8
+       "ret": 10.8
       },
       {
        "ticker": "AMD",
@@ -4140,7 +4067,7 @@
        "funds": 689,
        "weight": 3.2,
        "weight10": 0,
-       "ret": 3.8
+       "ret": 0.6
       },
       {
        "ticker": "XOM",
@@ -4148,7 +4075,7 @@
        "funds": 566,
        "weight": 3.0,
        "weight10": 0,
-       "ret": -1.2
+       "ret": 1.0
       },
       {
        "ticker": "TSLA",
@@ -4156,7 +4083,7 @@
        "funds": 983,
        "weight": 2.8,
        "weight10": 0,
-       "ret": -7.3
+       "ret": -8.1
       },
       {
        "ticker": "JPM",
@@ -4164,7 +4091,7 @@
        "funds": 1305,
        "weight": 2.6,
        "weight10": 0,
-       "ret": -3.9
+       "ret": -5.8
       },
       {
        "ticker": "AVGO",
@@ -4172,7 +4099,7 @@
        "funds": 1070,
        "weight": 2.4,
        "weight10": 0,
-       "ret": 16.7
+       "ret": 13.4
       },
       {
        "ticker": "INTC",
@@ -4180,7 +4107,7 @@
        "funds": 446,
        "weight": 2.2,
        "weight10": 0,
-       "ret": -8.7
+       "ret": -11.2
       },
       {
        "ticker": "DHR",
@@ -4188,7 +4115,7 @@
        "funds": 251,
        "weight": 1.9,
        "weight10": 0,
-       "ret": 6.7
+       "ret": 5.3
       },
       {
        "ticker": "LLY",
@@ -4196,7 +4123,7 @@
        "funds": 980,
        "weight": 1.7,
        "weight10": 0,
-       "ret": -2.0
+       "ret": -3.6
       },
       {
        "ticker": "BRK/A",
@@ -4204,7 +4131,7 @@
        "funds": 260,
        "weight": 1.5,
        "weight10": 0,
-       "ret": 2.6
+       "ret": 2.3
       },
       {
        "ticker": "USB",
@@ -4212,7 +4139,7 @@
        "funds": 130,
        "weight": 1.3,
        "weight10": 0,
-       "ret": -7.9
+       "ret": -10.3
       },
       {
        "ticker": "DUHP",
@@ -4220,7 +4147,7 @@
        "funds": 63,
        "weight": 1.1,
        "weight10": 0,
-       "ret": 0.1
+       "ret": -2.6
       },
       {
        "ticker": "CRM",
@@ -4228,7 +4155,7 @@
        "funds": 339,
        "weight": 0.9,
        "weight10": 0,
-       "ret": -19.2
+       "ret": -21.4
       },
       {
        "ticker": "SCHB",
@@ -4236,7 +4163,7 @@
        "funds": 276,
        "weight": 0.6,
        "weight10": 0,
-       "ret": 0.4
+       "ret": -1.9
       },
       {
        "ticker": "BABA",
@@ -4244,7 +4171,7 @@
        "funds": 190,
        "weight": 0.4,
        "weight10": 0,
-       "ret": -3.7
+       "ret": -7.2
       },
       {
        "ticker": "ADBE",
@@ -4252,7 +4179,7 @@
        "funds": 268,
        "weight": 0.2,
        "weight10": 0,
-       "ret": -6.2
+       "ret": -9.4
       }
      ]
     },
@@ -4263,8 +4190,8 @@
      "note": "헤지펀드 최강 — 집중 확신 압도",
      "weight": "rank",
      "sub": "검증 2024-09 ~ 2026-05 백테스트",
-     "post": 2.6,
-     "post10": -1.3,
+     "post": -0.0,
+     "post10": -3.9,
      "alpha": "+10.0%",
      "t": "3.25",
      "sharpe": "1.28",
@@ -4297,7 +4224,8 @@
       57.9,
       53.9,
       51.1,
-      54.7
+      50.7,
+      50.7
      ],
      "alpha10": "+3.6%",
      "t10": "0.76",
@@ -4331,12 +4259,13 @@
       52.1,
       47.3,
       43.9,
-      43.8
+      40.1,
+      40.1
      ],
-     "since_rebal": 0.89,
-     "vs_spy": 0.41,
-     "since_rebal10": -0.83,
-     "vs_spy10": -1.32,
+     "since_rebal": -2.05,
+     "vs_spy": -0.25,
+     "since_rebal10": -3.73,
+     "vs_spy10": -1.93,
      "holds": [
       {
        "ticker": "NVDA",
@@ -4344,7 +4273,7 @@
        "funds": 1959,
        "weight": 6.5,
        "weight10": 18.2,
-       "ret": -9.3
+       "ret": -13.8
       },
       {
        "ticker": "AAPL",
@@ -4352,7 +4281,7 @@
        "funds": 2113,
        "weight": 6.2,
        "weight10": 16.4,
-       "ret": -1.6
+       "ret": -3.9
       },
       {
        "ticker": "MSFT",
@@ -4360,7 +4289,7 @@
        "funds": 2205,
        "weight": 6.0,
        "weight10": 14.5,
-       "ret": -1.9
+       "ret": -3.8
       },
       {
        "ticker": "AMZN",
@@ -4368,7 +4297,7 @@
        "funds": 2161,
        "weight": 5.8,
        "weight10": 12.7,
-       "ret": 4.5
+       "ret": 2.9
       },
       {
        "ticker": "GOOGL",
@@ -4376,7 +4305,7 @@
        "funds": 1792,
        "weight": 5.6,
        "weight10": 10.9,
-       "ret": -2.3
+       "ret": -6.2
       },
       {
        "ticker": "DFAC",
@@ -4384,7 +4313,7 @@
        "funds": 348,
        "weight": 5.4,
        "weight10": 9.1,
-       "ret": -0.8
+       "ret": -3.0
       },
       {
        "ticker": "META",
@@ -4392,7 +4321,7 @@
        "funds": 1495,
        "weight": 5.2,
        "weight10": 7.3,
-       "ret": 13.8
+       "ret": 8.6
       },
       {
        "ticker": "BRK/B",
@@ -4400,7 +4329,7 @@
        "funds": 1318,
        "weight": 4.9,
        "weight10": 5.5,
-       "ret": 2.5
+       "ret": 2.3
       },
       {
        "ticker": "GOOG",
@@ -4408,7 +4337,7 @@
        "funds": 1448,
        "weight": 4.7,
        "weight10": 3.6,
-       "ret": -2.4
+       "ret": -6.3
       },
       {
        "ticker": "V",
@@ -4416,7 +4345,7 @@
        "funds": 1116,
        "weight": 4.5,
        "weight10": 1.8,
-       "ret": 5.3
+       "ret": 2.2
       },
       {
        "ticker": "TSM",
@@ -4424,7 +4353,7 @@
        "funds": 728,
        "weight": 4.3,
        "weight10": 0,
-       "ret": -7.7
+       "ret": -10.1
       },
       {
        "ticker": "MA",
@@ -4432,7 +4361,7 @@
        "funds": 709,
        "weight": 4.1,
        "weight10": 0,
-       "ret": 3.6
+       "ret": 0.3
       },
       {
        "ticker": "AVGO",
@@ -4440,7 +4369,7 @@
        "funds": 1070,
        "weight": 3.9,
        "weight10": 0,
-       "ret": 16.7
+       "ret": 13.4
       },
       {
        "ticker": "MU",
@@ -4448,7 +4377,7 @@
        "funds": 625,
        "weight": 3.7,
        "weight10": 0,
-       "ret": 3.9
+       "ret": -7.0
       },
       {
        "ticker": "JPM",
@@ -4456,7 +4385,7 @@
        "funds": 1305,
        "weight": 3.4,
        "weight10": 0,
-       "ret": -3.9
+       "ret": -5.8
       },
       {
        "ticker": "LLY",
@@ -4464,7 +4393,7 @@
        "funds": 980,
        "weight": 3.2,
        "weight10": 0,
-       "ret": -2.0
+       "ret": -3.6
       },
       {
        "ticker": "TSLA",
@@ -4472,7 +4401,7 @@
        "funds": 983,
        "weight": 3.0,
        "weight10": 0,
-       "ret": -7.3
+       "ret": -8.1
       },
       {
        "ticker": "SPCX",
@@ -4480,7 +4409,7 @@
        "funds": 300,
        "weight": 2.8,
        "weight10": 0,
-       "ret": 12.8
+       "ret": 10.8
       },
       {
        "ticker": "AMD",
@@ -4488,7 +4417,7 @@
        "funds": 689,
        "weight": 2.6,
        "weight10": 0,
-       "ret": 3.8
+       "ret": 0.6
       },
       {
        "ticker": "DFIC",
@@ -4496,7 +4425,7 @@
        "funds": 211,
        "weight": 2.4,
        "weight10": 0,
-       "ret": 0.9
+       "ret": -0.7
       },
       {
        "ticker": "DFUS",
@@ -4504,7 +4433,7 @@
        "funds": 232,
        "weight": 2.2,
        "weight10": 0,
-       "ret": 0.2
+       "ret": -2.0
       },
       {
        "ticker": "SCHG",
@@ -4512,7 +4441,7 @@
        "funds": 303,
        "weight": 1.9,
        "weight10": 0,
-       "ret": 1.1
+       "ret": -1.7
       },
       {
        "ticker": "SCHX",
@@ -4520,7 +4449,7 @@
        "funds": 299,
        "weight": 1.7,
        "weight10": 0,
-       "ret": 0.5
+       "ret": -1.8
       },
       {
        "ticker": "AVUV",
@@ -4528,7 +4457,7 @@
        "funds": 290,
        "weight": 1.5,
        "weight10": 0,
-       "ret": -5.2
+       "ret": -7.3
       },
       {
        "ticker": "SCHW",
@@ -4536,7 +4465,7 @@
        "funds": 230,
        "weight": 1.3,
        "weight10": 0,
-       "ret": 2.2
+       "ret": -1.3
       },
       {
        "ticker": "DFAX",
@@ -4544,7 +4473,7 @@
        "funds": 229,
        "weight": 1.1,
        "weight10": 0,
-       "ret": -0.7
+       "ret": -2.0
       },
       {
        "ticker": "ITOT",
@@ -4552,7 +4481,7 @@
        "funds": 304,
        "weight": 0.9,
        "weight10": 0,
-       "ret": 0.4
+       "ret": -2.0
       },
       {
        "ticker": "DFAU",
@@ -4560,7 +4489,7 @@
        "funds": 200,
        "weight": 0.6,
        "weight10": 0,
-       "ret": -0.2
+       "ret": -2.4
       },
       {
        "ticker": "UNH",
@@ -4568,7 +4497,7 @@
        "funds": 534,
        "weight": 0.4,
        "weight10": 0,
-       "ret": 0.6
+       "ret": 0.5
       },
       {
        "ticker": "BRK/A",
@@ -4576,7 +4505,7 @@
        "funds": 260,
        "weight": 0.2,
        "weight10": 0,
-       "ret": 2.6
+       "ret": 2.3
       }
      ]
     },
@@ -4587,8 +4516,8 @@
      "note": "분기·45일 지연이라 약함(음) — 능동 매매 노이즈",
      "weight": "rank",
      "sub": "검증 2024-09 ~ 2026-05 백테스트",
-     "post": 0.6,
-     "post10": -1.3,
+     "post": -1.1,
+     "post10": -2.6,
      "alpha": "-10.5%",
      "t": "-1.34",
      "sharpe": "0.13",
@@ -4621,7 +4550,8 @@
       6.4,
       7.6,
       5.5,
-      2.7
+      0.9,
+      0.9
      ],
      "alpha10": "-9.0%",
      "t10": "-0.87",
@@ -4655,12 +4585,13 @@
       -4.4,
       -3.7,
       -7.9,
-      -8.2
+      -9.4,
+      -9.4
      ],
-     "since_rebal": -3.47,
-     "vs_spy": -3.96,
-     "since_rebal10": -0.35,
-     "vs_spy10": -0.83,
+     "since_rebal": -5.28,
+     "vs_spy": -3.48,
+     "since_rebal10": -2.11,
+     "vs_spy10": -0.32,
      "holds": [
       {
        "ticker": "CPNG",
@@ -4668,7 +4599,7 @@
        "funds": 83,
        "weight": 6.5,
        "weight10": 18.2,
-       "ret": 13.2
+       "ret": 12.3
       },
       {
        "ticker": "RY",
@@ -4676,7 +4607,7 @@
        "funds": 60,
        "weight": 6.2,
        "weight10": 16.4,
-       "ret": -1.1
+       "ret": -3.1
       },
       {
        "ticker": "BMO",
@@ -4684,7 +4615,7 @@
        "funds": 28,
        "weight": 6.0,
        "weight10": 14.5,
-       "ret": -4.8
+       "ret": -6.5
       },
       {
        "ticker": "MELI",
@@ -4692,7 +4623,7 @@
        "funds": 197,
        "weight": 5.8,
        "weight10": 12.7,
-       "ret": -1.4
+       "ret": -4.7
       },
       {
        "ticker": "GWRE",
@@ -4700,7 +4631,7 @@
        "funds": 33,
        "weight": 5.6,
        "weight10": 10.9,
-       "ret": -12.9
+       "ret": -13.9
       },
       {
        "ticker": "WFC",
@@ -4708,7 +4639,7 @@
        "funds": 306,
        "weight": 5.4,
        "weight10": 9.1,
-       "ret": -2.0
+       "ret": -4.2
       },
       {
        "ticker": "SYK",
@@ -4716,7 +4647,7 @@
        "funds": 230,
        "weight": 5.2,
        "weight10": 7.3,
-       "ret": -5.3
+       "ret": -7.9
       },
       {
        "ticker": "FIVN",
@@ -4724,7 +4655,7 @@
        "funds": 18,
        "weight": 4.9,
        "weight10": 5.5,
-       "ret": 11.2
+       "ret": 9.5
       },
       {
        "ticker": "CNI",
@@ -4732,7 +4663,7 @@
        "funds": 75,
        "weight": 4.7,
        "weight10": 3.6,
-       "ret": -4.1
+       "ret": -5.2
       },
       {
        "ticker": "INTA",
@@ -4740,7 +4671,7 @@
        "funds": 7,
        "weight": 4.5,
        "weight10": 1.8,
-       "ret": -9.7
+       "ret": -8.5
       },
       {
        "ticker": "CHRD",
@@ -4748,7 +4679,7 @@
        "funds": 20,
        "weight": 4.3,
        "weight10": 0,
-       "ret": -5.9
+       "ret": -4.9
       },
       {
        "ticker": "LOW",
@@ -4756,7 +4687,7 @@
        "funds": 287,
        "weight": 4.1,
        "weight10": 0,
-       "ret": -7.3
+       "ret": -10.1
       },
       {
        "ticker": "IMNM",
@@ -4764,7 +4695,7 @@
        "funds": 11,
        "weight": 3.9,
        "weight10": 0,
-       "ret": -27.8
+       "ret": -31.1
       },
       {
        "ticker": "NOW",
@@ -4772,7 +4703,7 @@
        "funds": 301,
        "weight": 3.7,
        "weight10": 0,
-       "ret": -11.4
+       "ret": -9.9
       },
       {
        "ticker": "SG",
@@ -4780,7 +4711,7 @@
        "funds": 9,
        "weight": 3.4,
        "weight10": 0,
-       "ret": -8.2
+       "ret": -3.7
       },
       {
        "ticker": "JPM",
@@ -4788,7 +4719,7 @@
        "funds": 1305,
        "weight": 3.2,
        "weight10": 0,
-       "ret": -3.9
+       "ret": -5.8
       },
       {
        "ticker": "AUR",
@@ -4796,7 +4727,7 @@
        "funds": 26,
        "weight": 3.0,
        "weight10": 0,
-       "ret": -16.3
+       "ret": -22.0
       },
       {
        "ticker": "EMBJ",
@@ -4804,7 +4735,7 @@
        "funds": 23,
        "weight": 2.8,
        "weight10": 0,
-       "ret": 7.6
+       "ret": 2.4
       },
       {
        "ticker": "META",
@@ -4812,7 +4743,7 @@
        "funds": 1495,
        "weight": 2.6,
        "weight10": 0,
-       "ret": 13.8
+       "ret": 8.6
       },
       {
        "ticker": "VOOG",
@@ -4820,7 +4751,7 @@
        "funds": 76,
        "weight": 2.4,
        "weight10": 0,
-       "ret": 1.0
+       "ret": -2.2
       },
       {
        "ticker": "CHYM",
@@ -4828,7 +4759,7 @@
        "funds": 27,
        "weight": 2.2,
        "weight10": 0,
-       "ret": -0.9
+       "ret": -4.6
       },
       {
        "ticker": "FBIN",
@@ -4836,7 +4767,7 @@
        "funds": 15,
        "weight": 1.9,
        "weight10": 0,
-       "ret": -7.0
+       "ret": -11.0
       },
       {
        "ticker": "SLB",
@@ -4844,7 +4775,7 @@
        "funds": 124,
        "weight": 1.7,
        "weight10": 0,
-       "ret": -4.6
+       "ret": -5.3
       },
       {
        "ticker": "CL",
@@ -4852,7 +4783,7 @@
        "funds": 135,
        "weight": 1.5,
        "weight10": 0,
-       "ret": -0.8
+       "ret": -3.2
       },
       {
        "ticker": "CLMT",
@@ -4860,7 +4791,7 @@
        "funds": 10,
        "weight": 1.3,
        "weight10": 0,
-       "ret": -0.1
+       "ret": -0.2
       },
       {
        "ticker": "AMD",
@@ -4868,7 +4799,7 @@
        "funds": 689,
        "weight": 1.1,
        "weight10": 0,
-       "ret": 3.8
+       "ret": 0.6
       },
       {
        "ticker": "DQ",
@@ -4876,7 +4807,7 @@
        "funds": 4,
        "weight": 0.9,
        "weight10": 0,
-       "ret": -0.4
+       "ret": -8.5
       },
       {
        "ticker": "HBAN",
@@ -4884,7 +4815,7 @@
        "funds": 52,
        "weight": 0.6,
        "weight10": 0,
-       "ret": -6.4
+       "ret": -9.0
       },
       {
        "ticker": "FIVE",
@@ -4892,7 +4823,7 @@
        "funds": 29,
        "weight": 0.4,
        "weight10": 0,
-       "ret": -19.6
+       "ret": -22.6
       },
       {
        "ticker": "CORZ",
@@ -4900,7 +4831,7 @@
        "funds": 62,
        "weight": 0.2,
        "weight10": 0,
-       "ret": -8.9
+       "ret": -15.8
       }
      ]
     }
@@ -4918,80 +4849,82 @@
      "weight": "rank",
      "sub": "검증 2024-09 ~ 2026-05 · 시장중립(롱−숏)",
      "marketneutral": true,
-     "post": -8.2,
-     "post10": -17.7,
-     "alpha": "+10.6%",
-     "t": "1.41",
-     "sharpe": "1.20",
-     "cagr": "40.0%",
+     "post": -9.1,
+     "post10": -18.7,
+     "alpha": "+9.5%",
+     "t": "1.17",
+     "sharpe": "1.14",
+     "cagr": "38.3%",
      "bt_curve": [
-      5.3,
-      8.5,
-      11.8,
-      6.2,
-      1.6,
-      0.9,
-      -3.5,
-      0.9,
-      12.0,
-      13.0,
-      11.4,
-      16.6,
-      18.6,
-      19.4,
-      16.8,
-      16.4,
-      29.0,
-      35.9,
-      36.8,
-      71.1,
-      96.1,
-      121.6,
-      92.6,
-      84.8,
-      102.3,
-      76.3,
-      73.3,
-      80.0
+      5.2,
+      7.5,
+      10.7,
+      4.4,
+      -0.6,
+      -1.8,
+      -5.3,
+      -1.1,
+      9.8,
+      10.1,
+      8.7,
+      13.9,
+      15.8,
+      15.3,
+      13.6,
+      13.5,
+      24.5,
+      31.9,
+      33.0,
+      67.1,
+      91.4,
+      116.1,
+      89.1,
+      82.3,
+      99.1,
+      72.9,
+      69.5,
+      73.9,
+      73.9
      ],
-     "alpha10": "+34.3%",
-     "t10": "3.67",
-     "sharpe10": "1.21",
-     "cagr10": "47.7%",
+     "alpha10": "+27.0%",
+     "t10": "2.28",
+     "sharpe10": "1.16",
+     "cagr10": "48.9%",
      "bt_curve10": [
-      10.4,
-      11.4,
-      15.7,
+      10.2,
       11.6,
-      1.1,
-      -2.3,
+      15.9,
+      6.8,
+      -2.1,
+      -5.9,
+      -8.8,
       -5.7,
-      -2.4,
-      13.8,
-      15.7,
-      21.5,
-      21.4,
-      21.6,
-      22.5,
-      19.1,
-      19.7,
-      34.5,
-      45.1,
-      47.9,
-      84.8,
-      118.3,
-      128.8,
-      110.6,
-      97.2,
-      121.3,
-      85.4,
-      77.7,
-      79.7
+      9.8,
+      12.2,
+      16.9,
+      16.8,
+      18.2,
+      20.4,
+      16.6,
+      16.9,
+      32.3,
+      44.3,
+      46.2,
+      85.6,
+      121.8,
+      131.4,
+      113.4,
+      106.3,
+      131.5,
+      93.8,
+      82.2,
+      80.3,
+      80.3
      ],
-     "since_rebal": 3.01,
-     "vs_spy": 3.01,
-     "since_rebal10": -1.15,
-     "vs_spy10": -1.15,
+     "since_rebal": 1.78,
+     "vs_spy": 1.78,
+     "since_rebal10": -2.19,
+     "vs_spy10": -2.19,
      "holds": [
       {
        "ticker": "XOM",
@@ -5000,7 +4933,7 @@
        "side": "L",
        "weight": 6.5,
        "weight10": 18.2,
-       "ret": -1.2
+       "ret": 1.0
       },
       {
        "ticker": "SPCX",
@@ -5009,7 +4942,7 @@
        "side": "L",
        "weight": 6.2,
        "weight10": 16.4,
-       "ret": 12.8
+       "ret": 10.8
       },
       {
        "ticker": "AMAT",
@@ -5018,7 +4951,7 @@
        "side": "L",
        "weight": 6.0,
        "weight10": 14.5,
-       "ret": -13.9
+       "ret": -17.2
       },
       {
        "ticker": "AMD",
@@ -5027,7 +4960,7 @@
        "side": "L",
        "weight": 5.8,
        "weight10": 12.7,
-       "ret": 3.8
+       "ret": 0.6
       },
       {
        "ticker": "SNDK",
@@ -5036,7 +4969,7 @@
        "side": "L",
        "weight": 5.6,
        "weight10": 10.9,
-       "ret": -6.8
+       "ret": -10.8
       },
       {
        "ticker": "AAPL",
@@ -5045,7 +4978,7 @@
        "side": "L",
        "weight": 5.4,
        "weight10": 9.1,
-       "ret": -1.6
+       "ret": -3.9
       },
       {
        "ticker": "INTC",
@@ -5054,7 +4987,7 @@
        "side": "L",
        "weight": 5.2,
        "weight10": 7.3,
-       "ret": -8.7
+       "ret": -11.2
       },
       {
        "ticker": "CNC",
@@ -5072,7 +5005,7 @@
        "side": "L",
        "weight": 4.7,
        "weight10": 3.6,
-       "ret": -0.4
+       "ret": 4.4
       },
       {
        "ticker": "MSFT",
@@ -5081,7 +5014,7 @@
        "side": "L",
        "weight": 4.5,
        "weight10": 1.8,
-       "ret": -1.9
+       "ret": -3.8
       },
       {
        "ticker": "HON",
@@ -5090,7 +5023,7 @@
        "side": "L",
        "weight": 4.3,
        "weight10": 0,
-       "ret": 0.3
+       "ret": -2.8
       },
       {
        "ticker": "FDXF",
@@ -5099,7 +5032,7 @@
        "side": "L",
        "weight": 4.1,
        "weight10": 0,
-       "ret": -4.8
+       "ret": -8.6
       },
       {
        "ticker": "HONA",
@@ -5108,7 +5041,7 @@
        "side": "L",
        "weight": 3.9,
        "weight10": 0,
-       "ret": 2.0
+       "ret": -2.3
       },
       {
        "ticker": "MU",
@@ -5117,7 +5050,7 @@
        "side": "L",
        "weight": 3.7,
        "weight10": 0,
-       "ret": 3.9
+       "ret": -7.0
       },
       {
        "ticker": "TWST",
@@ -5126,7 +5059,7 @@
        "side": "L",
        "weight": 3.4,
        "weight10": 0,
-       "ret": 6.1
+       "ret": 3.0
       },
       {
        "ticker": "DD",
@@ -5135,7 +5068,7 @@
        "side": "L",
        "weight": 3.2,
        "weight10": 0,
-       "ret": -3.5
+       "ret": -4.6
       },
       {
        "ticker": "PAY",
@@ -5144,7 +5077,7 @@
        "side": "L",
        "weight": 3.0,
        "weight10": 0,
-       "ret": 4.6
+       "ret": 0.0
       },
       {
        "ticker": "FRVO",
@@ -5153,7 +5086,7 @@
        "side": "L",
        "weight": 2.8,
        "weight10": 0,
-       "ret": 44.4
+       "ret": 36.9
       },
       {
        "ticker": "NET",
@@ -5162,7 +5095,7 @@
        "side": "L",
        "weight": 2.6,
        "weight10": 0,
-       "ret": 19.4
+       "ret": 23.4
       },
       {
        "ticker": "GLW",
@@ -5171,7 +5104,7 @@
        "side": "L",
        "weight": 2.4,
        "weight10": 0,
-       "ret": -9.4
+       "ret": -13.3
       },
       {
        "ticker": "DFTX",
@@ -5180,7 +5113,7 @@
        "side": "L",
        "weight": 2.2,
        "weight10": 0,
-       "ret": 5.2
+       "ret": -6.7
       },
       {
        "ticker": "ABNB",
@@ -5189,7 +5122,7 @@
        "side": "L",
        "weight": 1.9,
        "weight10": 0,
-       "ret": 0.0
+       "ret": -3.5
       },
       {
        "ticker": "VSCO",
@@ -5207,7 +5140,7 @@
        "side": "L",
        "weight": 1.5,
        "weight10": 0,
-       "ret": 9.0
+       "ret": 4.3
       },
       {
        "ticker": "OSCR",
@@ -5216,7 +5149,7 @@
        "side": "L",
        "weight": 1.3,
        "weight10": 0,
-       "ret": 3.3
+       "ret": -4.2
       },
       {
        "ticker": "AXTI",
@@ -5225,7 +5158,7 @@
        "side": "L",
        "weight": 1.1,
        "weight10": 0,
-       "ret": -12.0
+       "ret": -23.4
       },
       {
        "ticker": "CHYM",
@@ -5234,7 +5167,7 @@
        "side": "L",
        "weight": 0.9,
        "weight10": 0,
-       "ret": -0.9
+       "ret": -4.6
       },
       {
        "ticker": "AMZN",
@@ -5243,7 +5176,7 @@
        "side": "L",
        "weight": 0.6,
        "weight10": 0,
-       "ret": 4.5
+       "ret": 2.9
       },
       {
        "ticker": "LRCX",
@@ -5252,7 +5185,7 @@
        "side": "L",
        "weight": 0.4,
        "weight10": 0,
-       "ret": -13.4
+       "ret": -16.7
       },
       {
        "ticker": "DDOG",
@@ -5261,7 +5194,7 @@
        "side": "L",
        "weight": 0.2,
        "weight10": 0,
-       "ret": 6.5
+       "ret": 8.6
       },
       {
        "ticker": "XOM",
@@ -5270,7 +5203,7 @@
        "side": "S",
        "weight": 6.5,
        "weight10": 18.2,
-       "ret": -1.2
+       "ret": 1.0
       },
       {
        "ticker": "HON",
@@ -5279,7 +5212,7 @@
        "side": "S",
        "weight": 6.2,
        "weight10": 16.4,
-       "ret": 0.3
+       "ret": -2.8
       },
       {
        "ticker": "TMHC",
@@ -5333,7 +5266,7 @@
        "side": "S",
        "weight": 4.9,
        "weight10": 5.5,
-       "ret": -3.5
+       "ret": -4.6
       },
       {
        "ticker": "NUVL",
@@ -5351,7 +5284,7 @@
        "side": "S",
        "weight": 4.5,
        "weight10": 1.8,
-       "ret": 19.2
+       "ret": 17.5
       },
       {
        "ticker": "CPRX",
@@ -5369,7 +5302,7 @@
        "side": "S",
        "weight": 4.1,
        "weight10": 0,
-       "ret": -26.5
+       "ret": -33.5
       },
       {
        "ticker": "IONS",
@@ -5387,7 +5320,7 @@
        "side": "S",
        "weight": 3.7,
        "weight10": 0,
-       "ret": -4.8
+       "ret": -4.3
       },
       {
        "ticker": "CTRA",
@@ -5414,7 +5347,7 @@
        "side": "S",
        "weight": 3.0,
        "weight10": 0,
-       "ret": 7.5
+       "ret": 2.2
       },
       {
        "ticker": "QCOM",
@@ -5423,7 +5356,7 @@
        "side": "S",
        "weight": 2.8,
        "weight10": 0,
-       "ret": -2.9
+       "ret": -6.7
       },
       {
        "ticker": "SATS",
@@ -5432,7 +5365,7 @@
        "side": "S",
        "weight": 2.6,
        "weight10": 0,
-       "ret": -7.1
+       "ret": -3.3
       },
       {
        "ticker": "NOW",
@@ -5441,7 +5374,7 @@
        "side": "S",
        "weight": 2.4,
        "weight10": 0,
-       "ret": -11.4
+       "ret": -9.9
       },
       {
        "ticker": "PRIM",
@@ -5450,7 +5383,7 @@
        "side": "S",
        "weight": 2.2,
        "weight10": 0,
-       "ret": 13.6
+       "ret": 12.8
       },
       {
        "ticker": "MTD",
@@ -5459,7 +5392,7 @@
        "side": "S",
        "weight": 1.9,
        "weight10": 0,
-       "ret": 0.4
+       "ret": -1.5
       },
       {
        "ticker": "ROKU",
@@ -5477,7 +5410,7 @@
        "side": "S",
        "weight": 1.5,
        "weight10": 0,
-       "ret": -10.9
+       "ret": -16.5
       },
       {
        "ticker": "DVN",
@@ -5486,7 +5419,7 @@
        "side": "S",
        "weight": 1.3,
        "weight10": 0,
-       "ret": -1.2
+       "ret": -0.3
       },
       {
        "ticker": "FLS",
@@ -5495,7 +5428,7 @@
        "side": "S",
        "weight": 1.1,
        "weight10": 0,
-       "ret": -0.5
+       "ret": -4.7
       },
       {
        "ticker": "OKE",
@@ -5504,7 +5437,7 @@
        "side": "S",
        "weight": 0.9,
        "weight10": 0,
-       "ret": 5.5
+       "ret": 3.4
       },
       {
        "ticker": "KTOS",
@@ -5513,7 +5446,7 @@
        "side": "S",
        "weight": 0.6,
        "weight10": 0,
-       "ret": 8.1
+       "ret": 2.3
       },
       {
        "ticker": "PG",
@@ -5522,7 +5455,7 @@
        "side": "S",
        "weight": 0.4,
        "weight10": 0,
-       "ret": 2.6
+       "ret": 0.4
       },
       {
        "ticker": "BROS",
@@ -5531,7 +5464,7 @@
        "side": "S",
        "weight": 0.2,
        "weight10": 0,
-       "ret": -11.2
+       "ret": -13.8
       }
      ]
     }
